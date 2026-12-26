@@ -18,6 +18,8 @@ PAGES = {
     "news": dict(key="KEY_NEWS", names=("Mzansi Daily News",), brand=False),
 }
 ABOUT = "Everybody eats. Nobody confesses. South African family comedy cartoons with Gogo, Uncle Vusi, Thandi and Junior."
+DESCRIPTION = ("Gogo runs the kitchen, the grocery money never lasts, and everyone has an excuse. Gogo's House is an original "
+               "South African family comedy cartoon. All characters are made up.")
 
 
 def ours(name, names):
@@ -79,6 +81,7 @@ def brand():
     if photo:
         attempt("cover picture", "POST", f"{fb.GRAPH}/{fb.PAGE_ID}", data={"cover": photo["id"]})
     attempt("about text", "POST", f"{fb.GRAPH}/{fb.PAGE_ID}", data={"about": ABOUT})
+    attempt("description", "POST", f"{fb.GRAPH}/{fb.PAGE_ID}", data={"description": DESCRIPTION})
 
 
 def post(episode):
