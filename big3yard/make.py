@@ -10,7 +10,12 @@ sys.path.insert(0, str(HERE / "engine"))
 from check import load  # noqa: E402
 
 
-def make(path, out, work=None):
+def teaser(ep, when):
+    """The closing shot: VAR names the next episode, so that people follow to see it."""
+    return {"scene": "next", "when": when, "hold": 1.0, "lines": [{"who": "don", "text": f"Next: {ep['tease']}", "gap": 0.35}]}
+
+
+def make(path, out, work=None, after=None, when="SOON"):
     ep = load(path)
     if "ready" in ep:
         shutil.copyfile(HERE / ep["ready"], out)
@@ -19,6 +24,9 @@ def make(path, out, work=None):
     import voice
     work = Path(work or tempfile.mkdtemp(prefix="big3yard-"))
     work.mkdir(parents=True, exist_ok=True)
+    if after:
+        ep["shots"][-1].setdefault("hold", 0.8)
+        ep["shots"].append(teaser(load(after), when))
     length = voice.build(ep, work)
     sound.build(work)
     subprocess.run(["node", str(HERE / "engine/shoot.js"), str(work), "all"], check=True)

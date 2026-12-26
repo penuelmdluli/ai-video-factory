@@ -18,5 +18,7 @@ Scenes: `solo` (one, close up), `duo`, `trio`, `var` (the donkey's verdict), `dr
 Characters: `sun` Bra Cash, `pir` Zinzi, `chf` Malume, `don` VAR, `all` the three fans together. Moods, props and places are listed in `check.py`.
 Open with the insult or the problem, keep it between 10 and 20 seconds, and put the biggest laugh last. A line is at most 62 characters, and `say` gives a different spelling for the voice.
 No real people. A score, a table position or any other fact needs a checked `source`, and an `expires` date if it can change. Captions carry no links.
+The caption asks a real football question that people want to argue about. Never ask for tags, likes, shares, votes or comments: Facebook shows such posts to fewer people, and `check.py` refuses them.
+`tease` is one short line (40 characters) that sells the episode without giving the joke away. VAR says it at the end of the reel before it, with the time of the next one, and the next run keeps that promise.
 
 **Start a post from a commit:** put `[post now]` in the message of a commit that changes `big3yard/`. Every run also tests the key and shows the result on the run's page.

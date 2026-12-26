@@ -46,7 +46,7 @@ class Post(unittest.TestCase):
                 return {"status": {"video_status": "error" if refuse else "ready"}}
             return {"video_id": "77"}
 
-        def make(path, out):
+        def make(path, out, after=None, when=None):
             if path.stem in broken:
                 raise ValueError("broken")
             Path(out).write_bytes(b"x")
@@ -65,12 +65,14 @@ class Post(unittest.TestCase):
                 except (RuntimeError, SystemExit) as e:
                     err = e
             state = json.loads((d / "posted.json").read_text()) if (d / "posted.json").exists() else []
+        self.state = state
         return [p["id"] for p in state], [c for c in calls if c[0] == "POST"], err
 
     def test_posts_and_records(self):
         done, posts, err = self.go()
         self.assertEqual((done, len(posts), err), (["001-a"], 3, None))
         self.assertEqual(posts[-1][2]["video_state"], "PUBLISHED")
+        self.assertEqual(self.state[-1]["next"], "002-b")
 
     def test_not_twice_when_the_record_was_lost(self):
         self.assertEqual(self.go(reels=[{"id": "5", "description": "001-a"}])[:2], (["001-a"], []))
@@ -102,6 +104,11 @@ class Bank(unittest.TestCase):
                 names = lambda posted, now: [[f.stem for f in q] for q in run.queue(posted, at(now))]
                 self.assertEqual(names([], "2026-12-30T10:00:00"), [["001-a", "002-b"], []])
                 self.assertEqual(names([], "2026-12-31T10:00:00")[0][0], "009-ny")
+                promise = [{**rec("001-a", "2026-12-31T04:50:00"), "next": "002-b"}]
+                self.assertEqual(names(promise, "2026-12-31T10:50:00")[0], ["002-b", "009-ny"])  # what the last reel promised
+                for hour, want in (("04:47", "THIS AFTERNOON"), ("10:47", "TONIGHT"), ("16:47", "TOMORROW MORNING")):
+                    after, when = run.after_this(Path(d) / "episodes" / "001-a.json", [], at(f"2026-12-30T{hour}:00"))
+                    self.assertEqual((after.stem, when), ("002-b", want))
                 self.assertEqual(names([], "2027-01-02T10:00:00"), [["001-a", "002-b"], []])
                 both = [rec("001-a", "2026-11-01T10:00:00"), rec("002-b", "2026-12-29T10:00:00")]
                 self.assertEqual(names(both, "2026-12-30T10:00:00"), [[], ["001-a"]])
