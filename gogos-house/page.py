@@ -1,7 +1,7 @@
 """The Gogo's House Facebook page: check it, brand it, or post one episode that Sabelo approved.
 
-Usage: python page.py check | brand | post episode-1
-Uses the Facebook calls in big3yard/run.py, with this page's own key from the environment.
+Usage: python page.py pawsome|news check | brand | post episode-1
+Uses the Facebook calls in big3yard/run.py, with the chosen page's own key from the environment.
 """
 import os
 import sys
@@ -11,13 +11,17 @@ HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE.parent / "big3yard"))
 import run as fb  # noqa: E402
 
-NAMES = ("Herbal Organic Life", "Gogo's House")
+# The pages Sabelo may choose from. Each has a key that already works. Only a page with "brand" may be renamed or restyled.
+PAGES = {
+    "pawsome": dict(key="KEY_PAWSOME", names=("Pawsome Daily", "Gogo's House"), brand=True),
+    "news": dict(key="KEY_NEWS", names=("Mzansi Daily News",), brand=False),
+}
 ABOUT = "Everybody eats. Nobody confesses. South African family comedy cartoons with Gogo, Uncle Vusi, Thandi and Junior."
 
 
-def ours(name):
+def ours(name, names):
     """Phones type a curly apostrophe, so both spellings count."""
-    return name.replace("\u2019", "'") in NAMES
+    return name.replace("\u2019", "'") in names
 
 
 def note(text):
@@ -33,18 +37,12 @@ def attempt(what, *a, **kw):
         note(f"{what}: refused. {e}")
 
 
-def open_page():
-    """Accept the page's own key, or the key of the person who runs it, and stop unless it is the right page."""
+def open_page(which):
+    """Use the chosen page's key, and stop unless it opens that page."""
+    os.environ["FB_PAGE_TOKEN"] = os.environ[PAGES[which]["key"]]
     page = fb.call("GET", f"{fb.GRAPH}/me", params={"fields": "id,name"})
-    if not ours(page["name"]):
-        try:
-            pages = fb.call("GET", f"{fb.GRAPH}/me/accounts", params={"fields": "id,name,access_token", "limit": 100}).get("data", [])
-        except RuntimeError:
-            pages = []
-        page = next((p for p in pages if ours(p["name"]) and "access_token" in p), None)
-        if not page:
-            sys.exit("::error::This key does not open Herbal Organic Life. Tick that page when creating the key. Nothing was changed.")
-        os.environ["FB_PAGE_TOKEN"] = page["access_token"]
+    if not ours(page["name"], PAGES[which]["names"]):
+        sys.exit(f"::error::Wrong page: this key opens '{page['name']}'. Nothing was changed.")
     fb.PAGE_ID = page["id"]
     note(f"The key opens {page['name']}")
 
@@ -77,8 +75,8 @@ def post(episode):
 
 
 if __name__ == "__main__":
-    if not os.environ.get("FB_PAGE_TOKEN", "").strip():
-        note("The secret GOGOS_HOUSE_PAGE_TOKEN is not saved yet, so nothing was done.")
-        sys.exit(0)
-    open_page()
-    {"check": check, "brand": brand, "post": post}[sys.argv[1]](*sys.argv[2:])
+    which, action, *rest = sys.argv[1:]
+    if action == "brand" and not PAGES[which]["brand"]:
+        sys.exit("::error::This page keeps its own name and pictures. Nothing was changed.")
+    open_page(which)
+    {"check": check, "brand": brand, "post": post}[action](*rest)

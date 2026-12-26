@@ -2,7 +2,7 @@ name: Gogo's House page
 
 # Nothing goes out by itself: an episode is posted only when a commit message says [post episode-N],
 # and that is written only after Sabelo has approved it. [brand] sets the page's pictures and text.
-# Any other push only checks the key.
+# The message must also name the page, [page pawsome] or [page news]. Any other push only checks both keys.
 on:
   push:
     branches: [gogos-house]
@@ -20,7 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      FB_PAGE_TOKEN: ${{ secrets.GOGOS_HOUSE_PAGE_TOKEN }}
+      KEY_PAWSOME: ${{ secrets.FB_PAGE_TOKEN_TECH_NEWS }}
+      KEY_NEWS: ${{ secrets.FB_PAGE_TOKEN_BLISSFUL_MOMENTS }}
       MSG: ${{ github.event.head_commit.message }}
     steps:
       - uses: actions/checkout@v4
@@ -30,7 +31,8 @@ jobs:
       - run: pip install -q requests
       - working-directory: gogos-house
         run: |
-          python page.py check
-          case "$MSG" in *"[brand]"*) python page.py brand ;; esac
+          page=$(printf %s "$MSG" | grep -oE '\[page (pawsome|news)\]' | head -1 | grep -oE 'pawsome|news' || true)
+          if [ -z "$page" ]; then python page.py pawsome check; python page.py news check; exit; fi
+          case "$MSG" in *"[brand]"*) python page.py "$page" brand ;; esac
           ep=$(printf %s "$MSG" | grep -oE '\[post episode-[0-9]+\]' | head -1 | grep -oE 'episode-[0-9]+' || true)
-          if [ -n "$ep" ]; then python page.py post "$ep"; fi
+          if [ -n "$ep" ]; then python page.py "$page" post "$ep"; fi
