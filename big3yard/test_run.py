@@ -29,13 +29,17 @@ class Due(unittest.TestCase):
 
 
 class Post(unittest.TestCase):
-    def go(self, reels=(), page=None, refuse=False, broken=()):
+    def go(self, reels=(), page=None, refuse=False, broken=(), owner=False):
         calls = []
 
         def call(method, url, **kw):
             calls.append((method, url, kw.get("data") if isinstance(kw.get("data"), dict) else None))
             if url.endswith("/me"):
                 return {"id": page or run.PAGE_ID, "name": "Page"}
+            if method == "GET" and url.endswith("/" + run.PAGE_ID):
+                return {"name": "Page", "access_token": "page-key"} if owner else {"name": "Page"}
+            if method == "POST":
+                self.assertEqual(os.environ["FB_PAGE_TOKEN"], "page-key" if owner else "t")
             if method == "GET" and url.endswith("/video_reels"):
                 return {"data": list(reels)}
             if method == "GET":
@@ -74,7 +78,10 @@ class Post(unittest.TestCase):
     def test_wrong_page_posts_nothing(self):
         done, posts, err = self.go(page="999")
         self.assertEqual((done, posts), ([], []))
-        self.assertIn("not to page", str(err))
+        self.assertIn("no right to post", str(err))
+
+    def test_key_of_the_person_who_runs_the_page(self):
+        self.assertEqual(self.go(page="999", owner=True)[0], ["001-a"])
 
     def test_broken_episode_is_skipped(self):
         self.assertEqual(self.go(broken=["001-a"])[0], ["002-b"])

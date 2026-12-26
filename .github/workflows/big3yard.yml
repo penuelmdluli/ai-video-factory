@@ -5,7 +5,8 @@ name: The Big 3 Yard autopilot
 on:
   schedule:
     - cron: '47 4,5,10,11,16,17,18 * * *'
-  # A change to the engine or the episodes is tested here: it makes the next reel and posts nothing.
+  # A change to the engine or the episodes is tested here: it makes the next reel and posts nothing,
+  # unless the commit message says [post now].
   push:
     branches: [main]
     paths: ['big3yard/**', '!big3yard/posted.json', '.github/workflows/big3yard.yml']
@@ -21,7 +22,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: big3yard-${{ github.event_name == 'push' && 'test' || 'post' }}
+  group: big3yard-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post now]') && 'test' || 'post' }}
   cancel-in-progress: false
 
 jobs:
@@ -32,7 +33,7 @@ jobs:
       run:
         working-directory: big3yard
     env:
-      MODE: ${{ github.event_name == 'push' && 'test' || inputs.mode || 'due' }}
+      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || 'test') || inputs.mode || 'due' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,11 +44,13 @@ jobs:
       - name: Is a reel due?
         id: plan
         env:
-          HAS_KEY: ${{ secrets.BIG3YARD_PAGE_TOKEN != '' }}
+          FB_PAGE_TOKEN: ${{ secrets.BIG3YARD_PAGE_TOKEN }}
         run: |
           pip install -q requests
+          [ -n "$FB_PAGE_TOKEN" ] && HAS_KEY=true || HAS_KEY=false
+          if $HAS_KEY; then python run.py --check-key; else echo "::warning::The secret BIG3YARD_PAGE_TOKEN is missing, so nothing can be posted."; fi
           if [ "$MODE" = test ]; then go=yes
-          elif [ "$HAS_KEY" != true ]; then go=no; echo "::warning::Add the secret BIG3YARD_PAGE_TOKEN to start posting."
+          elif ! $HAS_KEY; then go=no
           elif [ "$MODE" = now ]; then go=yes
           else go=$(python run.py --due); fi
           echo "go=$go" | tee -a "$GITHUB_OUTPUT"

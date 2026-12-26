@@ -65,11 +65,41 @@ def call(method, url, **kw):
     return body
 
 
-def check_page():
+def use_page_key():
+    """Accept the page's own key, or the key of a person who runs the page, and make sure it is the right page."""
     me = call("GET", f"{GRAPH}/me", params={"fields": "id,name"})
     if me["id"] != PAGE_ID:
-        raise RuntimeError(f"the key belongs to '{me.get('name')}', not to page {PAGE_ID}")
+        try:
+            page = call("GET", f"{GRAPH}/{PAGE_ID}", params={"fields": "name,access_token"})
+        except RuntimeError as e:
+            raise RuntimeError(f"this key cannot open page {PAGE_ID}: {e}") from None
+        if "access_token" not in page:
+            raise RuntimeError(f"this key has no right to post on page {PAGE_ID}; tick the page when creating it")
+        me = page
     print("Page:", me["name"])
+    return me.get("access_token")
+
+
+def days_left():
+    """Days until the stored key stops working, or None if it does not expire."""
+    key = os.environ["FB_PAGE_TOKEN"].strip()
+    ends = call("GET", f"{GRAPH}/debug_token", params={"input_token": key}).get("data", {}).get("expires_at", 0)
+    return (ends - time.time()) / 86400 if ends else None
+
+
+def check_key():
+    """Read-only. The result shows on the run's page, without the key."""
+    try:
+        use_page_key()
+        left = days_left()
+    except (RuntimeError, requests.RequestException) as e:
+        # Only the message: a network error can quote the address, which may hold the key.
+        print("::error::The Facebook key does not work: " + (str(e) if isinstance(e, RuntimeError) else type(e).__name__))
+        return
+    if left is None:
+        print("::notice::The Facebook key works and does not expire.")
+    else:
+        print(f"::{'warning' if left < 14 else 'notice'}::The Facebook key works for {left:.1f} more days.")
 
 
 def already_up(caption):
@@ -107,10 +137,14 @@ def main():
     a.add_argument("--now", action="store_true", help="post even if no slot is due")
     a.add_argument("--dry-run", action="store_true", help="make the reel, post nothing")
     a.add_argument("--due", action="store_true", help="only say whether a reel is due")
+    a.add_argument("--check-key", action="store_true", help="test the key, post nothing")
     a.add_argument("--out", default="reel.mp4")
     o = a.parse_args()
     now = dt.datetime.now(dt.timezone.utc)
     posted = json.loads(STATE.read_text()) if STATE.exists() else []
+    if o.check_key:
+        check_key()
+        return
     if o.due:
         print("yes" if due(posted, now) else "no")
         return
@@ -122,7 +156,10 @@ def main():
     if o.dry_run:  # test the whole studio, so pass over videos that are already finished
         fresh = [f for f in fresh if "ready" not in json.loads(f.read_text(encoding="utf-8"))]
     if not o.dry_run:
-        check_page()
+        page_key = use_page_key()
+        if page_key:
+            print(f"::add-mask::{page_key}")
+            os.environ["FB_PAGE_TOKEN"] = page_key
     for path in fresh + old:
         try:
             ep = make.make(path, o.out)
