@@ -33,6 +33,12 @@ jobs:
         run: |
           page=$(printf %s "$MSG" | grep -oE '\[page (pawsome|news)\]' | head -1 | grep -oE 'pawsome|news' || true)
           if [ -z "$page" ]; then python page.py pawsome check; python page.py news check; exit; fi
+          case "$MSG" in *"[backup]"*) python page.py "$page" backup ;; esac
           case "$MSG" in *"[brand]"*) python page.py "$page" brand ;; esac
           ep=$(printf %s "$MSG" | grep -oE '\[post episode-[0-9]+\]' | head -1 | grep -oE 'episode-[0-9]+' || true)
           if [ -n "$ep" ]; then python page.py "$page" post "$ep"; fi
+      - uses: actions/upload-artifact@v4
+        if: contains(github.event.head_commit.message, '[backup]')
+        with:
+          name: page-backup
+          path: gogos-house/backup

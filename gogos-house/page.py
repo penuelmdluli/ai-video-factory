@@ -1,8 +1,9 @@
 """The Gogo's House Facebook page: check it, brand it, or post one episode that Sabelo approved.
 
-Usage: python page.py pawsome|news check | brand | post episode-1
+Usage: python page.py pawsome|news check | backup | brand | post episode-1
 Uses the Facebook calls in big3yard/run.py, with the chosen page's own key from the environment.
 """
+import json
 import os
 import sys
 from pathlib import Path
@@ -52,6 +53,24 @@ def check():
     note("The key does not expire" if left is None else f"The key works for {left:.0f} more days")
 
 
+def backup():
+    """Keep the page's pictures and text, so they can be put back, and list what posts there. Read-only."""
+    out = HERE / "backup"
+    out.mkdir(exist_ok=True)
+    info = attempt("page text", "GET", f"{fb.GRAPH}/{fb.PAGE_ID}", params={"fields": "id,name,about,description,category,website,followers_count,cover{source,id}"})
+    pic = attempt("current profile picture", "GET", f"{fb.GRAPH}/{fb.PAGE_ID}/picture", params={"redirect": "false", "width": 1080, "height": 1080})
+    (out / "page.json").write_text(json.dumps(info, indent=1, ensure_ascii=False), encoding="utf-8")
+    for name, url in (("profile", pic["data"]["url"]), ("cover", (info.get("cover") or {}).get("source"))):
+        if url:
+            r = fb.requests.get(url, timeout=60)
+            r.raise_for_status()
+            (out / f"{name}.jpg").write_bytes(r.content)
+            note(f"{name}: {len(r.content)} bytes saved")
+    posts = attempt("recent posts", "GET", f"{fb.GRAPH}/{fb.PAGE_ID}/posts",
+                    params={"fields": "created_time,application{name},status_type,message", "limit": 25}) or {}
+    (out / "recent-posts.json").write_text(json.dumps(posts.get("data", []), indent=1, ensure_ascii=False), encoding="utf-8")
+
+
 def brand():
     with open(HERE / "branding/profile.png", "rb") as f:
         attempt("profile picture", "POST", f"{fb.GRAPH}/{fb.PAGE_ID}/picture", files={"source": f})
@@ -79,4 +98,4 @@ if __name__ == "__main__":
     if action == "brand" and not PAGES[which]["brand"]:
         sys.exit("::error::This page keeps its own name and pictures. Nothing was changed.")
     open_page(which)
-    {"check": check, "brand": brand, "post": post}[action](*rest)
+    {"check": check, "backup": backup, "brand": brand, "post": post}[action](*rest)
