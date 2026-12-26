@@ -24,7 +24,7 @@ EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
 REPEAT_AFTER = dt.timedelta(days=45)
 GRAPH = "https://graph.facebook.com/v24.0"
-PAGE_ID = os.environ.get("FB_PAGE_ID", "111614073951863")
+PAGE_ID = os.environ.get("FB_PAGE_ID", "107465491085378")
 
 
 def due(posted, now):

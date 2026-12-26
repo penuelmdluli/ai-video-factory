@@ -44,11 +44,11 @@ jobs:
       - name: Is a reel due?
         id: plan
         env:
-          FB_PAGE_TOKEN: ${{ secrets.BIG3YARD_PAGE_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_AI_MONEY }}
         run: |
           pip install -q requests
           [ -n "$FB_PAGE_TOKEN" ] && HAS_KEY=true || HAS_KEY=false
-          if $HAS_KEY; then python run.py --check-key; else echo "::warning::The secret BIG3YARD_PAGE_TOKEN is missing, so nothing can be posted."; fi
+          if $HAS_KEY; then python run.py --check-key; else echo "::warning::The secret FB_PAGE_TOKEN_AI_MONEY is missing, so nothing can be posted."; fi
           if [ "$MODE" = test ]; then go=yes
           elif ! $HAS_KEY; then go=no
           elif [ "$MODE" = now ]; then go=yes
@@ -77,7 +77,7 @@ jobs:
       - name: Make the reel and post it
         if: steps.plan.outputs.go == 'yes'
         env:
-          FB_PAGE_TOKEN: ${{ secrets.BIG3YARD_PAGE_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_AI_MONEY }}
         run: |
           export VOICE_MODELS=~/models
           case "$MODE" in

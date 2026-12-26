@@ -9,7 +9,8 @@ It runs on GitHub Actions: `.github/workflows/big3yard.yml`. No computer has to 
 - `python make.py episodes/002-the-remote.json out.mp4`: makes one reel. Needs `VOICE_MODELS`, see the workflow.
 - `python -m unittest`: tests the schedule and the posting steps against a pretend Facebook.
 
-**Key:** the page's access token lives in the repository secret `BIG3YARD_PAGE_TOKEN`. Never put it in a file.
+**Page:** Smart Money Mzansi (107465491085378), picked by Sabelo on 2026-12-26 to become The Big 3 Yard. To move, change `PAGE_ID` in `run.py` and `connect.py`, and the secret name in the workflow.
+**Key:** the page's access token lives in the repository secret `FB_PAGE_TOKEN_AI_MONEY`. Never put it in a file.
 **Pause:** Actions, The Big 3 Yard autopilot, the "..." menu, Disable workflow.
 
 ## Writing an episode

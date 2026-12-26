@@ -19,8 +19,8 @@ import requests  # noqa: E402
 
 import auth_facebook_pages as fb  # noqa: E402
 
-PAGE_ID = "111614073951863"
-FORM = "https://github.com/penuelmdluli/ai-video-factory/settings/secrets/actions/new"
+PAGE_ID = "107465491085378"
+FORM = "https://github.com/penuelmdluli/ai-video-factory/settings/secrets/actions"
 
 
 def to_clipboard(text):
@@ -74,7 +74,7 @@ def main():
     page = from_saved_keys() or from_login()
     to_clipboard(page["access_token"])
     print(f"\nThe key for '{page['name']}' is on your clipboard.")
-    print("GitHub is opening. Name: BIG3YARD_PAGE_TOKEN   Secret: paste with Ctrl+V. Then click 'Add secret'.")
+    print("GitHub is opening. Edit FB_PAGE_TOKEN_AI_MONEY, paste with Ctrl+V and save.")
     webbrowser.open(FORM)
 
 
