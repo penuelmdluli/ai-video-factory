@@ -5,6 +5,10 @@ name: The Big 3 Yard autopilot
 on:
   schedule:
     - cron: '47 4,5,10,11,16,17,18 * * *'
+  # A change to the engine or the episodes is tested here: it makes the next reel and posts nothing.
+  push:
+    branches: [main]
+    paths: ['big3yard/**', '!big3yard/posted.json', '.github/workflows/big3yard.yml']
   workflow_dispatch:
     inputs:
       mode:
@@ -17,7 +21,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: big3yard
+  group: big3yard-${{ github.event_name == 'push' && 'test' || 'post' }}
   cancel-in-progress: false
 
 jobs:
@@ -28,11 +32,11 @@ jobs:
       run:
         working-directory: big3yard
     env:
-      MODE: ${{ inputs.mode || 'due' }}
+      MODE: ${{ github.event_name == 'push' && 'test' || inputs.mode || 'due' }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.event_name == 'push' && github.sha || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -74,7 +78,7 @@ jobs:
         run: |
           export VOICE_MODELS=~/models
           case "$MODE" in
-            test) python run.py --dry-run ;;
+            test) python check.py && python -m unittest && python run.py --dry-run ;;
             now) python run.py --now ;;
             *) python run.py ;;
           esac

@@ -119,6 +119,8 @@ def main():
         return
     fresh, old = queue(posted, now)
     print(f"{len(fresh)} new episodes left")
+    if o.dry_run:  # test the whole studio, so pass over videos that are already finished
+        fresh = [f for f in fresh if "ready" not in json.loads(f.read_text(encoding="utf-8"))]
     if not o.dry_run:
         check_page()
     for path in fresh + old:
