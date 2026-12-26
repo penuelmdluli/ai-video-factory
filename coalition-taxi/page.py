@@ -1,6 +1,6 @@
 """The Coalition Taxi's Facebook page: check it, rebrand it, or post one episode that Sabelo approved.
 
-Usage: python page.py check | brand | post episode-1
+Usage: python page.py check | reels | brand | post episode-1 | recaption episode-1
 Uses the Facebook calls in big3yard/run.py, with this page's own key and id from the environment.
 """
 import json
@@ -51,6 +51,24 @@ def check():
         note(f"{len(later.get('data', []))} posts already scheduled")
 
 
+def reels():
+    """How each reel is doing, and the comments on it, for the job log."""
+    data = attempt("reels", "GET", f"{fb.GRAPH}/{fb.PAGE_ID}/video_reels", params={"fields": "id,description,views,created_time", "limit": 10}) or {}
+    for r in data.get("data", []):
+        if "Coalition Taxi" not in r.get("description", ""):
+            continue
+        note(f"reel {r['id']} {r.get('created_time')} views {r.get('views')}: {r['description'][:50]}")
+        c = attempt("comments", "GET", f"{fb.GRAPH}/{r['id']}/comments", params={"fields": "id,message,like_count,created_time", "limit": 50, "summary": "true"}) or {}
+        for m in c.get("data", []):
+            note(f"comment {m['id']} likes {m.get('like_count')}: {m.get('message', '')[:300]}")
+
+
+def recaption(episode):
+    """Give the reel that is already up the caption now in caption.txt. Found by its number in reel_id.txt."""
+    vid = (HERE / episode / "reel_id.txt").read_text().strip()
+    attempt("new caption", "POST", f"{fb.GRAPH}/{vid}", data={"description": (HERE / episode / "caption.txt").read_text(encoding="utf-8").strip()})
+
+
 def brand():
     with open(HERE / "branding/profile.png", "rb") as f:
         attempt("profile picture", "POST", f"{fb.GRAPH}/{fb.PAGE_ID}/picture", files={"source": f})
@@ -75,4 +93,4 @@ def post(episode):
 
 if __name__ == "__main__":
     open_page()
-    {"check": check, "brand": brand, "post": post}[sys.argv[1]](*sys.argv[2:])
+    {"check": check, "reels": reels, "brand": brand, "post": post, "recaption": recaption}[sys.argv[1]](*sys.argv[2:])

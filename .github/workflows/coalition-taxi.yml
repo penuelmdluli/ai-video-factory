@@ -32,6 +32,8 @@ jobs:
       - working-directory: coalition-taxi
         run: |
           python page.py check
+          python page.py reels
           case "$MSG" in *"[brand]"*) python page.py brand ;; esac
+          case "$MSG" in *"[recaption episode-1]"*) python page.py recaption episode-1 ;; esac
           ep=$(printf %s "$MSG" | grep -oE '\[post episode-[0-9]+\]' | head -1 | grep -oE 'episode-[0-9]+' || true)
           if [ -n "$ep" ]; then python page.py post "$ep"; fi
