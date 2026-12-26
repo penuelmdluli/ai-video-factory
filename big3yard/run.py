@@ -104,7 +104,8 @@ def check_key():
 
 def already_up(caption):
     reels = call("GET", f"{GRAPH}/{PAGE_ID}/video_reels", params={"fields": "id,description", "limit": 15}).get("data", [])
-    return next((r["id"] for r in reels if r.get("description", "").strip() == caption.strip()), None)
+    words = lambda s: "".join(s.split()).lower()  # someone posting by hand may change the spacing
+    return next((r["id"] for r in reels if words(r.get("description", "")) == words(caption)), None)
 
 
 def publish(video, caption):
