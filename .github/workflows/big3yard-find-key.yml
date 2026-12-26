@@ -1,0 +1,17 @@
+name: The Big 3 Yard key search
+
+on:
+  push:
+    branches: [main]
+    paths: ['big3yard/find_key.py']
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests numpy scipy soundfile && python big3yard/find_key.py
