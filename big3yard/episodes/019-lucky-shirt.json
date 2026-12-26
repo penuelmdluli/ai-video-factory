@@ -1,0 +1,72 @@
+{
+ "id": "019-lucky-shirt",
+ "caption": "Do NOT wash the lucky shirt 👕🚫 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I never wash my lucky shirt!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "That explains the smell.",
+     "mood": "shock"
+    },
+    {
+     "who": "chf",
+     "text": "That is the smell of HISTORY!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I buy a new lucky shirt every week!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "braai",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "And the one I beat you in?",
+     "mood": "smug"
+    },
+    {
+     "who": "sun",
+     "text": "That one... we burned.",
+     "mood": "sad",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "016-stokvel",
+ "caption": "Never let one person hold the stokvel money 💰👀 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "moods": {
+    "sun": "think"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Who has the stokvel money?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "It is safe. Very safe.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "chf"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Safe WHERE, Malume?",
+     "mood": "angry"
+    },
+    {
+     "who": "chf",
+     "text": "I invested it. In a dream!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Please do not say Chiefs to win...",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "vuvuzela",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Chiefs to win the LEAGUE!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "all",
+     "text": "NOOO!",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I kept the money. You are welcome."
+    }
+   ]
+  }
+ ]
+}

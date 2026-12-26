@@ -1,0 +1,85 @@
+{
+ "id": "006-the-wait",
+ "caption": "Amakhosi, we love you. But how long? ⏳😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "vuvuzela",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "This is OUR year!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "villa",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "You said that in 2016.",
+     "say": "You said that in twenty sixteen.",
+     "mood": "smug"
+    },
+    {
+     "who": "sun",
+     "text": "And 2017. And 2018...",
+     "say": "And twenty seventeen. And twenty eighteen.",
+     "mood": "laugh",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "face": -1,
+   "lines": [
+    {
+     "who": "chf",
+     "text": "A lion does not rush!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "villa",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, even lions EAT sometimes!",
+     "mood": "laugh",
+     "react": {
+      "sun": "laugh",
+      "chf": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "villa",
+   "stamp": "STILL LOADING",
+   "lines": [
+    {
+     "who": "don",
+     "text": "VAR has checked the calendar."
+    },
+    {
+     "who": "don",
+     "text": "It is... still loading."
+    }
+   ]
+  }
+ ]
+}

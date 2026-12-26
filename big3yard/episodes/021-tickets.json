@@ -1,0 +1,85 @@
+{
+ "id": "021-tickets",
+ "caption": "Somebody always loses the tickets 🎟️🤦 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "moods": {
+    "chf": "smug"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Who has the tickets?",
+     "mood": "think"
+    },
+    {
+     "who": "pir",
+     "text": "Malume has them.",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "They are safe. In my other jacket.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "And where is the jacket?",
+     "mood": "angry"
+    },
+    {
+     "who": "chf",
+     "text": "At the dry cleaner...",
+     "mood": "sad",
+     "react": {
+      "pir": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Relax! I will buy the STADIUM!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Tickets, please."
+    },
+    {
+     "who": "don",
+     "text": "No? Enjoy the car park."
+    }
+   ]
+  }
+ ]
+}

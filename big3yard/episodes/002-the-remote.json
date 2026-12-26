@@ -1,0 +1,93 @@
+{
+ "id": "002-the-remote",
+ "caption": "Who controls the remote in your house on match day? 📺😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "props": {
+    "pir": "remote"
+   },
+   "moods": {
+    "sun": "smug"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Who changed MY channel?!",
+     "mood": "angry",
+     "react": {
+      "pir": "smug",
+      "sun": "shock"
+     }
+    },
+    {
+     "who": "pir",
+     "text": "Pirates are playing, Malume. Shhh.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I bought this TV. With ONE bonus!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "And who bought the couch?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "The couch is from 1998. Show respect!",
+     "mood": "angry",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "props": {
+    "pir": "remote"
+   },
+   "steal": "remote",
+   "lines": [
+    {
+     "who": "all",
+     "text": "GIVE ME THAT REMOTE!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "REMOTE: MINE",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Decision. We are watching cooking."
+    }
+   ]
+  }
+ ]
+}

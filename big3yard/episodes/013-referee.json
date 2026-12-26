@@ -1,0 +1,89 @@
+{
+ "id": "013-referee",
+ "caption": "Every fan is a qualified referee 😂🟨 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "pir"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "PENALTY! REF! PENALTY!",
+     "say": "Penalty! Ref! Penalty!",
+     "mood": "angry"
+    },
+    {
+     "who": "pir",
+     "text": "Malume, it is a throw in.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "whistle",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I saw it with my OWN glasses!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "chf"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "You are not wearing glasses.",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "That is why I need VAR!",
+     "mood": "shock",
+     "react": {
+      "sun": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "OFFSIDE",
+   "lines": [
+    {
+     "who": "don",
+     "text": "VAR check complete."
+    },
+    {
+     "who": "don",
+     "text": "Malume is offside... on the couch."
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "all",
+     "text": "OFFSIDE!",
+     "say": "Offside!",
+     "mood": "laugh"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "011-one-point",
+ "caption": "One point. That is all it took. ☝️🏴‍☠️ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "trophy",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "How many points did I win by?",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "villa",
+   "props": {
+    "pir": "trophy"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Do not say it.",
+     "mood": "sad"
+    },
+    {
+     "who": "pir",
+     "text": "ONE!",
+     "mood": "laugh",
+     "react": {
+      "sun": "cry"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "villa",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I had EIGHT in a row!",
+     "mood": "angry"
+    },
+    {
+     "who": "pir",
+     "text": "And then came... ONE.",
+     "mood": "smug",
+     "react": {
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "What is a point? Can you eat it?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "villa",
+   "props": {
+    "pir": "trophy"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Malume, you would not know.",
+     "mood": "smug",
+     "react": {
+      "chf": "shock",
+      "pir": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

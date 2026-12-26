@@ -1,0 +1,84 @@
+{
+ "id": "023-new-year",
+ "caption": "Football resolutions for 2027. Drop yours below 🎆👇 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "from": "2026-12-31",
+ "expires": "2027-01-01",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "In 2027, I will be HUMBLE!",
+     "say": "In twenty twenty seven, I will be humble!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "braai",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "You will not last one hour.",
+     "mood": "smug"
+    },
+    {
+     "who": "sun",
+     "text": "I will be the BEST at humble!",
+     "mood": "brag",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "vuvuzela",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "In 2027, we WIN the league!",
+     "say": "In twenty twenty seven, we win the league!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "braai",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, resolutions must be REAL!",
+     "mood": "laugh",
+     "react": {
+      "sun": "laugh",
+      "chf": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "villa",
+   "lines": [
+    {
+     "who": "all",
+     "text": "HAPPY NEW YEAR, MZANSI!",
+     "say": "Happy new year, Mzansi!",
+     "mood": "sing"
+    }
+   ]
+  }
+ ]
+}

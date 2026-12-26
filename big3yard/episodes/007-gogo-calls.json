@@ -1,0 +1,90 @@
+{
+ "id": "007-gogo-calls",
+ "caption": "What does Gogo say when your team loses? 📞😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Shhh! Gogo is calling!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "props": {
+    "sun": "phone"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Yes Gogo. I am at church, Gogo.",
+     "mood": "sad",
+     "react": {
+      "pir": "laugh",
+      "chf": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "pir"
+   ],
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "GOOOAL!",
+     "say": "Goal!",
+     "mood": "sing",
+     "react": {
+      "pir": "shock"
+     }
+    },
+    {
+     "who": "pir",
+     "text": "MALUME! Quiet!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "That was... the choir, Gogo!",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "props": {
+    "sun": "phone"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "She says... who scored?",
+     "mood": "shock",
+     "react": {
+      "pir": "laugh",
+      "chf": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "005-the-salary",
+ "caption": "Payday vs three days after payday 💸😭 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "It is payday! Drinks are on ME!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "props": {
+    "pir": "phone",
+    "sun": "cash"
+   },
+   "moods": {
+    "sun": "brag"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Put it in writing, Bra Cash.",
+     "mood": "smug"
+    },
+    {
+     "who": "chf",
+     "text": "I want two drinks! And parking!",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Three days later...",
+     "mood": "smug"
+    },
+    {
+     "who": "sun",
+     "text": "Zinzi. Can I borrow twenty rand?",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Buy ONE league title with it!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Eish. That one hurts.",
+     "mood": "cry",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

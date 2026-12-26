@@ -1,0 +1,88 @@
+{
+ "id": "014-diet",
+ "caption": "The diet starts on Monday. Which Monday? 🍗 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "I am on a diet. No more meat!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "braai",
+   "props": {
+    "sun": "meat"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "So this one is mine?",
+     "mood": "think"
+    },
+    {
+     "who": "pir",
+     "text": "Leave. The. Meat.",
+     "mood": "angry",
+     "react": {
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I have been on a diet since 2015!",
+     "say": "I have been on a diet since twenty fifteen!",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "braai",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "A diet from TROPHIES!",
+     "say": "A diet from trophies!",
+     "mood": "laugh",
+     "react": {
+      "pir": "laugh",
+      "chf": "cry"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "braai",
+   "steal": "meat",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "HEY! That donkey is NOT on a diet!",
+     "mood": "shock",
+     "react": {
+      "sun": "shock",
+      "pir": "shock"
+     }
+    }
+   ]
+  }
+ ]
+}

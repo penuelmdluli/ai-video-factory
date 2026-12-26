@@ -1,0 +1,82 @@
+{
+ "id": "022-pap-war",
+ "caption": "Stiff pap or soft pap? Settle this 👇🍲 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "pir"
+   ],
+   "place": "braai",
+   "props": {
+    "chf": "pot"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Real pap must STAND on its own!",
+     "mood": "brag"
+    },
+    {
+     "who": "pir",
+     "text": "Soft pap is better, Malume!",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I put GOLD in mine!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "braai",
+   "props": {
+    "chf": "pot"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Pap needs patience. Like my team!",
+     "mood": "smug",
+     "react": {
+      "pir": "laugh",
+      "sun": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, your pap is BURNING!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "braai",
+   "steal": "pot",
+   "lines": [
+    {
+     "who": "all",
+     "text": "HEY! VAR! Leave our pap!",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

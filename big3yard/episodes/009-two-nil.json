@@ -1,0 +1,86 @@
+{
+ "id": "009-two-nil",
+ "caption": "MTN8 final. Some of us have not recovered 😭🏆 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "source": "Project notes: MTN8 final, October 2026, Sundowns 2-0 Pirates",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "sun",
+   "board": {
+    "home": "sun",
+    "hs": "2",
+    "away": "pir",
+    "as": "0",
+    "label": "MTN8 FINAL"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "MTN8 final. Two, NIL!",
+     "say": "MTN8 final. Two, nil!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "The grass was too green!",
+     "mood": "angry"
+    },
+    {
+     "who": "sun",
+     "text": "Grass IS green, Zinzi.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "And the ball was too ROUND!",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "moods": {
+    "sun": "brag",
+    "pir": "sad"
+   },
+   "props": {
+    "sun": "trophy"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I like this. Nobody is laughing at ME.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "all",
+     "text": "Malume, we were getting there!",
+     "mood": "laugh"
+    }
+   ]
+  }
+ ]
+}

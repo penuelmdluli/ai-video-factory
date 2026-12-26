@@ -1,0 +1,84 @@
+{
+ "id": "020-the-interview",
+ "caption": "Employers, please call us 📞😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "props": {
+    "pir": "list"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "What is your biggest weakness?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "December.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "And your biggest strength?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I never give up. Look at my team!",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "You are hired.",
+     "mood": "cry"
+    },
+    {
+     "who": "chf",
+     "text": "REALLY?!",
+     "say": "Really?",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "HIRED",
+   "lines": [
+    {
+     "who": "don",
+     "text": "VAR review. He is the only applicant."
+    }
+   ]
+  }
+ ]
+}

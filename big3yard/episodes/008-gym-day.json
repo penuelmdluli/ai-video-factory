@@ -1,0 +1,91 @@
+{
+ "id": "008-gym-day",
+ "caption": "Tag the friend whose gym membership is only decoration 🏋️😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "drink",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Today I start gym!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "street",
+   "props": {
+    "chf": "drink"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, that is a milkshake.",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "It is protein. Cow protein!",
+     "mood": "angry",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I run every day! From my bank!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "props": {
+    "pir": "trophy"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "I carry a TROPHY. That is gym.",
+     "mood": "smug",
+     "react": {
+      "sun": "shock",
+      "chf": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "props": {
+    "pir": "trophy"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Let me lift it! PLEASE!",
+     "mood": "cry",
+     "react": {
+      "pir": "shock",
+      "sun": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

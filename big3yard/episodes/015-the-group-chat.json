@@ -1,0 +1,95 @@
+{
+ "id": "015-the-group-chat",
+ "caption": "Which one are you in the group chat? 📱 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "street",
+   "props": {
+    "pir": "phone"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume left the group.",
+     "mood": "think"
+    },
+    {
+     "who": "sun",
+     "text": "AGAIN?",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "You sent me forty seven stickers!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "It was one sticker...",
+     "mood": "smug"
+    },
+    {
+     "who": "pir",
+     "text": "...of the FINAL. Forty seven times.",
+     "mood": "laugh",
+     "react": {
+      "chf": "cry"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "face": -1,
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Add him back! I miss him!",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "props": {
+    "chf": "phone"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I am back. PIRATES ARE OVERRATED!",
+     "say": "I am back. Pirates are overrated!",
+     "mood": "point",
+     "react": {
+      "pir": "shock",
+      "sun": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

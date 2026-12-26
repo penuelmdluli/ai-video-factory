@@ -1,0 +1,97 @@
+{
+ "id": "010-loftus",
+ "caption": "Extra time at Loftus. Where were you? 🔥✌️ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "source": "Project notes: Carling Knockout semi-final, 22 November 2026, Chiefs 2-1 Sundowns after extra time",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "board": {
+    "home": "chf",
+    "hs": "2",
+    "away": "sun",
+    "as": "1",
+    "label": "CARLING KNOCKOUT SEMI"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I slept at Loftus. And I WON!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "chf"
+   ],
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "It was extra time! It does not count!",
+     "mood": "angry"
+    },
+    {
+     "who": "chf",
+     "text": "Extra time is still time, my boy!",
+     "mood": "laugh",
+     "react": {
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume. Tell them about the FINAL.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "pir"
+   ],
+   "place": "villa",
+   "props": {
+    "pir": "phone"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "What final? The network is bad...",
+     "mood": "sad"
+    },
+    {
+     "who": "pir",
+     "text": "Hello? HELLO?!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "villa",
+   "lines": [
+    {
+     "who": "don",
+     "text": "The number you have dialled..."
+    },
+    {
+     "who": "don",
+     "text": "...has no trophy."
+    }
+   ]
+  }
+ ]
+}

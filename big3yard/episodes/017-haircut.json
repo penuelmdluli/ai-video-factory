@@ -1,0 +1,72 @@
+{
+ "id": "017-haircut",
+ "caption": "When the barber says \"trust me\" 💈😭 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Nobody look at me.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Zinzi! Your hair is AMAZING!",
+     "mood": "laugh"
+    },
+    {
+     "who": "pir",
+     "text": "I asked for a TRIM!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Mine has not moved since 1998!",
+     "say": "Mine has not moved since nineteen ninety eight!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, what is UNDER the helmet?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "Next question.",
+     "mood": "shock",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

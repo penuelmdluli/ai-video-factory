@@ -1,0 +1,84 @@
+{
+ "id": "012-shotgun",
+ "caption": "The front seat is a serious matter 🚗😤 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "street",
+   "moods": {
+    "sun": "smug"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "I am sitting in front!",
+     "mood": "point"
+    },
+    {
+     "who": "chf",
+     "text": "The front seat is for ELDERS!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "The front seat is for the car OWNER!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "This is a taxi, Bra Cash.",
+     "mood": "smug"
+    },
+    {
+     "who": "sun",
+     "text": "I bought it. Yesterday!",
+     "mood": "brag",
+     "react": {
+      "pir": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "taxi",
+   "lines": [
+    {
+     "who": "all",
+     "text": "So who is driving?!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "taxi",
+   "moods": {
+    "don": "cool"
+   },
+   "lines": [
+    {
+     "who": "don",
+     "text": "Seat belts, please."
+    }
+   ]
+  }
+ ]
+}

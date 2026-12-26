@@ -1,0 +1,87 @@
+{
+ "id": "004-malume-meat",
+ "caption": "The person who says \"I will bring the meat\" 🥩👀 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "chf"
+   ],
+   "place": "braai",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Malume, where is the meat?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "It is coming. Trust the process!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "face": -1,
+   "lines": [
+    {
+     "who": "pir",
+     "text": "He says that about the league too!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "braai",
+   "props": {
+    "chf": "meat"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Fine! Here is the meat!",
+     "mood": "angry",
+     "react": {
+      "sun": "shock",
+      "pir": "shock"
+     }
+    },
+    {
+     "who": "pir",
+     "text": "Malume. This is ONE wors.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "meat",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "One is enough. You won by ONE point!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "braai",
+   "steal": "meat",
+   "hold": 0.8,
+   "lines": [
+    {
+     "who": "all",
+     "text": "HEY! VAR! Bring back that wors!",
+     "say": "Hey! VAR! Bring back that vors!",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

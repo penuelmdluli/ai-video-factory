@@ -1,0 +1,81 @@
+{
+ "id": "003-taxi-change",
+ "caption": "Every taxi has one of these. Tag them 🚐😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "taxi",
+   "props": {
+    "chf": "cash"
+   },
+   "moods": {
+    "sun": "calm"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Two people, short left, my change?",
+     "mood": "point"
+    },
+    {
+     "who": "pir",
+     "text": "Malume, you paid for ONE person.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "face": -1,
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I am paying for me AND my hope!",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "taxi",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Hope? Since 2015?!",
+     "say": "Hope? Since twenty fifteen?",
+     "mood": "laugh",
+     "react": {
+      "chf": "shock",
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Driver! Drop him here! Now now!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "taxi",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I am the driver."
+    },
+    {
+     "who": "don",
+     "text": "Everybody, get out."
+    }
+   ]
+  }
+ ]
+}
