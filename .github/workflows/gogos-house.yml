@@ -9,7 +9,7 @@ on:
     paths: ['gogos-house/**', '.github/workflows/gogos-house.yml']
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: gogos-house
@@ -37,8 +37,10 @@ jobs:
           case "$MSG" in *"[brand]"*) python page.py "$page" brand ;; esac
           ep=$(printf %s "$MSG" | grep -oE '\[post episode-[0-9]+\]' | head -1 | grep -oE 'episode-[0-9]+' || true)
           if [ -n "$ep" ]; then python page.py "$page" post "$ep"; fi
-      - uses: actions/upload-artifact@v4
+      - name: Keep the copy of the page on this branch
         if: contains(github.event.head_commit.message, '[backup]')
-        with:
-          name: page-backup
-          path: gogos-house/backup
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add -f gogos-house/backup
+          git commit -qm "Copy of the page before Gogo's House" && git push -q
