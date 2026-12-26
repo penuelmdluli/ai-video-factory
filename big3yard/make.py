@@ -7,8 +7,6 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 sys.path.insert(0, str(HERE / "engine"))
-import sound  # noqa: E402
-import voice  # noqa: E402
 from check import load  # noqa: E402
 
 
@@ -17,6 +15,8 @@ def make(path, out, work=None):
     if "ready" in ep:
         shutil.copyfile(HERE / ep["ready"], out)
         return ep
+    import sound  # here, so that run.py can check the key and the schedule before the heavy tools are installed
+    import voice
     work = Path(work or tempfile.mkdtemp(prefix="big3yard-"))
     work.mkdir(parents=True, exist_ok=True)
     length = voice.build(ep, work)
