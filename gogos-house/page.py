@@ -15,6 +15,11 @@ NAMES = ("Herbal Organic Life", "Gogo's House")
 ABOUT = "Everybody eats. Nobody confesses. South African family comedy cartoons with Gogo, Uncle Vusi, Thandi and Junior."
 
 
+def ours(name):
+    """Phones type a curly apostrophe, so both spellings count."""
+    return name.replace("\u2019", "'") in NAMES
+
+
 def note(text):
     print("::notice::" + " ".join(str(text).split()))
 
@@ -31,12 +36,12 @@ def attempt(what, *a, **kw):
 def open_page():
     """Accept the page's own key, or the key of the person who runs it, and stop unless it is the right page."""
     page = fb.call("GET", f"{fb.GRAPH}/me", params={"fields": "id,name"})
-    if page["name"] not in NAMES:
+    if not ours(page["name"]):
         try:
             pages = fb.call("GET", f"{fb.GRAPH}/me/accounts", params={"fields": "id,name,access_token", "limit": 100}).get("data", [])
         except RuntimeError:
             pages = []
-        page = next((p for p in pages if p["name"] in NAMES and "access_token" in p), None)
+        page = next((p for p in pages if ours(p["name"]) and "access_token" in p), None)
         if not page:
             sys.exit("::error::This key does not open Herbal Organic Life. Tick that page when creating the key. Nothing was changed.")
         os.environ["FB_PAGE_TOKEN"] = page["access_token"]
