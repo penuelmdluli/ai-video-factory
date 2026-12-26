@@ -1,6 +1,6 @@
 name: Page insights (read only)
 
-# Reads one page's own numbers. Changes and posts nothing. The result is printed encrypted, because these logs are public.
+# Reads the pages' own numbers. Changes and posts nothing. The result is printed encrypted, because these logs are public.
 on:
   push:
     branches: [page-insights]
@@ -14,11 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_BLISSFUL_MOMENTS }}
+      KEY_NEWS: ${{ secrets.FB_PAGE_TOKEN_BLISSFUL_MOMENTS }}
+      KEY_YARD: ${{ secrets.FB_PAGE_TOKEN_AI_MONEY }}
+      KEY_TAXI: ${{ secrets.FB_PAGE_TOKEN_MOTIVATION }}
+      KEY_PAWS: ${{ secrets.FB_PAGE_TOKEN_TECH_NEWS }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install -q requests
-      - run: python page-insights/insights.py
+      - run: python page-insights/audience.py
