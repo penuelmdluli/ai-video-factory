@@ -1,13 +1,14 @@
 """Read a page's posts, reels and insights. GET calls only.
 
 This repository's logs are public, so the result is printed encrypted for big3yard/comments-cert.pem.
-Decrypt: openssl cms -decrypt -inform PEM -in block.txt -inkey comments-key.pem | gunzip
+Decrypt: openssl cms -decrypt -binary -inform PEM -in block.txt -inkey comments-key.pem | gunzip
 """
 import gzip
 import json
 import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -53,15 +54,24 @@ for m in ("page_media_view", "page_total_media_view_unique", "page_views_total",
 out["by_followers"] = get("by_followers", f"{P}/insights", metric="page_media_view", breakdown="is_from_followers", period="day", since=now - 28 * 86400, until=now).get("data")
 for m in ("page_follows_country", "page_follows_city", "page_fans_country", "page_fans_city"):
     out[m] = get(m, f"{P}/insights", metric=m, period="day").get("data")
-for p in out["posts"][:150]:
+
+
+def post_numbers(p):
     for m in ("post_media_view", "post_total_media_view_unique", "post_clicks"):
         d = get(m, f"{p['id']}/insights", metric=m, period="lifetime").get("data")
         if d:
             p[m] = d[0]["values"][0]["value"]
-for r in out["reels"][:60]:
+
+
+def reel_numbers(r):
     d = get("reel_insights", f"{r['id']}/video_insights").get("data", [])
     r["ins"] = {x["name"]: x["values"][0]["value"] for x in d}
+
+
+with ThreadPoolExecutor(8) as pool:
+    list(pool.map(post_numbers, out["posts"][:150]))
+    list(pool.map(reel_numbers, out["reels"][:100]))
 out["errors"] = errors
-enc = subprocess.run(["openssl", "cms", "-encrypt", "-aes256", "-outform", "PEM", str(ROOT / "big3yard/comments-cert.pem")],
+enc = subprocess.run(["openssl", "cms", "-encrypt", "-binary", "-aes256", "-outform", "PEM", str(ROOT / "big3yard/comments-cert.pem")],
                      input=gzip.compress(json.dumps(out, ensure_ascii=False).encode()), capture_output=True, check=True)
 print(enc.stdout.decode())
