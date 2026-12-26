@@ -1,0 +1,28 @@
+name: The Big 3 Yard key search
+
+on:
+  push:
+    branches: [main]
+    paths: ['big3yard/find_key.py']
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests numpy scipy soundfile && python big3yard/find_key.py
+        env:
+          TRY_FB_PAGE_TOKEN_TECH_NEWS: ${{ secrets.FB_PAGE_TOKEN_TECH_NEWS }}
+          TRY_FB_PAGE_TOKEN_AI_MONEY: ${{ secrets.FB_PAGE_TOKEN_AI_MONEY }}
+          TRY_FB_PAGE_TOKEN_MOTIVATION: ${{ secrets.FB_PAGE_TOKEN_MOTIVATION }}
+          TRY_FB_PAGE_TOKEN_BLISSFUL_MOMENTS: ${{ secrets.FB_PAGE_TOKEN_BLISSFUL_MOMENTS }}
+          TRY_FB_PAGE_TOKEN_HEALTH_WELLNESS: ${{ secrets.FB_PAGE_TOKEN_HEALTH_WELLNESS }}
+          TRY_FB_PAGE_TOKEN_LIMITLESS_YOU: ${{ secrets.FB_PAGE_TOKEN_LIMITLESS_YOU }}
+          TRY_FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          TRY_FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+          TRY_FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
+          TRY_FB_MASTER_TOKEN: ${{ secrets.FB_MASTER_TOKEN }}
