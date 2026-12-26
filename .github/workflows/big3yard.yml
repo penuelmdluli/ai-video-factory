@@ -54,6 +54,13 @@ jobs:
           elif [ "$MODE" = now ]; then go=yes
           else go=$(python run.py --due); fi
           echo "go=$go" | tee -a "$GITHUB_OUTPUT"
+      - name: Read the fans' comments
+        # Printed encrypted, because these logs are public. Never stops the posting.
+        if: always()
+        continue-on-error: true
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_AI_MONEY }}
+        run: '[ -z "$FB_PAGE_TOKEN" ] || python comments.py'
       - uses: actions/cache@v4
         if: steps.plan.outputs.go == 'yes'
         with:

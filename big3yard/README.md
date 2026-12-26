@@ -22,3 +22,5 @@ The caption asks a real football question that people want to argue about. Never
 `tease` is one short line (40 characters) that sells the episode without giving the joke away. VAR says it at the end of the reel before it, with the time of the next one, and the next run keeps that promise.
 
 **Start a post from a commit:** put `[post now]` in the message of a commit that changes `big3yard/`. Every run also tests the key and shows the result on the run's page.
+
+**Comments:** every run prints the fans' latest comments, encrypted (`comments.py`), so that replies can be drafted. The private key is not in this repository.
