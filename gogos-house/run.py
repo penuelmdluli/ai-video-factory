@@ -20,6 +20,7 @@ import make
 HERE = Path(__file__).parent
 STATE = HERE / "posted.json"
 SLOTS = (12, 18, 23)  # UTC
+NEW_DAY = 4  # UTC. GitHub can be hours late, so a run after midnight still makes up the evening slot (until 11pm in New York).
 EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
 REPEAT_AFTER = dt.timedelta(days=45)
@@ -30,9 +31,10 @@ PAGE_ID = os.environ.get("FB_PAGE_ID", "100919755007786")
 def due(posted, now):
     """True when fewer reels went up today than the slots that have come round."""
     times = [dt.datetime.fromisoformat(p["at"]) for p in posted]
-    today = sum(t.astimezone(dt.timezone.utc).date() == (now + EARLY).astimezone(dt.timezone.utc).date() for t in times)
-    clock = (now + EARLY).astimezone(dt.timezone.utc)
-    return today < sum(clock.hour >= s for s in SLOTS) and (not times or now - max(times) >= GAP)
+    shifted = lambda t: t.astimezone(dt.timezone.utc) - dt.timedelta(hours=NEW_DAY)
+    clock = shifted(now + EARLY)
+    today = sum(shifted(t).date() == clock.date() for t in times)
+    return today < sum(clock.hour >= s - NEW_DAY for s in SLOTS) and (not times or now - max(times) >= GAP)
 
 
 def queue(posted, now):

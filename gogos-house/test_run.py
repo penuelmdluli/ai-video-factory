@@ -21,6 +21,7 @@ class Due(unittest.TestCase):
             ([], "2027-01-05T11:00:00", False), ([], "2027-01-05T11:43:00", True),
             (one, "2027-01-05T12:43:00", False), (one, "2027-01-05T17:43:00", True),
             (two, "2027-01-05T18:43:00", False), (two, "2027-01-05T22:43:00", True),
+            (two, "2027-01-06T03:10:00", True), (three, "2027-01-06T03:10:00", False),  # GitHub hours late, after midnight
             (three, "2027-01-05T23:33:00", False), (three, "2027-01-06T11:43:00", True),
             (two, "2027-01-05T23:33:00", True),  # the 23:00 run failed: the spare run still counts for the same day
             (one, "2027-01-05T22:43:00", True),  # the 18:00 run never happened: catch up, but not twice at once
