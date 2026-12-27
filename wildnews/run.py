@@ -131,7 +131,10 @@ def already_up(caption):
 def not_out(posted, now):
     """Reels whose time came in the last two days but that Facebook has not published."""
     since = [p for p in posted if p.get("planned") and dt.timedelta(minutes=15) < now - dt.datetime.fromisoformat(p["at"]) < dt.timedelta(days=2)]
-    return [p["id"] for p in since if not call("GET", f"{GRAPH}/{p['video']}", params={"fields": "published"}).get("published")]
+    seen = {p["id"]: call("GET", f"{GRAPH}/{p['video']}", params={"fields": "published,views,status"}) for p in since}
+    for name, v in seen.items():
+        print(f"::notice::{name}: published {v.get('published')}, {v.get('views')} views, {v.get('status', {}).get('publishing_phase')}")
+    return [name for name, v in seen.items() if not v.get("published")]
 
 
 def publish(video, caption, at=None):
