@@ -1,0 +1,164 @@
+{
+ "id": "002-bees",
+ "kind": "elephant",
+ "name": "Ellie",
+ "place": "savanna",
+ "voice": [
+  "bf_alice",
+  1.02,
+  0.86
+ ],
+ "tease": "What scares a giant elephant?",
+ "caption": "Elephants really do run from bees. Farmers in Africa hang beehives on fences to keep them away from crops. What tiny thing scares you? #WildNews #Animals #Cartoon",
+ "source": "https://www.ox.ac.uk/news/2024-10-30-new-study-confirms-beehive-fences-are-highly-effective-reducing-human-elephant",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "What SCARES a giant elephant?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "animal": {
+    "mood": "smug"
+   },
+   "scoop": {
+    "mood": "happy"
+   },
+   "fx": [
+    [
+     "boom",
+     "end",
+     -0.2
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "NOTHING! I am the BOSS!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "props": [
+    [
+     "bee",
+     250,
+     900,
+     1.3
+    ]
+   ],
+   "fx": [
+    [
+     "buzz",
+     "start",
+     0.1
+    ]
+   ],
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Bzzzzz!",
+     "say": "Buzz! Buzz!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "animal": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "scoop": {
+    "mood": "shock"
+   },
+   "props": [
+    [
+     "bee",
+     560,
+     900,
+     1.1
+    ],
+    [
+     "bee",
+     420,
+     1000,
+     0.8
+    ]
+   ],
+   "fx": [
+    [
+     "buzz",
+     "start",
+     0
+    ]
+   ],
+   "hold": 0.4,
+   "lines": [
+    {
+     "who": "animal",
+     "text": "BEES?! RUN!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "happy",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "It's TRUE! Elephants run from BEES!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "animal": {
+    "mood": "sad"
+   },
+   "scoop": {
+    "mood": "smug"
+   },
+   "fx": [
+    [
+     "ting",
+     "end",
+     0.05
+    ]
+   ],
+   "hold": 0.7,
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Is it GONE?"
+    },
+    {
+     "who": "scoop",
+     "text": "Ellie... that was LEO.",
+     "say": "Ellie, that was Leo."
+    }
+   ]
+  }
+ ]
+}

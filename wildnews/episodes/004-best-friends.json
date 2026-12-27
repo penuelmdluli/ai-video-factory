@@ -1,0 +1,146 @@
+{
+ "id": "004-best-friends",
+ "kind": "cow",
+ "name": "Daisy",
+ "place": "farm",
+ "voice": [
+  "bf_emma",
+  1.02,
+  0.95
+ ],
+ "tease": "Do cows have best friends?",
+ "caption": "A study in England found that cows stay calmer next to a cow they know well. Who is your calm-down friend? #WildNews #Animals #Cartoon",
+ "source": "https://interestingengineering.com/culture/cows-need-a-best-friend-too",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Cows have BEST FRIENDS!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "animal": {
+    "mood": "happy"
+   },
+   "scoop": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "animal",
+     "text": "It's true! They keep us CALM."
+    },
+    {
+     "who": "scoop",
+     "text": "So who is YOURS, Daisy?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "happy",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "props": [
+    [
+     "heart",
+     480,
+     1200,
+     1.4,
+     "front",
+     0.4
+    ],
+    [
+     "heart",
+     960,
+     1080,
+     1.1,
+     "front",
+     0.7
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0.4
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "He's right behind the CAMERA!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock"
+   },
+   "music": 0,
+   "hold": 0.35,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "ME?! But... I'm a LION!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "sus"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Why HIM?"
+    },
+    {
+     "who": "animal",
+     "text": "He tells the best COW jokes!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "smug"
+   },
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ],
+   "hold": 0.7,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "MOOOve over, Scoop!",
+     "say": "Moove over, Scoop!"
+    }
+   ]
+  }
+ ]
+}

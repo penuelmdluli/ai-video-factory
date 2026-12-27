@@ -1,0 +1,157 @@
+{
+ "id": "003-grey",
+ "kind": "flamingo",
+ "name": "Flo",
+ "place": "river",
+ "voice": [
+  "af_bella",
+  1.1,
+  1.1
+ ],
+ "tease": "Why is this flamingo grey?",
+ "caption": "Flamingo chicks hatch grey. The colour in the algae and shrimp they eat turns them pink over a few years. If your food changed your colour, what colour would you be? #WildNews #Animals #Cartoon",
+ "source": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "anim": {
+     "pink": [
+      0,
+      0
+     ]
+    }
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This flamingo is GREY!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "sad"
+   },
+   "animal": {
+    "mood": "happy",
+    "anim": {
+     "pink": [
+      0,
+      0
+     ]
+    }
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Flo, are you SICK?"
+    },
+    {
+     "who": "animal",
+     "text": "No! We all HATCH grey!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "happy",
+    "anim": {
+     "pink": [
+      0,
+      1,
+      0.7,
+      2.2
+     ]
+    }
+   },
+   "props": [
+    [
+     "shrimp",
+     430,
+     1330,
+     1.2,
+     "front",
+     0.3
+    ],
+    [
+     "shrimp",
+     500,
+     1500,
+     1,
+     "front",
+     0.7
+    ]
+   ],
+   "fx": [
+    [
+     "bite",
+     "start",
+     0.6
+    ],
+    [
+     "bite",
+     "start",
+     1.1
+    ],
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "My FOOD turns me pink! Shrimp and algae!",
+     "say": "My food turns me pink! Shrimp, and al jee!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sus"
+   },
+   "music": 0,
+   "hold": 0.35,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "So... I ate too many LEMONS?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "angry"
+   },
+   "animal": {
+    "mood": "happy",
+    "anim": {
+     "pink": [
+      1,
+      1
+     ]
+    }
+   },
+   "fx": [
+    [
+     "spring",
+     "end",
+     0
+    ]
+   ],
+   "hold": 0.6,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "No, Leo. You ate my LUNCH!"
+    }
+   ]
+  }
+ ]
+}

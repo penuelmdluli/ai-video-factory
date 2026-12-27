@@ -1,0 +1,139 @@
+{
+ "id": "014-once-a-week",
+ "kind": "sloth",
+ "name": "Sid",
+ "place": "jungle",
+ "voice": [
+  "am_michael",
+  0.8,
+  0.84
+ ],
+ "tease": "What does a sloth do once a week?",
+ "caption": "Sloths climb down to poop only about once a week. What do you do only once a week? #WildNews #Animals #Cartoon",
+ "source": "https://www.worldwildlife.org/resources/facts/why-are-sloths-slow-and-6-other-sloth-facts/",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "A sloth poops only ONCE a WEEK!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "calm"
+   },
+   "music": 0.3,
+   "hold": 0.5,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "So, Sid, when is the big DAY?"
+    },
+    {
+     "who": "animal",
+     "text": "Today."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic",
+    "look": [
+     0.8,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "What?! LIVE on the NEWS?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "happy"
+   },
+   "props": [
+    [
+     "leaf",
+     520,
+     1420,
+     1.5,
+     "front",
+     0.3
+    ]
+   ],
+   "music": 0,
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Please... hold... my LEAF."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I am NOT filming this!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "fx": [
+    [
+     "scratch",
+     "end",
+     0.05
+    ],
+    [
+     "plop",
+     "end",
+     0.5
+    ]
+   ],
+   "music": 0,
+   "hold": 0.8,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "CUT! Cut! CUT!",
+     "say": "Cut! Cut! Cut!"
+    }
+   ]
+  }
+ ]
+}

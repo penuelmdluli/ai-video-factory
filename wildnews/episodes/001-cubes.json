@@ -1,0 +1,180 @@
+{
+ "id": "001-cubes",
+ "kind": "wombat",
+ "name": "Wally",
+ "place": "outback",
+ "voice": [
+  "bm_daniel",
+  1.08,
+  0.95
+ ],
+ "tease": "Why do wombats poop cubes?",
+ "caption": "Wombats really do poop cubes, up to 100 a day. Scientists think the shape stops them rolling away. What is the strangest animal fact you know? #WildNews #Animals #Cartoon",
+ "source": "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This animal poops CUBES!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "sus"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "props": [
+    [
+     "cube",
+     500,
+     1770,
+     1.2,
+     "front",
+     1.0
+    ],
+    [
+     "cube",
+     585,
+     1790,
+     1.1,
+     "front",
+     1.25
+    ],
+    [
+     "cube",
+     540,
+     1715,
+     1.1,
+     "front",
+     1.5
+    ]
+   ],
+   "fx": [
+    [
+     "plop",
+     "start",
+     1.0
+    ],
+    [
+     "plop",
+     "start",
+     1.25
+    ],
+    [
+     "plop",
+     "start",
+     1.5
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Wally, is it TRUE?"
+    },
+    {
+     "who": "animal",
+     "text": "Up to a HUNDRED a day, mate!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "props": [
+    [
+     "cube",
+     500,
+     1770,
+     1.2
+    ],
+    [
+     "cube",
+     585,
+     1790,
+     1.1
+    ],
+    [
+     "cube",
+     540,
+     1715,
+     1.1
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "But... WHY?"
+    },
+    {
+     "who": "animal",
+     "text": "So they don't roll AWAY!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sus",
+    "hold": "mug",
+    "look": [
+     -0.8,
+     0.6
+    ]
+   },
+   "music": 0,
+   "hold": 0.45,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Scoop... what's in my COFFEE?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "fx": [
+    [
+     "splat",
+     "end",
+     0.05
+    ]
+   ],
+   "hold": 0.6,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "That's not SUGAR, Leo!"
+    }
+   ]
+  }
+ ]
+}

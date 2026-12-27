@@ -1,0 +1,120 @@
+{
+ "id": "011-big-eyes",
+ "kind": "ostrich",
+ "name": "Oscar",
+ "place": "savanna",
+ "voice": [
+  "bm_lewis",
+  1.12,
+  1.12
+ ],
+ "tease": "Do ostriches hide in the sand?",
+ "caption": "Ostriches have the biggest eyes of any land animal, and they do not bury their heads in the sand. Which animal myth did you believe? #WildNews #Animals #Cartoon",
+ "source": "https://www.livescience.com/27433-ostriches.html",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "The BIGGEST eyes of any land animal!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I can see your nose HAIR!"
+    },
+    {
+     "who": "scoop",
+     "text": "Do you hide your head in the SAND?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "angry"
+   },
+   "big": "MYTH!",
+   "lines": [
+    {
+     "who": "animal",
+     "text": "That is a MYTH! I fear NOTHING!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.25,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0.2
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "BOO!",
+     "say": "Boo!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "smug"
+   },
+   "animal": {
+    "mood": "shock",
+    "anim": {
+     "duck": [
+      0,
+      1,
+      0.05,
+      0.3
+     ]
+    }
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "spring",
+     "start",
+     0
+    ],
+    [
+     "ting",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "So... what are you doing NOW?"
+    },
+    {
+     "who": "animal",
+     "text": "Looking for my... KEYS."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+name: Wild News autopilot
+
+# Posts at about 09:00, 14:00 and 18:00 South African time. GitHub can start a scheduled run late or drop one,
+# so each slot has a second run an hour later. run.py posts only what is due, so the spare runs post nothing.
+on:
+  schedule:
+    - cron: '47 6,7,11,12,15,16,17 * * *'
+  # A change to the engine or the episodes is tested here: it makes the next reel and posts nothing,
+  # unless the commit message says [post now].
+  push:
+    branches: [main]
+    paths: ['wildnews/**', '!wildnews/posted.json', '!wildnews/backup/**', '.github/workflows/wildnews.yml']
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'due = post if one is due, now = post the next one, test = make a video and post nothing'
+        type: choice
+        options: [due, now, test]
+        default: due
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wildnews-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post now]') && 'test' || 'post' }}
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: wildnews
+    env:
+      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || 'test') || inputs.mode || 'due' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'push' && github.sha || 'main' }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Is a reel due?
+        id: plan
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_BLISSFUL_MOMENTS }}
+        run: |
+          pip install -q requests
+          [ -n "$FB_PAGE_TOKEN" ] && HAS_KEY=true || HAS_KEY=false
+          if $HAS_KEY; then python run.py --check-key; else echo "::warning::The secret FB_PAGE_TOKEN_BLISSFUL_MOMENTS is missing, so nothing can be posted."; fi
+          if [ "$MODE" = test ]; then go=yes
+          elif ! $HAS_KEY; then go=no
+          elif [ "$MODE" = now ]; then go=yes
+          else go=$(python run.py --due); fi
+          echo "go=$go" | tee -a "$GITHUB_OUTPUT"
+      - name: Put the show's pictures and text on the page
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[brand]')
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_BLISSFUL_MOMENTS }}
+        run: |
+          python page.py
+          git config user.name "wildnews-autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f backup && git diff --cached --quiet && exit 0
+          git commit -qm "Wild News: keep the page's old pictures and text"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
+      - name: Read the fans' comments
+        # Printed encrypted, because these logs are public. Never stops the posting.
+        if: always()
+        continue-on-error: true
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_BLISSFUL_MOMENTS }}
+        run: '[ -z "$FB_PAGE_TOKEN" ] || python comments.py'
+      - uses: actions/cache@v4
+        if: steps.plan.outputs.go == 'yes'
+        with:
+          path: ~/models
+          key: kokoro-v1.0
+      - name: Install the tools
+        if: steps.plan.outputs.go == 'yes'
+        run: |
+          mkdir -p ~/models && cd ~/models
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -f $f ] || curl -fsSL --retry 4 -o $f $base/$f; done
+          sha256sum -c - <<'SUMS'
+          7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx
+          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin
+          SUMS
+          cd "$GITHUB_WORKSPACE/wildnews"
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q -r requirements.txt
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Make the reel and post it
+        if: steps.plan.outputs.go == 'yes'
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_BLISSFUL_MOMENTS }}
+        run: |
+          export VOICE_MODELS=~/models
+          case "$MODE" in
+            test) python check.py && python -m unittest && python run.py --dry-run ;;
+            now) python run.py --now ;;
+            *) python run.py ;;
+          esac
+      - name: Remember what was posted
+        # Also after a failure: the reel may be up even if a later check failed.
+        if: always() && steps.plan.outputs.go == 'yes' && env.MODE != 'test'
+        run: |
+          [ -n "$(git status --porcelain posted.json)" ] || exit 0
+          git config user.name "wildnews-autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted.json && git commit -qm "Wild News: posted $(python -c 'import json;print(json.load(open("posted.json"))[-1]["id"])')"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.plan.outputs.go == 'yes'
+        with:
+          name: reel
+          path: wildnews/reel.mp4
+          retention-days: 7
+          if-no-files-found: ignore

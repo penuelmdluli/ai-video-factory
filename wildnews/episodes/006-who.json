@@ -1,0 +1,143 @@
+{
+ "id": "006-who",
+ "kind": "owl",
+ "name": "Professor Hoot",
+ "place": "night",
+ "voice": [
+  "bm_george",
+  1.0,
+  0.95
+ ],
+ "tease": "Can an owl look behind itself?",
+ "caption": "An owl can turn its head up to 270 degrees, because its eyes cannot move in their sockets. What would you do with that skill? #WildNews #Animals #Cartoon",
+ "source": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Can this owl look BEHIND itself?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug",
+    "anim": {
+     "spin": [
+      0,
+      -4.71,
+      0.4,
+      1.9
+     ]
+    }
+   },
+   "big": "270°",
+   "bigAt": 1.6,
+   "fx": [
+    [
+     "spring",
+     "start",
+     0.5
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Easy! Two hundred and SEVENTY degrees!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "sus"
+   },
+   "animal": {
+    "mood": "calm"
+   },
+   "music": 0.4,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "WHO is behind you?"
+    },
+    {
+     "who": "animal",
+     "text": "WHO?"
+    },
+    {
+     "who": "scoop",
+     "text": "That's what I ASKED!"
+    },
+    {
+     "who": "animal",
+     "text": "WHO?"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "angry",
+    "act": "arms",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "calm"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "I QUIT!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sad"
+   },
+   "music": 0,
+   "hold": 0.5,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "It was ME, Scoop. Can we go HOME?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "hold": 0.6,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "WHO?"
+    }
+   ]
+  }
+ ]
+}

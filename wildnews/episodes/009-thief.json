@@ -1,0 +1,138 @@
+{
+ "id": "009-thief",
+ "kind": "penguin",
+ "name": "Pete",
+ "place": "ice",
+ "voice": [
+  "bm_fable",
+  1.12,
+  1.02
+ ],
+ "tease": "Who stole the pebble?",
+ "caption": "Penguins build nests from pebbles, and they steal them from the neighbours. What did your neighbour borrow and never bring back? #WildNews #Animals #Cartoon",
+ "source": "https://www.discoverwildlife.com/animal-facts/birds/why-do-penguins-give-stones-to-each-other",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "A pebble has been STOLEN!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "sus"
+   },
+   "animal": {
+    "mood": "guilty",
+    "act": "pebble"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Pete, where did you get THOSE?"
+    },
+    {
+     "who": "animal",
+     "text": "What pebbles? I see NO pebbles."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "calm",
+    "act": "pebble"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Penguins STEAL from their neighbours!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug",
+    "act": "pebble"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "We call it SHOPPING."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sus"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Scoop, where is your MICROPHONE?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "nomic": true,
+   "scoop": {
+    "mood": "angry",
+    "act": "arms"
+   },
+   "animal": {
+    "mood": "happy",
+    "act": "pebble"
+   },
+   "props": [
+    [
+     "mic",
+     620,
+     1690,
+     1.1
+    ]
+   ],
+   "fx": [
+    [
+     "spring",
+     "start",
+     0
+    ]
+   ],
+   "hold": 0.6,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "PETE! My MICROPHONE!"
+    },
+    {
+     "who": "animal",
+     "text": "Nice shop!"
+    }
+   ]
+  }
+ ]
+}

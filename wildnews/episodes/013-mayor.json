@@ -1,0 +1,109 @@
+{
+ "id": "013-mayor",
+ "kind": "cat",
+ "name": "Tom",
+ "place": "town",
+ "voice": [
+  "bm_daniel",
+  1.05,
+  1.08
+ ],
+ "tease": "Which town had a cat as mayor?",
+ "caption": "True story: Stubbs the cat was honorary mayor of Talkeetna, Alaska, for about 20 years. Would a cat do a better job in your town? #WildNews #Animals #Cartoon",
+ "source": "https://www.smithsonianmag.com/smart-news/beloved-alaskan-cat-mayor-dies-180964188/",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "A town in Alaska had a CAT as MAYOR!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Tom, what did a cat mayor DO?"
+    },
+    {
+     "who": "animal",
+     "text": "He SLEPT. Then he had LUNCH."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0.8,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "big": "20 YEARS",
+   "bigAt": 1.0,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "For how LONG?"
+    },
+    {
+     "who": "animal",
+     "text": "About twenty YEARS."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I want to be the MAYOR!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "You already sleep at WORK."
+    }
+   ]
+  }
+ ]
+}

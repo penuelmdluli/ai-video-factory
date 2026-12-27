@@ -1,0 +1,129 @@
+{
+ "id": "012-stuck",
+ "kind": "crocodile",
+ "name": "Colin",
+ "place": "river",
+ "voice": [
+  "am_michael",
+  1.0,
+  0.88
+ ],
+ "tease": "What can a crocodile never do?",
+ "caption": "A crocodile cannot stick out its tongue. A membrane holds it down. Did you just check yours? #WildNews #Animals #Cartoon",
+ "source": "https://www.iflscience.com/there-are-many-differences-between-alligators-and-crocs-but-only-one-can-stick-its-tongue-out-76621",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Crocodiles CANNOT stick out their TONGUE!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "animal": {
+    "mood": "angry"
+   },
+   "scoop": {
+    "mood": "sus"
+   },
+   "lines": [
+    {
+     "who": "animal",
+     "text": "LIES! Watch this!"
+    },
+    {
+     "who": "scoop",
+     "text": "I'm watching..."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "shock",
+    "act": "strain"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "fx": [
+    [
+     "spring",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "It won't come OUT!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy",
+    "act": "tongue"
+   },
+   "fx": [
+    [
+     "splat",
+     "end",
+     0
+    ]
+   ],
+   "hold": 0.4,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Like THIS? Blah!",
+     "say": "Like this? Blah!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0.9,
+     0
+    ],
+    "act": "sweat"
+   },
+   "animal": {
+    "mood": "angry"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Leo... never TEASE a crocodile!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "growl",
+     "end",
+     -0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I still have TEETH, Leo."
+    }
+   ]
+  }
+ ]
+}

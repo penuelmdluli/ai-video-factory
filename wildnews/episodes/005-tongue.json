@@ -1,0 +1,124 @@
+{
+ "id": "005-tongue",
+ "kind": "giraffe",
+ "name": "Gina",
+ "place": "savanna",
+ "voice": [
+  "bf_isabella",
+  1.05,
+  0.95
+ ],
+ "tease": "How long is a giraffe tongue?",
+ "caption": "A giraffe's tongue can grow to 53 cm, and the front is dark purple. Would you let a giraffe lick you? #WildNews #Animals #Cartoon",
+ "source": "https://bristolzoo.org.uk/news/7-amazing-facts-about-giraffes",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This tongue is HALF a METRE long!",
+     "say": "This tongue is half a meter long!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "animal": {
+    "mood": "smug"
+   },
+   "scoop": {
+    "mood": "happy"
+   },
+   "big": "53 CM",
+   "bigAt": 0.6,
+   "lines": [
+    {
+     "who": "animal",
+     "text": "And it's PURPLE, darling!"
+    },
+    {
+     "who": "scoop",
+     "text": "What can you DO with it?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "animal": {
+    "mood": "happy",
+    "anim": {
+     "lick": [
+      0,
+      1,
+      0.45,
+      0.75
+     ]
+    }
+   },
+   "scoop": {
+    "mood": "shock"
+   },
+   "music": 0,
+   "hold": 1.4,
+   "fx": [
+    [
+     "spring",
+     "start",
+     0.45
+    ],
+    [
+     "splat",
+     "start",
+     0.8
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "THIS!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "sad",
+    "act": "wet",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "My HAIR! My beautiful HAIR!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "hold": 0.6,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Ooh! Do ME next!"
+    }
+   ]
+  }
+ ]
+}

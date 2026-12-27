@@ -1,0 +1,116 @@
+{
+ "id": "008-meow",
+ "kind": "cheetah",
+ "name": "Chaz",
+ "place": "savanna",
+ "voice": [
+  "am_onyx",
+  1.05,
+  0.92
+ ],
+ "tease": "Hear a cheetah ROAR!",
+ "caption": "The fastest animal on land cannot roar. Cheetahs purr, like a house cat. Which animal has the wrong voice for its looks? #WildNews #Animals #Cartoon",
+ "source": "https://www.discoverwildlife.com/animal-facts/facts-about-animals",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "The FASTEST animal on land!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy",
+    "act": "arms"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Chaz! Let us hear you ROAR!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "calm"
+   },
+   "music": 0,
+   "hold": 0.9,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.15
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Meow.",
+     "say": "Me ow."
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "What was THAT?"
+    },
+    {
+     "who": "animal",
+     "text": "We CANNOT roar. We PURR."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "smug"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Here, KITTY, kitty, kitty!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "angry"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "growl",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I can still CATCH you, Leo."
+    }
+   ]
+  }
+ ]
+}
