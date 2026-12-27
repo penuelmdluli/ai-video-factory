@@ -1,10 +1,13 @@
 name: The Coalition Taxi autopilot
 
 # Posts approved episodes at about 07:00, 13:00 and 19:00 South African time. Approved means: the script is in
-# coalition-taxi/episodes. With nothing approved, nothing is posted. The later runs make up for ones GitHub drops.
+# coalition-taxi/episodes. With nothing approved, nothing is posted. GitHub often starts scheduled runs hours late or
+# drops them, so there are many chances per slot. autopilot.py posts only what is due, so the spare runs post nothing.
 on:
   schedule:
-    - cron: '52 4,5,10,11,16,17,18 * * *'
+    - cron: '42,57 4,10,16 * * *'
+    - cron: '12,27,42 5,11,17 * * *'
+    - cron: '12,42 6,7,12,13,18,19 * * *'
   # Any other push here is a test: it checks the scripts and makes sample.json, and posts nothing.
   push:
     branches: [main]
