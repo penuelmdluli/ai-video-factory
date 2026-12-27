@@ -1,7 +1,8 @@
-"""Post the next episode if one is due. Runs from .github/workflows/wildnews.yml.
+"""Fill the page's coming slots. Runs from .github/workflows/wildnews.yml.
 
-Slots are 09:00, 14:00 and 18:00 South African time: most followers are in South Asia, 3.5 hours ahead. Every run asks "how many should be up by now, and how many are?",
-so a run that GitHub starts late, skips or that fails is made up by the next one, and an extra run posts nothing.
+Slots are 09:00, 14:00 and 18:00 South African time: most followers are in South Asia, 3.5 hours ahead. A run hands Facebook one
+reel for every free slot of the next days, and Facebook publishes them by itself at the right time. So the page keeps going when
+GitHub's timer does not start (on 27 December 2026 it did not start all day). A slot that was missed today is made up at once.
 """
 import argparse
 import datetime as dt
@@ -22,6 +23,8 @@ SAST = dt.timezone(dt.timedelta(hours=2))
 SLOTS = (9, 14, 18)
 EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
+AHEAD = dt.timedelta(days=3)
+NOTICE = dt.timedelta(minutes=30)  # Facebook wants 10 minutes, and the reel has to be made first
 REPEAT_AFTER = dt.timedelta(days=45)
 GRAPH = "https://graph.facebook.com/v24.0"
 PAGE_ID = os.environ.get("FB_PAGE_ID", "112465853843545")
@@ -29,10 +32,18 @@ PAGE_ID = os.environ.get("FB_PAGE_ID", "112465853843545")
 
 def due(posted, now):
     """True when fewer reels went up today than the slots that have come round."""
-    times = [dt.datetime.fromisoformat(p["at"]) for p in posted]
+    times = [t for p in posted if (t := dt.datetime.fromisoformat(p["at"])) <= now]
     today = sum(t.astimezone(SAST).date() == (now + EARLY).astimezone(SAST).date() for t in times)
     local = (now + EARLY).astimezone(SAST)
     return today < sum(local.hour >= s for s in SLOTS) and (not times or now - max(times) >= GAP)
+
+
+def free(posted, now):
+    """The slots of the next days that have no reel yet."""
+    times = [dt.datetime.fromisoformat(p["at"]) for p in posted]
+    first = now.astimezone(SAST).replace(minute=0, second=0, microsecond=0)
+    hours = [first + dt.timedelta(hours=h) for h in range(1, AHEAD // dt.timedelta(hours=1) + 1)]
+    return [h for h in hours if h.hour in SLOTS and h - now >= NOTICE and all(abs(h - t) >= GAP for t in times)]
 
 
 def queue(posted, now):
@@ -117,14 +128,21 @@ def already_up(caption):
     return next((r["id"] for r in reels if words(r.get("description", "")) == words(caption)), None)
 
 
-def publish(video, caption):
+def not_out(posted, now):
+    """Reels whose time came in the last two days but that Facebook has not published."""
+    since = [p for p in posted if p.get("planned") and dt.timedelta(minutes=15) < now - dt.datetime.fromisoformat(p["at"]) < dt.timedelta(days=2)]
+    return [p["id"] for p in since if not call("GET", f"{GRAPH}/{p['video']}", params={"fields": "published"}).get("published")]
+
+
+def publish(video, caption, at=None):
     start = call("POST", f"{GRAPH}/{PAGE_ID}/video_reels", data={"upload_phase": "start"})
     vid = start["video_id"]
     with open(video, "rb") as fh:
         call("POST", f"https://rupload.facebook.com/video-upload/v24.0/{vid}", data=fh,
              headers={"offset": "0", "file_size": str(Path(video).stat().st_size), "Content-Type": "application/octet-stream"})
     call("POST", f"{GRAPH}/{PAGE_ID}/video_reels",
-         data={"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": caption})
+         data={"upload_phase": "finish", "video_id": vid, "description": caption,
+               **({"video_state": "SCHEDULED", "scheduled_publish_time": int(at.timestamp())} if at else {"video_state": "PUBLISHED"})})
     return vid
 
 
@@ -146,28 +164,46 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("--now", action="store_true", help="post even if no slot is due")
     a.add_argument("--dry-run", action="store_true", help="make the reel, post nothing")
-    a.add_argument("--due", action="store_true", help="only say whether a reel is due")
+    a.add_argument("--due", action="store_true", help="only say whether there is a reel to post or to schedule")
     a.add_argument("--check-key", action="store_true", help="test the key, post nothing")
     a.add_argument("--out", default="reel.mp4")
     o = a.parse_args()
     now = dt.datetime.now(dt.timezone.utc)
-    posted = json.loads(STATE.read_text()) if STATE.exists() else []
+    history = lambda: json.loads(STATE.read_text()) if STATE.exists() else []
     if o.check_key:
         check_key()
+        try:
+            for name in not_out(history(), now):
+                print(f"::warning::{name} was handed over in advance, but Facebook has not published it")
+        except (RuntimeError, requests.RequestException) as e:
+            print("::warning::Could not check the reels handed over in advance: " + (str(e) if isinstance(e, RuntimeError) else type(e).__name__))
         return
     if o.due:
-        print("yes" if due(posted, now) else "no")
+        print("yes" if due(history(), now) or (free(history(), now) and any(queue(history(), now))) else "no")
         return
-    if not (o.now or o.dry_run or due(posted, now)):
-        print("Nothing is due.")
-        return
-    fresh, old = queue(posted, now)
-    print(f"{len(fresh)} new episodes left")
     if not o.dry_run:
         page_key = use_page_key()
         if page_key:
             print(f"::add-mask::{page_key}")
             os.environ["FB_PAGE_TOKEN"] = page_key
+    if o.now or o.dry_run or due(history(), now):
+        if not one(history(), o):
+            sys.exit("No episode could be made. Add new files to wildnews/episodes.")
+    if o.now or o.dry_run:
+        return
+    for at in free(history(), now):
+        if at - dt.datetime.now(dt.timezone.utc) < NOTICE:
+            continue  # it came too close while the others were being made; the next run posts it late
+        if not one(history(), o, at):
+            print(f"::warning::no new episode for {at:%a %d %b %H:%M} and later")
+            break
+
+
+def one(posted, o, at=None):
+    """Make the next episode and post it, now or at a later time. False when there is none left."""
+    now = at or dt.datetime.now(dt.timezone.utc)
+    fresh, old = queue(posted, now)
+    print(f"{len(fresh)} new episodes left")
     for path in fresh + old:
         try:
             after = after_this(path, posted, now)
@@ -176,21 +212,25 @@ def main():
         except Exception as e:  # one broken episode must not stop the page
             print(f"::warning::skipped {path.name}: {e}")
     else:
-        sys.exit("No episode could be made. Add new files to wildnews/episodes.")
+        return False
     if o.dry_run:
-        return
+        return True
     vid = already_up(ep["caption"]) if path in fresh else None
-    live = True
+    planned = {}
     if vid:
         print("This one is already on the page, so it is only being recorded.")
+        now = dt.datetime.now(dt.timezone.utc)
     else:
-        vid = publish(o.out, ep["caption"])
+        vid = publish(o.out, ep["caption"], at)
+        planned = {"planned": True} if at else {}
     # Record it before waiting: from here a second attempt would be a double post.
     teased = {"next": after.stem} if after else {}
-    posted.append({"id": ep["id"], "at": now.isoformat(timespec="seconds"), "video": vid, **teased})
+    posted.append({"id": ep["id"], "at": now.astimezone(dt.timezone.utc).isoformat(timespec="seconds"), "video": vid, **planned, **teased})
     STATE.write_text(json.dumps(posted, indent=1) + "\n")
     live = wait_live(vid)
-    print(f"Posted {ep['id']}: https://www.facebook.com/reel/{vid}" + ("" if live else " (still processing)"))
+    print(f"::notice::{'Scheduled' if planned else 'Posted'} {ep['id']}: https://www.facebook.com/reel/{vid}"
+          + (f" for {at:%a %d %b %H:%M}" if planned else "") + ("" if live else " (still processing)"))
+    return True
 
 
 if __name__ == "__main__":

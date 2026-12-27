@@ -1,11 +1,12 @@
 # Wild News with Scoop
 
 Makes a cartoon reel and posts it to the Facebook page, three times a day (about 09:00, 14:00 and 18:00 South African time,
-which is 12:30, 17:30 and 21:30 in India, where most followers are). It runs on GitHub Actions: `.github/workflows/wildnews.yml`.
+which is 12:30, 17:30 and 21:30 in India, where most followers are). Reels are handed to Facebook up to three days ahead, and Facebook publishes them by itself.
+It runs on GitHub Actions: `.github/workflows/wildnews.yml`.
 No computer has to be on.
 
 - `episodes/`: one file per episode, posted in name order. An old one is repeated only after 45 days.
-- `posted.json`: what has been posted. The workflow updates it.
+- `posted.json`: what has been posted, and what Facebook will publish (`planned`, with a time still to come). To change a planned one, delete it in Facebook's planner and take it out here. The workflow updates it.
 - `python check.py`: checks every episode file. Run it before pushing new ones.
 - `python make.py episodes/001-cubes.json out.mp4`: makes one reel. Needs `VOICE_MODELS`, see the workflow.
 - `python -m unittest`: tests the schedule and the posting steps against a pretend Facebook.
@@ -13,7 +14,7 @@ No computer has to be on.
 
 **Page:** Mzansi Daily News (112465853843545), to be renamed Wild News with Scoop by Sabelo. The scripts go by the number, so a new name breaks nothing.
 **Key:** the page's access token lives in the repository secret `FB_PAGE_TOKEN_BLISSFUL_MOMENTS`. Never put it in a file.
-**Pause:** Actions, Wild News autopilot, the "..." menu, Disable workflow.
+**Pause:** Actions, Wild News autopilot, the "..." menu, Disable workflow. Reels already handed over still go out: delete those in Facebook's planner.
 
 ## Writing an episode
 Scoop the meerkat interviews one animal about one true, strange fact. Leo, the lion with the camera, ruins it. 10 to 17 seconds.

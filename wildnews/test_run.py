@@ -28,8 +28,32 @@ class Due(unittest.TestCase):
             self.assertEqual(run.due(posted, at(now)), want, now)
 
 
+class Ahead(unittest.TestCase):
+    def test_free_slots(self):
+        hours = lambda posted, now: [f"{h:%d %H}" for h in run.free(posted, at(now))]
+        self.assertEqual(hours([rec("a", "2027-01-05T06:50:00")], "2027-01-05T08:00:00")[:4], ["05 14", "05 18", "06 09", "06 14"])
+        self.assertEqual(len(hours([], "2027-01-05T08:00:00")), 9)
+        self.assertEqual(hours([], "2027-01-05T11:40:00")[0], "05 18")  # 14:00 is too close: the next run posts it late
+        taken = [rec("a", "2027-01-05T12:00:00"), rec("b", "2027-01-05T16:00:00")]
+        self.assertEqual(hours(taken, "2027-01-05T08:00:00")[0], "06 09")
+
+    def test_a_reel_handed_over_in_advance_counts_only_when_its_time_has_come(self):
+        ahead = [rec("a", "2027-01-05T07:00:00"), rec("b", "2027-01-05T12:00:00")]
+        self.assertFalse(run.due(ahead, at("2027-01-05T07:10:00")))
+        self.assertFalse(run.due(ahead, at("2027-01-05T12:05:00")))
+        self.assertTrue(run.due(ahead, at("2027-01-05T15:45:00")))
+
+
 class Post(unittest.TestCase):
-    def go(self, reels=(), page=None, refuse=False, broken=(), owner=False):
+    def test_fills_the_coming_days_once(self):
+        done, posts, err = self.go(args=())
+        sent = [c[2] for c in posts if (c[2] or {}).get("upload_phase") == "finish"]
+        self.assertEqual((done, err), (["001-a", "002-b"], None))
+        self.assertIn("SCHEDULED", [s["video_state"] for s in sent])
+        self.assertTrue(all(s["scheduled_publish_time"] > dt.datetime.now().timestamp() + 600 for s in sent if s["video_state"] == "SCHEDULED"))
+        self.assertEqual(len({p["at"] for p in self.state}), 2)
+
+    def go(self, reels=(), page=None, refuse=False, broken=(), owner=False, args=("--now",)):
         calls = []
 
         def call(method, url, **kw):
@@ -58,7 +82,7 @@ class Post(unittest.TestCase):
             for n in ("001-a", "002-b"):
                 (d / "episodes" / f"{n}.json").write_text(json.dumps({"id": n, "caption": n}))
             with mock.patch.multiple(run, HERE=d, STATE=d / "posted.json", call=call), mock.patch.object(run.make, "make", make), \
-                    mock.patch("sys.argv", ["run.py", "--now", "--out", str(d / "o.mp4")]), mock.patch.dict(os.environ, FB_PAGE_TOKEN="t"):
+                    mock.patch("sys.argv", ["run.py", *args, "--out", str(d / "o.mp4")]), mock.patch.dict(os.environ, FB_PAGE_TOKEN="t"):
                 err = None
                 try:
                     run.main()
