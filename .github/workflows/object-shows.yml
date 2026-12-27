@@ -8,7 +8,8 @@ name: Object shows autopilot
 on:
   schedule:
     - cron: '7,22,37,52 3-20 * * *'
-  # A change is tested here and posts nothing, unless the commit message says [post now] (the next episode of every show)
+  # A change is tested here and posts nothing, unless the commit message says [post now] (the next episode of every show),
+  # [post due] (only what a missed timer should have posted)
   # or [brand] (the pictures and text of the pages).
   push:
     branches: [main]
@@ -31,7 +32,7 @@ permissions:
   id-token: write
 
 env:
-  MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || 'test') || inputs.mode || 'due' }}
+  MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || contains(github.event.head_commit.message, '[post due]') && 'due' || 'test') || inputs.mode || 'due' }}
 
 jobs:
   plan:
