@@ -1,15 +1,15 @@
 name: Object shows autopilot
 
 # Inside My Phone, Fridge Life and The Family IT Guy: three reels a day each, at the South African hours in their show.json.
-# GitHub starts scheduled runs late and drops many (on 27 December 2026 it dropped a whole morning), so this looks every
-# 15 minutes and run.py posts only what is due. The spare runs stop after a few seconds.
+# Every run fills the free slots of the next five days, and Facebook publishes the reels by itself. So nothing is late when
+# GitHub drops scheduled runs, which it does (on 27 December 2026 it dropped the whole day).
 #
 # iVideo Studio keeps the page keys and only answers this file on the main branch. Renaming the file stops the posting.
 on:
   schedule:
-    - cron: '7,22,37,52 3-20 * * *'
+    - cron: '23 3-20 * * *'
   # A change is tested here and posts nothing, unless the commit message says [post now] (the next episode of every show),
-  # [post due] (only what a missed timer should have posted)
+  # [post due] (fill the coming days)
   # or [brand] (the pictures and text of the pages).
   push:
     branches: [main]
@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'due = post what is due, now = post the next one, test = make a video and post nothing'
+        description: 'due = fill the coming days, now = post the next one, test = make a video and post nothing'
         type: choice
         options: [due, now, test]
         default: due
@@ -78,7 +78,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.shows != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:

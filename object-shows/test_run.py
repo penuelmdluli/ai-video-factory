@@ -27,9 +27,20 @@ class Due(unittest.TestCase):
         ]:
             self.assertEqual(run.due(posted, at(now), [7, 13, 19]), want, now)
 
+    def test_scheduled_reels_do_not_hide_a_missed_slot(self):
+        later = [rec("a", "2027-01-05T17:00:00"), rec("b", "2027-01-06T05:00:00")]
+        self.assertTrue(run.due(later, at("2027-01-05T06:00:00"), [7, 13, 19]))
+
+    def test_free_slots(self):
+        now = at("2027-01-05T10:45:00")  # 12:45, too close to 13:00
+        want = lambda posted: [f"{h:%d %H}" for h in run.free(posted, now, [7, 13, 19])]
+        every = want([])
+        self.assertEqual((every[:3], every[-1], len(every)), (["05 19", "06 07", "06 13"], "10 07", 14))
+        self.assertEqual(want([rec("a", "2027-01-05T17:00:00"), rec("b", "2027-01-06T11:00:00")])[:2], ["06 07", "06 19"])
+
 
 class Post(unittest.TestCase):
-    def go(self, reels=(), refuse=False, broken=(), fails=False):
+    def go(self, *how, reels=(), refuse=False, broken=(), fails=False):
         calls = []
 
         def call(show, action, **kw):
@@ -52,7 +63,7 @@ class Post(unittest.TestCase):
             for n in ("001-a", "002-b"):
                 (show / "episodes" / f"{n}.json").write_text(json.dumps({"id": n, "caption": n}))
             with mock.patch.object(run, "SHOWS", Path(d)), mock.patch.object(run.studio, "call", call), mock.patch.object(run.make, "make", make), \
-                    mock.patch("sys.argv", ["run.py", "phone", "--now"]):
+                    mock.patch("sys.argv", ["run.py", "phone", *(how or ["--now"])]):
                 err = None
                 try:
                     run.main()
@@ -64,6 +75,12 @@ class Post(unittest.TestCase):
     def test_posts_and_records(self):
         self.assertEqual(self.go(), (["001-a"], 1, None))
         self.assertEqual(self.state[-1]["next"], "002-b")
+
+    def test_fills_the_coming_slots_until_the_bank_is_empty(self):
+        done, posts, err = self.go("--out", "x.mp4")
+        self.assertEqual((sorted(done), posts, err), (["001-a", "002-b"], 2, None))
+        times = [run.dt.datetime.fromisoformat(p["at"]) for p in self.state]
+        self.assertGreater(times[1], run.dt.datetime.now(run.dt.timezone.utc))
 
     def test_not_twice_when_the_record_was_lost(self):
         self.assertEqual(self.go(reels=[{"id": "5", "description": "001-a"}]), (["001-a"], 0, None))
