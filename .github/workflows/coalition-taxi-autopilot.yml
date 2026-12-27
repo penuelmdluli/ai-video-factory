@@ -1,13 +1,12 @@
 name: The Coalition Taxi autopilot
 
-# Posts approved episodes at about 07:00, 13:00 and 19:00 South African time. Approved means: the script is in
-# coalition-taxi/episodes. With nothing approved, nothing is posted. GitHub often starts scheduled runs hours late or
-# drops them, so there are many chances per slot. autopilot.py posts only what is due, so the spare runs post nothing.
+# Hands approved episodes to Facebook, which publishes them at 07:00, 13:00 and 19:00 South African time. Approved means:
+# the script is in coalition-taxi/episodes. With nothing approved, nothing is posted. A push with [post due] in the
+# message does it at once, and [post now] also posts the next episode immediately. GitHub's own timer often starts hours late or
+# not at all, so it is only a backup.
 on:
-  schedule:
-    - cron: '42,57 4,10,16 * * *'
-    - cron: '12,27,42 5,11,17 * * *'
-    - cron: '12,42 6,7,12,13,18,19 * * *'
+  schedule:  # only a backup
+    - cron: '12 3-19 * * *'
   # Any other push here is a test: it checks the scripts and makes sample.json, and posts nothing.
   push:
     branches: [main]
@@ -17,18 +16,18 @@ permissions:
   contents: write
 
 concurrency:
-  group: coalition-taxi-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post now]') && 'test' || 'post' }}
+  group: coalition-taxi-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post ') && 'test' || 'post' }}
   cancel-in-progress: false
 
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     defaults:
       run:
         working-directory: coalition-taxi
     env:
-      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || 'test') || 'due' }}
+      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || contains(github.event.head_commit.message, '[post due]') && 'due' || 'test') || 'due' }}
       FB_PAGE_ID: ${{ secrets.FB_PAGE_ID_MOTIVATION }}
     steps:
       - uses: actions/checkout@v4
@@ -43,7 +42,6 @@ jobs:
           pip install -q requests
           case "$MODE" in
             test) go=yes ;;
-            now) go=$(python autopilot.py --due --now) ;;
             *) go=$(python autopilot.py --due) ;;
           esac
           echo "go=$go" | tee -a "$GITHUB_OUTPUT"
@@ -83,7 +81,7 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_MOTIVATION }}
         run: |
           export VOICE_MODELS=~/models
-          python autopilot.py ${{ github.event_name == 'push' && '--now' || '' }}
+          if [ "$MODE" = now ]; then python autopilot.py --now; else python autopilot.py; fi
       - name: Remember what was posted
         # Also after a failure: the reel may be up even if a later check failed.
         if: always() && steps.plan.outputs.go == 'yes' && env.MODE != 'test'
