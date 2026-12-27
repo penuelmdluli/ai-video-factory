@@ -1,0 +1,99 @@
+name: The Coalition Taxi autopilot
+
+# Posts approved episodes at about 07:00, 13:00 and 19:00 South African time. Approved means: the script is in
+# coalition-taxi/episodes. With nothing approved, nothing is posted. The later runs make up for ones GitHub drops.
+on:
+  schedule:
+    - cron: '52 4,5,10,11,16,17,18 * * *'
+  # Any other push here is a test: it checks the scripts and makes sample.json, and posts nothing.
+  push:
+    branches: [main]
+    paths: ['coalition-taxi/**', '!coalition-taxi/posted.json', '.github/workflows/coalition-taxi-autopilot.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coalition-taxi-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post now]') && 'test' || 'post' }}
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: coalition-taxi
+    env:
+      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || 'test') || 'due' }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID_MOTIVATION }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'push' && github.sha || 'main' }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Is an episode due?
+        id: plan
+        run: |
+          pip install -q requests
+          case "$MODE" in
+            test) go=yes ;;
+            now) go=$(python autopilot.py --due --now) ;;
+            *) go=$(python autopilot.py --due) ;;
+          esac
+          echo "go=$go" | tee -a "$GITHUB_OUTPUT"
+      - name: Read the page's numbers and comments
+        continue-on-error: true
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_MOTIVATION }}
+        run: python page.py reels
+      - uses: actions/cache@v4
+        if: steps.plan.outputs.go == 'yes'
+        with:
+          path: ~/models
+          key: kokoro-v1.0
+      - name: Install the tools
+        if: steps.plan.outputs.go == 'yes'
+        run: |
+          mkdir -p ~/models && cd ~/models
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -f $f ] || curl -fsSL --retry 4 -o $f $base/$f; done
+          sha256sum -c - <<'SUMS'
+          7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx
+          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin
+          SUMS
+          cd "$GITHUB_WORKSPACE/coalition-taxi"
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q -r requirements.txt
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Test the studio
+        if: env.MODE == 'test'
+        run: |
+          export VOICE_MODELS=~/models
+          python check.py && python -m unittest && python make.py sample.json reel.mp4
+      - name: Make the reel and post it
+        if: steps.plan.outputs.go == 'yes' && env.MODE != 'test'
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_MOTIVATION }}
+        run: |
+          export VOICE_MODELS=~/models
+          python autopilot.py ${{ github.event_name == 'push' && '--now' || '' }}
+      - name: Remember what was posted
+        # Also after a failure: the reel may be up even if a later check failed.
+        if: always() && steps.plan.outputs.go == 'yes' && env.MODE != 'test'
+        run: |
+          [ -n "$(git status --porcelain posted.json)" ] || exit 0
+          git config user.name "coalition-taxi-autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted.json && git commit -qm "Coalition Taxi: posted $(python -c 'import json;print(json.load(open("posted.json"))[-1]["id"])')"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.plan.outputs.go == 'yes'
+        with:
+          name: reel
+          path: coalition-taxi/reel.mp4
+          retention-days: 7
+          if-no-files-found: ignore

@@ -1,0 +1,11 @@
+{
+ "id": "sample",
+ "caption": "A test of the studio, never posted. Satire: every character is made up.",
+ "shots": [
+  {"scene": "gogo", "lines": [{"who": "gogo", "text": "Is this thing ON?"}]},
+  {"scene": "cab", "lines": [{"who": "anc", "text": "I press this one!"}, {"who": "act", "text": "No, I press it!"}]},
+  {"scene": "roof", "crew": ["mk", "pa", "ifp"], "lines": [{"who": "da", "text": "Nobody asked US!"}, {"who": "mk", "text": "Move up!"}]},
+  {"scene": "fact", "icon": "taxi", "source": "Source: this is only a test", "lines": [{"who": "gogo", "text": "True story."}, {"who": "gogo", "text": "This is *ONLY A TEST*."}]},
+  {"scene": "next", "sign": "THE END", "lines": [{"who": "gogo", "text": "Now switch it off!"}]}
+ ]
+}

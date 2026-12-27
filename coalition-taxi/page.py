@@ -5,6 +5,7 @@ Uses the Facebook calls in big3yard/run.py, with this page's own key and id from
 """
 import json
 import os
+import subprocess
 import sys
 from pathlib import Path
 
@@ -30,7 +31,7 @@ def open_page():
 def attempt(what, *a, **kw):
     try:
         out = fb.call(*a, **kw)
-        note(f"{what}: done")
+        print(f"{what}: done")
         return out
     except RuntimeError as e:
         note(f"{what}: refused. {e}")
@@ -52,15 +53,20 @@ def check():
 
 
 def reels():
-    """How each reel is doing, and the comments on it, for the job log."""
-    data = attempt("reels", "GET", f"{fb.GRAPH}/{fb.PAGE_ID}/video_reels", params={"fields": "id,description,views,created_time", "limit": 10}) or {}
+    """How each reel is doing, for the job log. The log is public, so the comments are printed encrypted, as in big3yard/comments.py."""
+    data = attempt("reels", "GET", f"{fb.GRAPH}/{fb.PAGE_ID}/video_reels", params={"fields": "id,description,views,created_time", "limit": 30}) or {}
+    found = []
     for r in data.get("data", []):
-        if "Coalition Taxi" not in r.get("description", ""):
+        if "satire" not in r.get("description", "").lower():
             continue
-        note(f"reel {r['id']} {r.get('created_time')} views {r.get('views')}: {r['description'][:50]}")
-        c = attempt("comments", "GET", f"{fb.GRAPH}/{r['id']}/comments", params={"fields": "id,message,like_count,created_time", "limit": 50, "summary": "true"}) or {}
-        for m in c.get("data", []):
-            note(f"comment {m['id']} likes {m.get('like_count')}: {m.get('message', '')[:300]}")
+        c = attempt("comments", "GET", f"{fb.GRAPH}/{r['id']}/comments",
+                    params={"fields": "id,message,like_count,created_time,permalink_url", "limit": 50, "summary": "true"}) or {}
+        found += [{"reel": r["id"], **m} for m in c.get("data", [])]
+        print(f"reel {r['id']} {r.get('created_time')} views {r.get('views')} comments {c.get('summary', {}).get('total_count')}: {r['description'][:50]}")
+    if found:
+        out = subprocess.run(["openssl", "cms", "-encrypt", "-aes256", "-outform", "PEM", str(HERE.parent / "big3yard/comments-cert.pem")],
+                             input=json.dumps(found, ensure_ascii=False).encode(), capture_output=True, check=True)
+        print(out.stdout.decode())
 
 
 def recaption(episode):
