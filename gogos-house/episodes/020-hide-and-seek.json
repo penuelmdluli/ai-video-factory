@@ -1,0 +1,98 @@
+{
+ "id": "020-hide-and-seek",
+ "tease": "Vusi plays hide and seek!",
+ "caption": "What was your best hiding place as a kid? 🙈\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Let's play hide and SEEK!",
+     "mood": "happy",
+     "pose": "up"
+    },
+    {
+     "who": "vusi",
+     "text": "I'm the CHAMPION!",
+     "mood": "smug",
+     "pose": "up"
+    },
+    {
+     "who": "gogo",
+     "text": "Go hide. I will count.",
+     "mood": "smug",
+     "pose": "heart"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "scene": "card",
+   "text": "5 hours later",
+   "hold": 1.0,
+   "ev": [
+    {
+     "type": "tick",
+     "sfx": "ting"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "She will NEVER find me.",
+     "mood": "smug",
+     "gap": 0.5
+    }
+   ],
+   "place": "kitchen",
+   "hold": 0.7,
+   "ev": [
+    {
+     "type": "dark",
+     "after": 0
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "dolly",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Ahh. So QUIET today.",
+     "mood": "happy"
+    },
+    {
+     "who": "thandi",
+     "text": "Are you still looking for Vusi?",
+     "mood": "sus",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "No.",
+     "mood": "smug",
+     "gap": 0.6
+    }
+   ],
+   "place": "lounge",
+   "props": {
+    "gogo": "mug",
+    "dolly": "mug"
+   }
+  }
+ ]
+}

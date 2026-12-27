@@ -1,0 +1,124 @@
+{
+ "id": "010-the-meat",
+ "tease": "Vusi brings the meat!",
+ "caption": "Who in your family should never be trusted with the food? 🥩😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "I brought the MEAT!",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "Open the bag.",
+     "mood": "sus",
+     "pose": "hips"
+    },
+    {
+     "who": "vusi",
+     "text": "It's... ICE.",
+     "mood": "guilty",
+     "gap": 0.4
+    }
+   ],
+   "place": "yard",
+   "props": {
+    "vusi": "meat"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "And UNDER the ice?",
+     "mood": "angry"
+    },
+    {
+     "who": "vusi",
+     "text": "...More ice.",
+     "mood": "guilty",
+     "gap": 0.5,
+     "react": {
+      "gogo": "shock"
+     }
+    }
+   ],
+   "place": "yard",
+   "props": {
+    "gogo": "spoon",
+    "vusi": "meat"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "You ate it in the CAR?!",
+     "mood": "shock",
+     "pose": "pointR"
+    },
+    {
+     "who": "vusi",
+     "text": "It was a LONG drive!",
+     "mood": "sad",
+     "pose": "shrug"
+    }
+   ],
+   "place": "yard"
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "He lives with US!",
+     "mood": "shock",
+     "pose": "shrug",
+     "react": {
+      "gogo": "shock"
+     }
+    },
+    {
+     "who": "gogo",
+     "text": "RUN.",
+     "mood": "angry",
+     "gap": 0.5
+    }
+   ],
+   "place": "yard",
+   "props": {
+    "gogo": "spoon"
+   },
+   "ev": [
+    {
+     "type": "jump",
+     "who": "vusi",
+     "on": 1,
+     "plus": 0.2
+    },
+    {
+     "type": "shake",
+     "on": 1
+    }
+   ]
+  }
+ ]
+}

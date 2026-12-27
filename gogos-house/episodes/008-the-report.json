@@ -1,0 +1,117 @@
+{
+ "id": "008-the-report",
+ "tease": "Junior gets his school report!",
+ "caption": "What did your teachers always write on your report? Be honest. 📝😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "It says my maths is very CREATIVE!",
+     "mood": "happy",
+     "say": "It says my maths is very creative!"
+    },
+    {
+     "who": "gogo",
+     "text": "Oh! Well done!",
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "props": {
+    "jun": "paper"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "That means you FAILED.",
+     "mood": "smug",
+     "pose": "fold"
+    },
+    {
+     "who": "jun",
+     "text": "CREATIVELY!",
+     "mood": "happy",
+     "pose": "hold"
+    }
+   ],
+   "props": {
+    "jun": "paper"
+   }
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "She also says I talk too MUCH.",
+     "mood": "guilty"
+    },
+    {
+     "who": "gogo",
+     "text": "Where did he get THAT from?",
+     "mood": "sus",
+     "pose": "think"
+    },
+    {
+     "who": "vusi",
+     "text": "When I was young, I talked ALL day!",
+     "mood": "happy",
+     "pose": "shrug",
+     "react": {
+      "gogo": "calm",
+      "jun": "calm"
+     }
+    }
+   ],
+   "props": {
+    "jun": "paper"
+   }
+  },
+  {
+   "cast": [
+    "jun",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "She wants to see YOU too, uncle.",
+     "mood": "smug"
+    },
+    {
+     "who": "vusi",
+     "text": "ME? Why?!",
+     "mood": "shock",
+     "pose": "heart"
+    },
+    {
+     "who": "jun",
+     "text": "Your library book is THIRTY years late.",
+     "mood": "smug",
+     "prop": "book",
+     "react": {
+      "vusi": "guilty"
+     }
+    }
+   ],
+   "props": {
+    "jun": "paper"
+   }
+  }
+ ]
+}

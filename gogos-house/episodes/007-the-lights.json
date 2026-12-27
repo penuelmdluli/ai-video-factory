@@ -1,0 +1,105 @@
+{
+ "id": "007-the-lights",
+ "tease": "Gogo saves electricity!",
+ "caption": "What did your parents always shout about: the lights, the door or the fridge? 💡\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "WHO left the light on?!",
+     "mood": "angry"
+    },
+    {
+     "who": "vusi",
+     "text": "Gogo... that's the SUN.",
+     "mood": "calm",
+     "pose": "pointL"
+    },
+    {
+     "who": "gogo",
+     "text": "Then switch it OFF!",
+     "mood": "angry"
+    }
+   ],
+   "props": {
+    "gogo": "spoon"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Why are we sitting in the DARK?",
+     "mood": "sus",
+     "gap": 0.5
+    },
+    {
+     "who": "gogo",
+     "text": "We are saving MONEY.",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "Who is EATING?!",
+     "mood": "shock",
+     "gap": 1.4
+    }
+   ],
+   "place": "lounge",
+   "ev": [
+    {
+     "type": "dark",
+     "after": 0
+    },
+    {
+     "type": "title",
+     "text": "CRUNCH!",
+     "after": 2,
+     "plus": 0.25,
+     "sfx": "bite",
+     "y": 520,
+     "len": 1.0
+    }
+   ]
+  },
+  {
+   "cast": [
+    "dolly",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "dolly",
+     "text": "The dark makes me HUNGRY!",
+     "mood": "guilty"
+    },
+    {
+     "who": "gogo",
+     "text": "Lights ON. Kitchen LOCKED.",
+     "mood": "angry",
+     "pose": "hold",
+     "prop": "key"
+    }
+   ],
+   "props": {
+    "dolly": "bone"
+   },
+   "ev": [
+    {
+     "type": "shake",
+     "after": 0
+    }
+   ]
+  }
+ ]
+}

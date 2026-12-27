@@ -1,0 +1,106 @@
+{
+ "id": "013-directions",
+ "tease": "Gogo gives directions!",
+ "caption": "Who gives the worst directions in your family? 🗺️😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "How do I get to Auntie Rose?",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "Turn left at the BIG tree.",
+     "mood": "calm",
+     "pose": "pointL"
+    },
+    {
+     "who": "thandi",
+     "text": "I don't see a tree.",
+     "mood": "sus"
+    },
+    {
+     "who": "gogo",
+     "text": "They cut it down in 1987.",
+     "mood": "calm",
+     "pose": "shrug",
+     "say": "They cut it down, in nineteen eighty seven.",
+     "react": {
+      "thandi": "shock"
+     }
+    }
+   ],
+   "place": "yard",
+   "props": {
+    "thandi": "phone"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Then go right at the BLUE house.",
+     "mood": "calm",
+     "pose": "pointR"
+    },
+    {
+     "who": "jun",
+     "text": "That house is GREEN!",
+     "mood": "shock",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "It USED to be blue!",
+     "mood": "angry",
+     "pose": "hips"
+    }
+   ],
+   "place": "yard"
+  },
+  {
+   "cast": [
+    "vusi",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "I followed her directions ONCE.",
+     "mood": "sad",
+     "pose": "heart"
+    },
+    {
+     "who": "thandi",
+     "text": "And?",
+     "mood": "sus"
+    },
+    {
+     "who": "vusi",
+     "text": "I was gone for a WEEK.",
+     "mood": "sad",
+     "gap": 0.5,
+     "pose": "head",
+     "react": {
+      "thandi": "shock"
+     }
+    }
+   ],
+   "place": "yard",
+   "props": {
+    "thandi": "phone"
+   },
+   "music": "low"
+  }
+ ]
+}

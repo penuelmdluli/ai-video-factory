@@ -1,0 +1,82 @@
+{
+ "id": "021-twenty-one",
+ "tease": "How old IS Gogo?",
+ "caption": "How old would you be if you had to guess from how you feel today? 🎂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Happy BIRTHDAY! How old are you?",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "Twenty-ONE.",
+     "mood": "smug",
+     "pose": "heart"
+    }
+   ],
+   "props": {
+    "jun": "cake"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "dolly"
+   ],
+   "lines": [
+    {
+     "who": "dolly",
+     "text": "We are TWINS. I'm SEVENTY.",
+     "mood": "sus",
+     "pose": "hips"
+    },
+    {
+     "who": "gogo",
+     "text": "You were born FASTER.",
+     "mood": "smug",
+     "pose": "shrug",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Gogo, I'm your SON. I'm forty-FIVE!",
+     "mood": "shock",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "You were a very EARLY baby.",
+     "mood": "smug",
+     "gap": 0.7,
+     "pose": "heart",
+     "react": {
+      "vusi": "shock"
+     }
+    }
+   ],
+   "ev": [
+    {
+     "type": "cricket",
+     "after": 1,
+     "plus": 0.1,
+     "sfx": "cricket"
+    }
+   ]
+  }
+ ]
+}

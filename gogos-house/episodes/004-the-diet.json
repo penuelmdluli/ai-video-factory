@@ -1,0 +1,115 @@
+{
+ "id": "004-the-diet",
+ "tease": "Uncle Vusi goes on a diet!",
+ "caption": "Is a pizza with tomato on it a salad? Uncle Vusi says yes. 🍕😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "This scale is BROKEN!",
+     "mood": "shock",
+     "pose": "head"
+    },
+    {
+     "who": "gogo",
+     "text": "What did you eat today?",
+     "mood": "sus",
+     "pose": "hips"
+    },
+    {
+     "who": "vusi",
+     "text": "Just ONE salad!",
+     "mood": "happy",
+     "pose": "heart"
+    }
+   ],
+   "floor": [
+    [
+     "scale",
+     285,
+     1716
+    ]
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "It was on a PIZZA!",
+     "mood": "happy",
+     "pose": "pointR"
+    },
+    {
+     "who": "vusi",
+     "text": "Tomato. Cheese. SALAD!",
+     "mood": "smug"
+    }
+   ],
+   "props": {
+    "vusi": "pizza"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "And the carrot CAKE?",
+     "mood": "sus",
+     "pose": "hips"
+    },
+    {
+     "who": "vusi",
+     "text": "It's a VEGETABLE! It's in the name!",
+     "mood": "smug"
+    }
+   ],
+   "props": {
+    "vusi": "cake"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Tonight, you get my SPECIAL salad.",
+     "mood": "smug"
+    },
+    {
+     "who": "vusi",
+     "text": "This plate is EMPTY!",
+     "mood": "shock",
+     "pose": "head"
+    },
+    {
+     "who": "gogo",
+     "text": "You already ATE it.",
+     "mood": "angry",
+     "gap": 0.5,
+     "react": {
+      "vusi": "sad"
+     }
+    }
+   ],
+   "props": {
+    "gogo": "plate"
+   }
+  }
+ ]
+}

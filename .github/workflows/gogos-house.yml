@@ -1,7 +1,7 @@
 name: Gogo's House page
 
-# Nothing goes out by itself: an episode is posted only when a commit message says [post episode-N],
-# and that is written only after Sabelo has approved it. [brand] sets the page's pictures and text.
+# The daily episodes go out from gogos-house-daily.yml. This one is for the page itself: [brand] sets the pictures
+# and text, [cover] the cover and text only, and [post episode-N] posts one finished video by hand.
 # The message must also name the page, [page pawsome] or [page news]. Any other push only checks both keys.
 on:
   push:
@@ -35,6 +35,7 @@ jobs:
           if [ -z "$page" ]; then python page.py pawsome check; python page.py news check; exit; fi
           case "$MSG" in *"[backup]"*) python page.py "$page" backup ;; esac
           case "$MSG" in *"[brand]"*) python page.py "$page" brand ;; esac
+          case "$MSG" in *"[cover]"*) python page.py "$page" cover ;; esac
           ep=$(printf %s "$MSG" | grep -oE '\[post episode-[0-9]+\]' | head -1 | grep -oE 'episode-[0-9]+' || true)
           if [ -n "$ep" ]; then python page.py "$page" post "$ep"; fi
       - name: Keep the copy of the page on this branch

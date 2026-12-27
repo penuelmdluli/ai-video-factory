@@ -1,0 +1,82 @@
+{
+ "id": "019-the-recipe",
+ "tease": "Gogo's secret recipe is OUT!",
+ "caption": "What dish can nobody make like your grandma? 🍲\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "How much salt do I add?",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "Until my elbow gets TIRED.",
+     "mood": "calm"
+    }
+   ],
+   "props": {
+    "thandi": "phone",
+    "gogo": "spoon"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "And the SECRET ingredient?",
+     "mood": "sus",
+     "pose": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "LOVE.",
+     "mood": "smug",
+     "gap": 0.4,
+     "pose": "heart"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Then why does this bag say TAKEOUT?",
+     "mood": "smug",
+     "react": {
+      "gogo": "shock"
+     }
+    },
+    {
+     "who": "gogo",
+     "text": "...They ALSO use love.",
+     "mood": "guilty",
+     "gap": 0.9
+    }
+   ],
+   "props": {
+    "jun": "takeout"
+   },
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 1,
+     "plus": 0.05
+    }
+   ]
+  }
+ ]
+}

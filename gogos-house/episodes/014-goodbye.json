@@ -1,0 +1,132 @@
+{
+ "id": "014-goodbye",
+ "tease": "The longest goodbye ever!",
+ "caption": "How long does it take your family to say goodbye at the door? ⏰\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "dolly"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "OK! We are LEAVING now!",
+     "mood": "happy",
+     "pose": "wave"
+    },
+    {
+     "who": "dolly",
+     "text": "Wait! Did you hear about ROSE?",
+     "mood": "smug",
+     "pose": "mouth",
+     "react": {
+      "gogo": "shock"
+     }
+    }
+   ],
+   "place": "yard",
+   "moods": {
+    "dolly": "cool"
+   }
+  },
+  {
+   "scene": "card",
+   "text": "1 hour later",
+   "hold": 1.0,
+   "ev": [
+    {
+     "type": "tick",
+     "sfx": "ting"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "dolly"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "And THAT is why she sold the goat!",
+     "mood": "shock",
+     "pose": "shrug"
+    },
+    {
+     "who": "dolly",
+     "text": "NO!",
+     "mood": "shock",
+     "pose": "head"
+    }
+   ],
+   "place": "yard"
+  },
+  {
+   "cast": [
+    "jun",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "I was SMALLER when this started.",
+     "mood": "sad",
+     "pose": "think"
+    },
+    {
+     "who": "thandi",
+     "text": "My phone DIED. Then I did.",
+     "mood": "sad"
+    }
+   ],
+   "place": "yard",
+   "props": {
+    "thandi": "phone"
+   }
+  },
+  {
+   "scene": "card",
+   "text": "3 hours later",
+   "hold": 1.0,
+   "ev": [
+    {
+     "type": "tick",
+     "sfx": "ting"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "dolly",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "OK, sister! Goodbye!",
+     "mood": "happy",
+     "pose": "wave"
+    },
+    {
+     "who": "dolly",
+     "text": "Goodbye! I'll MISS you!",
+     "mood": "sad",
+     "pose": "heart"
+    },
+    {
+     "who": "jun",
+     "text": "You live in the SAME house!",
+     "mood": "angry",
+     "pose": "shrug",
+     "react": {
+      "gogo": "shock",
+      "dolly": "shock"
+     }
+    }
+   ],
+   "place": "yard"
+  }
+ ]
+}

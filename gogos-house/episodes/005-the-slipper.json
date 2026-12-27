@@ -1,0 +1,149 @@
+{
+ "id": "005-the-slipper",
+ "tease": "Junior breaks Gogo's vase!",
+ "caption": "What was your grandma's secret weapon: the slipper, the spoon or the LOOK? 👀\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Oh no. Gogo's VASE.",
+     "mood": "shock",
+     "pose": "head",
+     "gap": 0.7
+    },
+    {
+     "who": "thandi",
+     "text": "RUN. I will remember you.",
+     "mood": "sad",
+     "pose": "heart"
+    }
+   ],
+   "place": "lounge",
+   "floor": [
+    [
+     "vase",
+     540,
+     1740
+    ]
+   ],
+   "moods": {
+    "jun": "shock",
+    "thandi": "shock"
+   },
+   "ev": [
+    {
+     "type": "break",
+     "plus": 0.1
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Hide! She can SMELL fear!",
+     "mood": "shock",
+     "pose": "mouth"
+    },
+    {
+     "who": "jun",
+     "text": "Relax! She's OUT! We have an hour!",
+     "mood": "smug",
+     "pose": "shrug"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "cast": [
+    "vusi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "JUNIOR!",
+     "mood": "angry",
+     "react": {
+      "vusi": "shock",
+      "jun": "shock"
+     },
+     "poses": {
+      "jun": "head"
+     }
+    }
+   ],
+   "place": "lounge",
+   "hold": 2.1,
+   "ev": [
+    {
+     "type": "slipper",
+     "who": "vusi",
+     "after": 1,
+     "plus": 0.15
+    },
+    {
+     "type": "title",
+     "text": "WHOOSH!",
+     "after": 1,
+     "plus": 0.2,
+     "y": 430,
+     "len": 0.75
+    },
+    {
+     "type": "title",
+     "text": "OUCH!",
+     "after": 1,
+     "plus": 1.05,
+     "y": 460,
+     "len": 0.9
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "How did it turn CORNERS?!",
+     "mood": "shock",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "Forty years of PRACTICE.",
+     "mood": "smug"
+    },
+    {
+     "who": "vusi",
+     "text": "But why hit ME?!",
+     "mood": "sad",
+     "pose": "head"
+    },
+    {
+     "who": "gogo",
+     "text": "THAT was for the chicken.",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ],
+   "place": "lounge",
+   "props": {
+    "gogo": "slipper"
+   }
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "022-new-year",
+ "tease": "The family makes New Year promises!",
+ "caption": "Which New Year promise did you break first? 🎆😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "expires": "2027-01-04",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "thandi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "No more eating at NIGHT!",
+     "mood": "happy",
+     "pose": "heart"
+    },
+    {
+     "who": "thandi",
+     "text": "No more PHONE!",
+     "mood": "happy",
+     "pose": "up"
+    },
+    {
+     "who": "jun",
+     "text": "No more FILMING people!",
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "cast": [
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "And I will never SHOUT again.",
+     "mood": "calm",
+     "pose": "heart"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "scene": "card",
+   "text": "10 seconds later",
+   "hold": 1.0,
+   "ev": [
+    {
+     "type": "tick",
+     "sfx": "ting"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "WHO ATE MY CHICKEN?!",
+     "mood": "angry",
+     "say": "Who! Ate my chicken?!"
+    }
+   ],
+   "props": {
+    "gogo": "spoon"
+   },
+   "ev": [
+    {
+     "type": "shake",
+     "on": 0
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "thandi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "all",
+     "text": "Happy New YEAR!",
+     "mood": "guilty",
+     "gap": 0.6
+    }
+   ],
+   "place": "lounge",
+   "props": {
+    "vusi": "bone",
+    "thandi": "phone",
+    "jun": "selfie"
+   },
+   "moods": {
+    "vusi": "guilty",
+    "thandi": "guilty",
+    "jun": "happy"
+   },
+   "hold": 0.6
+  }
+ ],
+ "from": "2026-12-31"
+}

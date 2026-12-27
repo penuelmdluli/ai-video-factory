@@ -1,6 +1,6 @@
-"""The Gogo's House Facebook page: check it, brand it, or post one episode that Sabelo approved.
+"""The Gogo's House Facebook page: check it, brand it, or post one video by hand.
 
-Usage: python page.py pawsome|news check | backup | brand | post episode-1
+Usage: python page.py pawsome|news check | backup | brand | cover | post episode-1
 Uses the Facebook calls in big3yard/run.py, with the chosen page's own key from the environment.
 """
 import json
@@ -17,7 +17,7 @@ PAGES = {
     "pawsome": dict(key="KEY_PAWSOME", names=("Pawsome Daily", "Gogo's House"), brand=True),
     "news": dict(key="KEY_NEWS", names=("Mzansi Daily News",), brand=False),
 }
-ABOUT = "Everybody eats. Nobody confesses. South African family comedy cartoons with Gogo, Uncle Vusi, Thandi and Junior."
+ABOUT = "Gogo means grandma. Everybody eats, nobody confesses. New family comedy cartoons every day."
 DESCRIPTION = ("Gogo runs the kitchen, the grocery money never lasts, and everyone has an excuse. Gogo's House is an original "
                "South African family comedy cartoon. All characters are made up.")
 
@@ -76,6 +76,11 @@ def backup():
 def brand():
     with open(HERE / "branding/profile.png", "rb") as f:
         attempt("profile picture", "POST", f"{fb.GRAPH}/{fb.PAGE_ID}/picture", files={"source": f})
+    cover()
+
+
+def cover():
+    """The cover and the text, without a new profile picture (that would show as a post)."""
     with open(HERE / "branding/cover.png", "rb") as f:
         photo = attempt("cover upload", "POST", f"{fb.GRAPH}/{fb.PAGE_ID}/photos", data={"published": "false"}, files={"source": f})
     if photo:
@@ -98,7 +103,7 @@ def post(episode):
 
 if __name__ == "__main__":
     which, action, *rest = sys.argv[1:]
-    if action == "brand" and not PAGES[which]["brand"]:
+    if action in ("brand", "cover") and not PAGES[which]["brand"]:
         sys.exit("::error::This page keeps its own name and pictures. Nothing was changed.")
     open_page(which)
-    {"check": check, "backup": backup, "brand": brand, "post": post}[action](*rest)
+    {"check": check, "backup": backup, "brand": brand, "cover": cover, "post": post}[action](*rest)

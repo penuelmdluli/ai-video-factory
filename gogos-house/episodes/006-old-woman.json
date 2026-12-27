@@ -1,0 +1,106 @@
+{
+ "id": "006-old-woman",
+ "tease": "Gogo finds the camera!",
+ "caption": "What is the funniest thing your grandparents ever did with a phone? 📱😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "There's an OLD WOMAN in my phone!",
+     "mood": "shock"
+    },
+    {
+     "who": "thandi",
+     "text": "Gogo... that's the CAMERA.",
+     "mood": "calm",
+     "pose": "fold"
+    },
+    {
+     "who": "gogo",
+     "text": "Then the camera is LYING!",
+     "mood": "angry"
+    }
+   ],
+   "props": {
+    "gogo": "phone"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Wait. I'll add a FILTER.",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "Ooh! Who is SHE?!",
+     "mood": "happy",
+     "pose": "heart"
+    }
+   ],
+   "props": {
+    "thandi": "phone"
+   }
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Gogo, you're LIVE! Ten THOUSAND people!",
+     "mood": "shock",
+     "pose": "pointR"
+    },
+    {
+     "who": "gogo",
+     "text": "They can SEE me?!",
+     "mood": "shock",
+     "pose": "head"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Good.",
+     "mood": "sus",
+     "gap": 0.8
+    },
+    {
+     "who": "gogo",
+     "text": "WHO ATE MY CHICKEN?!",
+     "mood": "angry",
+     "gap": 0.5,
+     "say": "Who! Ate my chicken?!"
+    }
+   ],
+   "props": {
+    "gogo": "spoon"
+   },
+   "music": "stop",
+   "ev": [
+    {
+     "type": "shake",
+     "on": 1
+    }
+   ]
+  }
+ ]
+}

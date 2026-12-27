@@ -1,0 +1,97 @@
+{
+ "id": "009-the-remote",
+ "tease": "The TV remote is missing!",
+ "caption": "Who controls the TV remote in your house? 📺👀\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "WHO took the remote?!",
+     "mood": "angry",
+     "pose": "hips"
+    },
+    {
+     "who": "thandi",
+     "text": "It's in your HAND.",
+     "mood": "calm",
+     "pose": "pointL",
+     "prop": "none"
+    },
+    {
+     "who": "vusi",
+     "text": "...It was HIDING.",
+     "mood": "guilty",
+     "gap": 0.5
+    }
+   ],
+   "place": "lounge",
+   "props": {
+    "vusi": "remote"
+   }
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Don't touch it! I'm watching my SHOW!",
+     "mood": "angry",
+     "pose": "hips"
+    },
+    {
+     "who": "vusi",
+     "text": "You were SLEEPING!",
+     "mood": "angry",
+     "pose": "pointR"
+    },
+    {
+     "who": "gogo",
+     "text": "I was resting my EYES.",
+     "mood": "smug",
+     "pose": "heart"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "So what happened in the show?",
+     "mood": "sus",
+     "pose": "fold"
+    },
+    {
+     "who": "gogo",
+     "text": "They all... SNORED.",
+     "mood": "guilty",
+     "gap": 0.7,
+     "react": {
+      "jun": "smug"
+     }
+    }
+   ],
+   "place": "lounge",
+   "ev": [
+    {
+     "type": "cricket",
+     "after": 1,
+     "plus": 0.1,
+     "sfx": "cricket"
+    }
+   ]
+  }
+ ]
+}
