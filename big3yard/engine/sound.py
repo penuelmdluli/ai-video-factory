@@ -79,7 +79,8 @@ def build(work):
 
     # The music drops out just before the last line, so the punchline lands.
     gain = np.ones(N)
-    last = tl["ph"][-1]
+    closing = {s["i"] for s in tl["sh"] if s["scene"] == "next"}
+    last = [p for p in tl["ph"] if p["i"] not in closing][-1]
     gain[int(max(0, last["a"] - 0.35) * SR):int(last["b"] * SR)] = 0.12
     gain = np.convolve(gain, np.ones(882) / 882, "same")
 
@@ -115,7 +116,7 @@ def build(work):
             crowd(t + 0.05, 1.3, 0.2)
         if s["scene"] == "drop":
             whoosh(s["a"], s["b"] - s["a"], 0.35)
-        if s["scene"] == "var":
+        if s["scene"] in ("var", "next"):
             ting(says[-1]["b"])
         if s.get("steal"):
             t, i = s["a"] + 0.2, 0

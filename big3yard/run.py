@@ -48,7 +48,19 @@ def queue(posted, now):
             fresh.append((not dated, f))  # news first, while it is still news
         elif not dated and now - last[f.stem] >= REPEAT_AFTER:
             old.append((last[f.stem], f))
-    return [f for _, f in sorted(fresh)], [f for _, f in sorted(old)]
+    # The last reel told people what comes next. Keep that promise, even if newer episodes were added since.
+    promised = posted[-1].get("next") if posted else None
+    first = lambda q: sorted((f for _, f in sorted(q)), key=lambda f: f.stem != promised)
+    return first(fresh), first(old)
+
+
+def after_this(path, posted, now):
+    """The episode that comes next, and when, for the closing shot."""
+    fresh, old = queue(posted, now)
+    rest = [f for f in fresh + old if f != path]
+    hour = (now + EARLY).astimezone(SAST).hour
+    when = "THIS AFTERNOON" if SLOTS[0] <= hour < SLOTS[1] else "TONIGHT" if SLOTS[1] <= hour < SLOTS[2] else "TOMORROW MORNING" if hour >= SLOTS[2] else "THIS MORNING"
+    return (rest[0] if rest else None), when
 
 
 def call(method, url, **kw):
@@ -163,7 +175,8 @@ def main():
             os.environ["FB_PAGE_TOKEN"] = page_key
     for path in fresh + old:
         try:
-            ep = make.make(path, o.out)
+            after, when = after_this(path, posted, now)
+            ep = make.make(path, o.out, after=after, when=when)
             break
         except Exception as e:  # one broken episode must not stop the page
             print(f"::warning::skipped {path.name}: {e}")
@@ -178,7 +191,8 @@ def main():
     else:
         vid = publish(o.out, ep["caption"])
     # Record it before waiting: from here a second attempt would be a double post.
-    posted.append({"id": ep["id"], "at": now.isoformat(timespec="seconds"), "video": vid})
+    teased = {"next": after.stem} if after and "ready" not in ep else {}
+    posted.append({"id": ep["id"], "at": now.isoformat(timespec="seconds"), "video": vid, **teased})
     STATE.write_text(json.dumps(posted, indent=1) + "\n")
     live = wait_live(vid)
     print(f"Posted {ep['id']}: https://www.facebook.com/reel/{vid}" + ("" if live else " (still processing)"))

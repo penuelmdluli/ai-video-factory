@@ -1,6 +1,7 @@
 """Check episode files. Run: python check.py [file ...]   (no arguments checks them all)"""
 import datetime
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -8,6 +9,8 @@ HERE = Path(__file__).parent
 FANS = {"sun", "pir", "chf"}
 MOODS = {"calm", "brag", "point", "angry", "shock", "laugh", "sad", "cry", "smug", "think", "sing"}
 PROPS = {"trophy", "phone", "meat", "vuvuzela", "cash", "list", "remote", "pot", "whistle", "drink"}
+# Facebook shows a post to fewer people when it asks for tags, likes, shares, votes or comments outright.
+BAIT = re.compile(r"\b(tag (a|the|your|them|someone|that)|share (this|if|with)|like (this|if)|vote|comment|type (yes|no|1)|drop (yours|a|your)|double tap)\b", re.I)
 PLACES = {"villa", "street", "stadium", "lounge", "braai", "taxi"}
 
 
@@ -17,6 +20,9 @@ def problems(ep, name):
     bad(ep.get("id") == name, f"id must be {name}")
     bad(0 < len(ep.get("caption", "")) <= 600, "caption must have 1 to 600 characters")
     bad("http" not in ep.get("caption", ""), "no links in captions")
+    bad(not BAIT.search(ep.get("caption", "")), "caption asks for tags, likes, shares, votes or comments; ask a football question instead")
+    bad("?" in ep.get("caption", ""), "caption must ask a question")
+    bad(0 < len(ep.get("tease", "")) <= 40, "tease must have 1 to 40 characters")
     for day in ("from", "expires"):
         if day in ep:
             datetime.date.fromisoformat(ep[day])
