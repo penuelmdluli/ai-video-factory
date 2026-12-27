@@ -1,0 +1,28 @@
+name: Page check (read only)
+
+# Asks which Facebook pages our saved keys open. Posts and changes nothing.
+on:
+  push:
+    branches: [page-check]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python page-check/check.py
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          K_HEALTH_WELLNESS: ${{ secrets.FB_PAGE_TOKEN_HEALTH_WELLNESS }}
+          K_LIMITLESS_YOU: ${{ secrets.FB_PAGE_TOKEN_LIMITLESS_YOU }}
+          K_SA_PULSE: ${{ secrets.FB_PAGE_TOKEN_SA_PULSE }}
+          K_AI_TRADING: ${{ secrets.FB_PAGE_TOKEN_AI_TRADING }}
+          K_DAILY_BREAKDOWN: ${{ secrets.FB_PAGE_TOKEN_DAILY_BREAKDOWN }}
+          K_SHOPMO_PRODUCTS: ${{ secrets.FB_PAGE_TOKEN_SHOPMO_PRODUCTS }}
+          K_POP_CULTURE_BUZZ: ${{ secrets.FB_PAGE_TOKEN_POP_CULTURE_BUZZ }}
+          K_PENUEL: ${{ secrets.FB_PAGE_TOKEN_PENUEL }}
+          K_MZANSI_BABY_STARS: ${{ secrets.FB_PAGE_TOKEN_MZANSI_BABY_STARS }}
