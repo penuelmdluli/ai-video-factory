@@ -39,7 +39,7 @@ def make(path, out, work=None, after=None, stills=False):
     subprocess.run(["node", str(HERE / "engine/shoot.js"), str(work), "all"], check=True, env=env)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", str(work / "fr/%05d.jpg"), "-i", str(work / "mix.wav"),
                     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-g", "60",
-                    "-af", "volume=-1dB,alimiter=limit=0.7:level=false:attack=3:release=60",  # room for AAC, which overshoots loud peaks
+                    "-af", "volume=-1dB,alimiter=limit=0.6:level=false:attack=3:release=60",  # room for AAC, which overshoots loud peaks
                     "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out)], check=True)
     print(f"{ep['id']}: {length:.1f} s, {Path(out).stat().st_size / 1e6:.1f} MB")
     return ep
