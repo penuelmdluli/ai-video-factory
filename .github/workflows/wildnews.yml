@@ -1,10 +1,15 @@
 name: Wild News autopilot
 
-# Posts at about 09:00, 14:00 and 18:00 South African time. GitHub can start a scheduled run late or drop one,
-# so each slot has a second run an hour later. run.py posts only what is due, so the spare runs post nothing.
+# Posts at about 09:00, 14:00 and 18:00 South African time. GitHub often starts scheduled runs late or drops
+# them, so it is asked every 15 minutes, and also whenever another show's autopilot has run. run.py posts only what is due,
+# so the spare runs post nothing.
 on:
   schedule:
-    - cron: '47 6,7,11,12,15,16,17 * * *'
+    - cron: '12,27,42,57 6-17 * * *'
+  workflow_run:
+    workflows: ['The Big 3 Yard autopilot', 'The Coalition Taxi autopilot', "Gogo's House, three reels a day", 'Object shows autopilot']
+    types: [completed]
+    branches: [main]
   # A change to the engine or the episodes is tested here: it makes the next reel and posts nothing,
   # unless the commit message says [post now].
   push:
