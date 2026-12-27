@@ -1,15 +1,13 @@
 name: Gogo's House, three reels a day
 
 # Posts at about 12:00, 18:00 and 23:00 UTC (7am, 1pm and 6pm in New York). GitHub often starts scheduled runs hours late or
-# drops them, so there are many chances, and a finished run of another show is one more. run.py posts only what is due, so the spare runs post nothing.
+# drops them, so there are many chances. Don't start this after another show's run: two shows that wait for
+# each other start each other for ever. run.py posts only what is due, so the spare runs post nothing.
 on:
   schedule:
     - cron: '43,58 11,17,22 * * *'
     - cron: '13,28,43 12,18,23 * * *'
     - cron: '13,43 0,1,2,3,13,14,15,16,19,20,21 * * *'
-  workflow_run:
-    workflows: [The Big 3 Yard autopilot, The Coalition Taxi autopilot, Wild News autopilot, Object shows autopilot]
-    types: [completed]
   # A change to the engine or the episodes is tested here: it makes the next reel and posts nothing,
   # unless the commit message says [post now].
   push:
