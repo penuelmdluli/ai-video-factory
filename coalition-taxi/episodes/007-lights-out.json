@@ -1,0 +1,134 @@
+{
+ "id": "007-lights-out",
+ "caption": "The lights are not off. They are RESTING! 😂🕯️\n\nWhat do you save first when the power goes: the phone or the meat?\n\nThe Coalition Taxi, episode 7. This is satire and every character is made up. The fact is real: City Power loses 24% of the electricity it buys (Sunday Times, 30 November 2026).\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "place": "home",
+   "light": "off",
+   "props": {
+    "gogo": "candle"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "My LIGHTS!",
+     "mood": "shock"
+    },
+    {
+     "who": "gogo",
+     "text": "Who switched them OFF?",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "place": "home",
+   "light": "off",
+   "props": {
+    "gogo": "candle"
+   },
+   "lines": [
+    {
+     "who": "act",
+     "text": "They're not off. They're RESTING!",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "And my FRIDGE?",
+     "mood": "think"
+    },
+    {
+     "who": "act",
+     "text": "Also resting!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "eff"
+   ],
+   "place": "home",
+   "light": "off",
+   "props": {
+    "gogo": "candle"
+   },
+   "lines": [
+    {
+     "who": "eff",
+     "text": "The candle belongs to the PEOPLE!",
+     "mood": "point"
+    },
+    {
+     "who": "gogo",
+     "text": "Touch it and SEE.",
+     "mood": "smug",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "home",
+   "light": "off",
+   "prop": "candle",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "If my fridge must rest...",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "your SALARY must rest too!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "fact",
+   "icon": "bulb",
+   "source": "Sunday Times, 30 November 2026",
+   "colors": [
+    "#141a3a",
+    "#3a4fa0"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "True story."
+    },
+    {
+     "who": "gogo",
+     "text": "City Power loses *24%* of the electricity it buys."
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE BIG MEETING",
+   "place": "home",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I'm coming to your next MEETING!",
+     "mood": "point"
+    }
+   ]
+  }
+ ]
+}

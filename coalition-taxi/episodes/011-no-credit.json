@@ -1,0 +1,131 @@
+{
+ "id": "011-no-credit",
+ "caption": "No credit. Not even for MAYORS! 😂🏪\n\nWho in your street still owes the spaza?\n\nThe Coalition Taxi, episode 11. This is satire and every character is made up. The fact is real: Joburg is owed nearly R72 billion in unpaid bills (Centre for Development and Enterprise, in the Sunday Times, 30 November 2026).\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "anc"
+   ],
+   "place": "spaza",
+   "props": {
+    "gogo": "list"
+   },
+   "lines": [
+    {
+     "who": "anc",
+     "text": "Put it on my ACCOUNT!",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "Your account is longer than the N1!",
+     "mood": "angry",
+     "say": "Your account is longer than the N one!",
+     "react": {
+      "anc": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "place": "spaza",
+   "props": {
+    "gogo": "list"
+   },
+   "lines": [
+    {
+     "who": "act",
+     "text": "I'll pay after the coalition talks!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "So... NEVER?",
+     "mood": "think",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "ffp"
+   ],
+   "place": "spaza",
+   "props": {
+    "ffp": "plate",
+    "gogo": "list"
+   },
+   "lines": [
+    {
+     "who": "ffp",
+     "text": "I brought my OWN bread!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "To a SHOP?",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "spaza",
+   "prop": "calculator",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "No credit!",
+     "mood": "angry"
+    },
+    {
+     "who": "gogo",
+     "text": "Not even for MAYORS!",
+     "mood": "point",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "fact",
+   "icon": "cash",
+   "source": "Centre for Development and Enterprise,|in the Sunday Times, 30 November 2026",
+   "colors": [
+    "#0b4d3a",
+    "#17a355"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "True story."
+    },
+    {
+     "who": "gogo",
+     "text": "Joburg is owed nearly *R72 BILLION* in unpaid bills.",
+     "say": "Joburg is owed nearly seventy two billion rand in unpaid bills."
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "IN OR OUT?",
+   "place": "spaza",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Who is standing in my DOOR?",
+     "mood": "angry"
+    }
+   ]
+  }
+ ]
+}

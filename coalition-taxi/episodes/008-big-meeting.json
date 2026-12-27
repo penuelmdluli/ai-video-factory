@@ -1,0 +1,115 @@
+{
+ "id": "008-big-meeting",
+ "caption": "This meeting is about the LAST meeting! 😂\n\nWhich meeting in your life could have been a WhatsApp?\n\nThe Coalition Taxi, episode 8. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "anc",
+    "eff",
+    "mk"
+   ],
+   "place": "hall",
+   "props": {
+    "anc": "mic"
+   },
+   "lines": [
+    {
+     "who": "anc",
+     "text": "This meeting is about the LAST meeting!",
+     "mood": "brag"
+    },
+    {
+     "who": "eff",
+     "text": "I'm walking OUT!",
+     "mood": "angry"
+    },
+    {
+     "who": "mk",
+     "text": "I'm walking out FIRST!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "da",
+    "ifp"
+   ],
+   "place": "hall",
+   "props": {
+    "da": "list"
+   },
+   "lines": [
+    {
+     "who": "da",
+     "text": "I have NINETY slides!",
+     "mood": "brag"
+    },
+    {
+     "who": "ifp",
+     "text": "I support slide ONE.",
+     "mood": "calm",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "anc"
+   ],
+   "place": "hall",
+   "props": {
+    "gogo": "bucket"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "So what did you DECIDE?",
+     "mood": "think"
+    },
+    {
+     "who": "anc",
+     "text": "To have a MEETING!",
+     "mood": "brag",
+     "react": {
+      "gogo": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "hall",
+   "prop": "plate",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "My STOKVEL decides in five minutes!",
+     "mood": "point"
+    },
+    {
+     "who": "gogo",
+     "text": "And there is CAKE!",
+     "mood": "brag",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE RIBBON",
+   "place": "hall",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Why is he holding SCISSORS?",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

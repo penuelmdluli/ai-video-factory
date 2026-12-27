@@ -1,0 +1,113 @@
+{
+ "id": "016-group-chat",
+ "caption": "200 messages. Nobody said WATER! 😂📱\n\nWhich type are you in the family group: the admin, the ghost or the good-morning sender?\n\nThe Coalition Taxi, episode 16. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "act",
+    "eff"
+   ],
+   "props": {
+    "act": "phone",
+    "eff": "phone"
+   },
+   "lines": [
+    {
+     "who": "act",
+     "text": "I made a coalition GROUP!",
+     "mood": "brag"
+    },
+    {
+     "who": "eff",
+     "text": "I LEFT the group!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "anc",
+    "act",
+    "mk"
+   ],
+   "props": {
+    "anc": "phone",
+    "mk": "phone"
+   },
+   "lines": [
+    {
+     "who": "anc",
+     "text": "I'm the ADMIN!",
+     "mood": "point"
+    },
+    {
+     "who": "act",
+     "text": "No! I'M the admin!",
+     "mood": "angry"
+    },
+    {
+     "who": "mk",
+     "text": "Who REMOVED me?",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "ifp",
+    "da"
+   ],
+   "props": {
+    "ifp": "phone",
+    "da": "phone"
+   },
+   "lines": [
+    {
+     "who": "ifp",
+     "text": "Good morning, everyone.",
+     "mood": "brag"
+    },
+    {
+     "who": "da",
+     "text": "Why am I not in the GROUP?",
+     "mood": "sad",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "home",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Two hundred messages.",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "And NOBODY said water!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "LOST PROPERTY",
+   "place": "home",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Look what I FOUND in the taxi!",
+     "mood": "brag"
+    }
+   ]
+  }
+ ]
+}

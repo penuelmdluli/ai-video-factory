@@ -1,0 +1,146 @@
+{
+ "id": "021-school-reports",
+ "caption": "You want a re-mark? It's called an ELECTION! 😂📝\n\nWhat mark would you give your ward councillor out of ten?\n\nThe Coalition Taxi, episode 21. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "anc"
+   ],
+   "place": "hall",
+   "props": {
+    "gogo": "list"
+   },
+   "lines": [
+    {
+     "who": "anc",
+     "text": "Gogo! Did I PASS?",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "Talking: A plus!",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "Water: ABSENT!",
+     "mood": "angry",
+     "gap": 0.3,
+     "react": {
+      "anc": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "eff"
+   ],
+   "place": "hall",
+   "props": {
+    "gogo": "list"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Shouting: DISTINCTION!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "Roads: see me after CLASS!",
+     "mood": "point",
+     "gap": 0.3,
+     "react": {
+      "eff": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "da"
+   ],
+   "place": "hall",
+   "props": {
+    "da": "list"
+   },
+   "lines": [
+    {
+     "who": "da",
+     "text": "I marked my OWN!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "You gave yourself a HUNDRED!",
+     "mood": "shock",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "act",
+    "mk",
+    "ffp"
+   ],
+   "place": "hall",
+   "lines": [
+    {
+     "who": "act",
+     "text": "I want a RE-MARK!",
+     "mood": "angry"
+    },
+    {
+     "who": "mk",
+     "text": "Me too!",
+     "mood": "angry"
+    },
+    {
+     "who": "ffp",
+     "text": "I want my OWN school!",
+     "mood": "smug",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "hall",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "You want a re-mark?",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "It's called an ELECTION!",
+     "mood": "laugh",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "A NEW DRIVER",
+   "place": "hall",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Class DISMISSED!",
+     "mood": "brag"
+    }
+   ]
+  }
+ ]
+}

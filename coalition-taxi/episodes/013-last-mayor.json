@@ -1,0 +1,128 @@
+{
+ "id": "013-last-mayor",
+ "caption": "I can't even finish the birthday CARD! 😂🎂\n\nHow many Joburg mayors can you name without Google?\n\nThe Coalition Taxi, episode 13. This is satire and every character is made up. The fact is real: Joburg has had seven mayors since 2021 (TimesLIVE, 27 November 2026).\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "place": "hall",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Good morning, Mayor!",
+     "mood": "brag"
+    },
+    {
+     "who": "act",
+     "text": "That's ME!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "Who was the LAST one?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "anc"
+   ],
+   "place": "hall",
+   "lines": [
+    {
+     "who": "anc",
+     "text": "That was ME!",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "And before THAT?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "da"
+   ],
+   "place": "hall",
+   "props": {
+    "da": "list"
+   },
+   "lines": [
+    {
+     "who": "da",
+     "text": "That was ME!",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "And before that?",
+     "mood": "sad"
+    },
+    {
+     "who": "da",
+     "text": "I'll check the LIST!",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "hall",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I buy a birthday card...",
+     "mood": "sad"
+    },
+    {
+     "who": "gogo",
+     "text": "and the mayor has CHANGED!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "fact",
+   "icon": "clock",
+   "source": "TimesLIVE, 27 November 2026",
+   "colors": [
+    "#5b2b86",
+    "#c2417c"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "True story."
+    },
+    {
+     "who": "gogo",
+     "text": "Joburg has had *SEVEN MAYORS* since 2021."
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE BRAAI",
+   "place": "hall",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Forget mayors. Who has MEAT?",
+     "mood": "laugh"
+    }
+   ]
+  }
+ ]
+}

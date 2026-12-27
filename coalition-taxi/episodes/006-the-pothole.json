@@ -1,0 +1,113 @@
+{
+ "id": "006-the-pothole",
+ "caption": "This pothole has a BIRTHDAY! 😂🕳️\n\nHow old is the pothole on your street?\n\nThe Coalition Taxi, episode 6. This is satire and every character is made up. The fact is real: of 68 Joburg bridges that need urgent work, one is finished and six have started (Sunday Times, 30 November 2026).\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "eff"
+   ],
+   "props": {
+    "eff": "shovel",
+    "gogo": "bucket"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "This pothole has a BIRTHDAY!",
+     "mood": "angry"
+    },
+    {
+     "who": "eff",
+     "text": "We will FIX it!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "You said that LAST birthday!",
+     "mood": "point",
+     "react": {
+      "eff": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "da"
+   ],
+   "fall": "da",
+   "props": {
+    "da": "phone"
+   },
+   "hold": 1.5,
+   "lines": [
+    {
+     "who": "da",
+     "text": "I took a PHOTO of it!",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "And THEN?",
+     "mood": "think"
+    },
+    {
+     "who": "da",
+     "text": "Then I took ANOTHER one!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Good.",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "Now it's a SELFIE!",
+     "mood": "laugh",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "fact",
+   "icon": "pothole",
+   "source": "Sunday Times, 30 November 2026",
+   "colors": [
+    "#141a3a",
+    "#3a4fa0"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "True story."
+    },
+    {
+     "who": "gogo",
+     "text": "Of 68 Joburg bridges that need urgent work, *ONE* is finished and six have started."
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "LIGHTS OUT",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Who switched off the SUN?",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

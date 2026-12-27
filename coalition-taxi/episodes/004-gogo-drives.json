@@ -1,0 +1,146 @@
+{
+ "id": "004-gogo-drives",
+ "caption": "Leaders pay DOUBLE! 😂🚐\n\nWould you pay double to ride with Gogo?\n\nThe Coalition Taxi, episode 4. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "window",
+   "walk": true,
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Everybody OUT!",
+     "mood": "angry"
+    },
+    {
+     "who": "gogo",
+     "text": "GOGO is driving!",
+     "mood": "brag"
+    },
+    {
+     "who": "all",
+     "text": "HEY!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "place": "rank",
+   "props": {
+    "gogo": "key"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "First rule: everybody PAYS!",
+     "mood": "point"
+    },
+    {
+     "who": "act",
+     "text": "But we are LEADERS!",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "Then you pay DOUBLE!",
+     "mood": "brag",
+     "react": {
+      "act": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "ifp"
+   ],
+   "place": "rank",
+   "props": {
+    "gogo": "key"
+   },
+   "lines": [
+    {
+     "who": "ifp",
+     "text": "I'll pay whoever is driving.",
+     "mood": "calm"
+    },
+    {
+     "who": "ifp",
+     "text": "Who is driving TODAY?",
+     "mood": "think",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "anc"
+   ],
+   "place": "rank",
+   "props": {
+    "gogo": "key",
+    "anc": "wallet"
+   },
+   "moth": "anc",
+   "hold": 1.3,
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "And YOU?",
+     "mood": "angry"
+    },
+    {
+     "who": "anc",
+     "text": "My wallet is in a MEETING!",
+     "mood": "smug",
+     "react": {
+      "gogo": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "prop": "key",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "The key works.",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "The radio works.",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "WHERE are the wheels?",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE WHEELS MEETING",
+   "place": "rank",
+   "prop": "key",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Nobody leaves this rank!",
+     "mood": "angry"
+    }
+   ]
+  }
+ ]
+}

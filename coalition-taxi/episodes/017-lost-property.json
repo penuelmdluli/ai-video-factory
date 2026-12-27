@@ -1,0 +1,115 @@
+{
+ "id": "017-lost-property",
+ "caption": "Big. Shiny. Never USED! 😂📦\n\nWhich promise in your area is still brand new, never used?\n\nThe Coalition Taxi, episode 17. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "eff"
+   ],
+   "place": "rank",
+   "props": {
+    "gogo": "megaphone"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "LOST PROPERTY! Somebody lost a promise!",
+     "mood": "brag"
+    },
+    {
+     "who": "eff",
+     "text": "What does it LOOK like?",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "Big. Shiny. Never USED!",
+     "mood": "smug",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "anc",
+    "da",
+    "act"
+   ],
+   "place": "rank",
+   "lines": [
+    {
+     "who": "anc",
+     "text": "That's MINE!",
+     "mood": "point"
+    },
+    {
+     "who": "act",
+     "text": "No! That's MINE!",
+     "mood": "angry"
+    },
+    {
+     "who": "da",
+     "text": "Mine had a DEADLINE!",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "da"
+   ],
+   "place": "rank",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I found your DEADLINE too!",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "It PASSED!",
+     "mood": "laugh",
+     "gap": 0.35,
+     "react": {
+      "da": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "rank",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Come fetch your promises!",
+     "mood": "point"
+    },
+    {
+     "who": "gogo",
+     "text": "They're filling up my TAXI!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE INTERVIEW",
+   "place": "rank",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I'm hiring a new DRIVER!",
+     "mood": "brag"
+    }
+   ]
+  }
+ ]
+}

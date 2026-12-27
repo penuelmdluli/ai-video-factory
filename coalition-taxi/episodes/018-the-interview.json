@@ -1,0 +1,148 @@
+{
+ "id": "018-the-interview",
+ "caption": "So what happened to the TAXI? 😂📋\n\nWhat would YOUR first interview question for a mayor be?\n\nThe Coalition Taxi, episode 18. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "anc"
+   ],
+   "place": "hall",
+   "props": {
+    "gogo": "list"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "What is your EXPERIENCE?",
+     "mood": "think"
+    },
+    {
+     "who": "anc",
+     "text": "Years and years of DRIVING!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "And what happened to the TAXI?",
+     "mood": "point",
+     "gap": 0.25,
+     "react": {
+      "anc": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "da"
+   ],
+   "place": "hall",
+   "props": {
+    "gogo": "list"
+   },
+   "lines": [
+    {
+     "who": "da",
+     "text": "I know every STOP!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "The TOWNSHIP stop?",
+     "mood": "think"
+    },
+    {
+     "who": "da",
+     "text": "There's a stop THERE?",
+     "mood": "shock",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "place": "hall",
+   "props": {
+    "gogo": "list"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Who are your REFERENCES?",
+     "mood": "think"
+    },
+    {
+     "who": "act",
+     "text": "People I said I'd NEVER work with!",
+     "mood": "smug",
+     "gap": 0.3,
+     "react": {
+      "gogo": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "eff"
+   ],
+   "place": "hall",
+   "props": {
+    "gogo": "list"
+   },
+   "lines": [
+    {
+     "who": "eff",
+     "text": "I don't want the job!",
+     "mood": "angry"
+    },
+    {
+     "who": "eff",
+     "text": "But I want the OFFICE!",
+     "mood": "brag",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "hall",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Thank you all.",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "The job is still OPEN!",
+     "mood": "laugh",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE RAIN",
+   "place": "hall",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Wait... is that WATER?",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

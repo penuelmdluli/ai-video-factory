@@ -1,0 +1,131 @@
+{
+ "id": "014-the-braai",
+ "caption": "This is why I count the MEAT first! 😂🔥\n\nAt your braai, who always holds the tongs and never brings meat?\n\nThe Coalition Taxi, episode 14. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "da",
+    "eff"
+   ],
+   "place": "home",
+   "props": {
+    "da": "calculator",
+    "eff": "plate"
+   },
+   "lines": [
+    {
+     "who": "da",
+     "text": "This braai is over BUDGET!",
+     "mood": "angry"
+    },
+    {
+     "who": "eff",
+     "text": "The meat belongs to the PEOPLE!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "anc",
+    "pa"
+   ],
+   "place": "home",
+   "props": {
+    "anc": "plate"
+   },
+   "lines": [
+    {
+     "who": "pa",
+     "text": "Who took MY chop?",
+     "mood": "angry"
+    },
+    {
+     "who": "anc",
+     "text": "The chop is under REVIEW!",
+     "mood": "smug",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "ifp"
+   ],
+   "place": "home",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "And what did YOU bring?",
+     "mood": "think"
+    },
+    {
+     "who": "ifp",
+     "text": "My SUPPORT!",
+     "mood": "brag",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "act",
+    "mk",
+    "ffp"
+   ],
+   "place": "home",
+   "lines": [
+    {
+     "who": "act",
+     "text": "It was THEM!",
+     "mood": "point"
+    },
+    {
+     "who": "mk",
+     "text": "It was THEM!",
+     "mood": "point"
+    },
+    {
+     "who": "ffp",
+     "text": "I have my OWN braai!",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "home",
+   "prop": "plate",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Eight guests. One salad.",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "I count the MEAT first!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "MY OWN STREET",
+   "place": "home",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Now he wants his OWN street!",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

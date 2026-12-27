@@ -1,0 +1,126 @@
+{
+ "id": "005-wheels-meeting",
+ "caption": "You can't drive on an ANNOUNCEMENT! 😂\n\nWhat was the last big announcement you are still waiting for?\n\nThe Coalition Taxi, episode 5. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "place": "hall",
+   "props": {
+    "act": "mic",
+    "gogo": "bucket"
+   },
+   "lines": [
+    {
+     "who": "act",
+     "text": "I ANNOUNCED new wheels!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "And where ARE they?",
+     "mood": "think"
+    },
+    {
+     "who": "act",
+     "text": "In the ANNOUNCEMENT!",
+     "mood": "smug",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "anc",
+    "eff",
+    "da"
+   ],
+   "place": "hall",
+   "props": {
+    "da": "list",
+    "eff": "megaphone"
+   },
+   "lines": [
+    {
+     "who": "anc",
+     "text": "We formed a wheels COMMITTEE!",
+     "mood": "brag"
+    },
+    {
+     "who": "eff",
+     "text": "The wheels belong to the PEOPLE!",
+     "mood": "angry"
+    },
+    {
+     "who": "da",
+     "text": "I wrote a report on wheels!",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "mk",
+    "ifp",
+    "ffp"
+   ],
+   "place": "hall",
+   "lines": [
+    {
+     "who": "ffp",
+     "text": "I build my OWN wheels!",
+     "mood": "brag"
+    },
+    {
+     "who": "mk",
+     "text": "Then give me FOUR!",
+     "mood": "point"
+    },
+    {
+     "who": "ifp",
+     "text": "I support wheels.",
+     "mood": "calm",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "hall",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "A committee. A report.",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "And we are still on BRICKS!",
+     "mood": "angry"
+    },
+    {
+     "who": "gogo",
+     "text": "You can't drive on an ANNOUNCEMENT!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE POTHOLE",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Fine! I will WALK!",
+     "mood": "angry"
+    }
+   ]
+  }
+ ]
+}

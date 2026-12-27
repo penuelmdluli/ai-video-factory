@@ -1,0 +1,128 @@
+{
+ "id": "019-the-rain",
+ "caption": "When it rains, everyone takes the credit! 😂🌧️\n\nWho takes the credit at your job when things go right?\n\nThe Coalition Taxi, episode 19. This is satire and every character is made up. The fact is real: leaks and burst pipes cost Joburg 157 billion litres of water in 2025/26 (Sunday Times, 30 November 2026).\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "mk"
+   ],
+   "props": {
+    "gogo": "umbrella"
+   },
+   "rain": true,
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "RAIN! At last!",
+     "mood": "laugh"
+    },
+    {
+     "who": "mk",
+     "text": "You're WELCOME!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "eff",
+    "act",
+    "pa"
+   ],
+   "rain": true,
+   "lines": [
+    {
+     "who": "eff",
+     "text": "I made it rain!",
+     "mood": "brag"
+    },
+    {
+     "who": "act",
+     "text": "I announced it FIRST!",
+     "mood": "point"
+    },
+    {
+     "who": "pa",
+     "text": "It rained in MY ward!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "anc"
+   ],
+   "props": {
+    "gogo": "umbrella"
+   },
+   "rain": true,
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "And when it was DRY?",
+     "mood": "think"
+    },
+    {
+     "who": "anc",
+     "text": "That was the PREVIOUS rain!",
+     "mood": "smug",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "prop": "umbrella",
+   "rain": true,
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "When it rains, EVERYONE did it.",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "When it's dry, nobody is HOME!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "fact",
+   "icon": "pipe",
+   "source": "Sunday Times, 30 November 2026,|for the 2025/26 financial year",
+   "colors": [
+    "#0d3f7a",
+    "#0b8fc9"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "True story."
+    },
+    {
+     "who": "gogo",
+     "text": "Leaks and burst pipes cost Joburg *157 BILLION LITRES* of water in one year.",
+     "say": "Leaks and burst pipes cost Joburg a hundred and fifty seven billion litres of water in one year."
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE SELFIE",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Why are they all SMILING?",
+     "mood": "think"
+    }
+   ]
+  }
+ ]
+}

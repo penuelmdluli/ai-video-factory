@@ -1,0 +1,11 @@
+{"id":"003-tshwane-taxi",
+"caption":"He left the taxi. He kept the seat. 😂🚐\n\nAt your house, what happens to your chair when you leave the table?\n\nThe Coalition Taxi, episode 3. This is satire and every character is made up. The fact is real: the EFF quit the Tshwane coalition and kept the deputy mayor's post (Daily Maverick, 4 December 2026).\n\n#TheCoalitionTaxi #Tshwane #Mzansi #SouthAfrica #Comedy",
+"shots":[
+{"scene":"cab","board":"TSHWANE","lines":[{"who":"act","text":"Welcome to the TSHWANE taxi!","mood":"brag"}]},
+{"scene":"window","board":"TSHWANE","walk":true,"lines":[{"who":"gogo","text":"YOU again?","mood":"shock"},{"who":"gogo","text":"You drive the JOBURG one!","mood":"angry"},{"who":"act","text":"I drive BOTH!","mood":"brag"}]},
+{"scene":"roof","board":"TSHWANE","lines":[{"who":"da","text":"Most seats AGAIN!","mood":"angry"},{"who":"da","text":"On the roof AGAIN!","mood":"sad"}]},
+{"scene":"cab","board":"TSHWANE","lines":[{"who":"eff","text":"That's it! I'm getting OUT!","mood":"angry","react":{"anc":"smug","act":"shock"}},{"who":"anc","text":"Good! More space for ME!","mood":"brag"}]},
+{"scene":"window","board":"TSHWANE","quiet":true,"moods":{"eff":"smug"},"lines":[{"who":"gogo","text":"So why are you STILL sitting there?","mood":"point"},{"who":"eff","text":"I'm OUT!","mood":"brag"},{"who":"eff","text":"But I'm keeping my SEAT!","mood":"smug","gap":0.3}],"hold":0.5},
+{"scene":"gogo","board":"TSHWANE","crew":[],"lines":[{"who":"gogo","text":"In MY house...","mood":"calm"},{"who":"gogo","text":"if you leave the table,","mood":"point"},{"who":"gogo","text":"you leave the CHAIR!","mood":"angry","gap":0.3}],"hold":0.7,"prop":"plate"},
+{"scene":"fact","icon":"seat","colors":["#7a1420","#d8452f"],"source":"Daily Maverick, 4 December 2026","lines":[{"who":"gogo","text":"True story."},{"who":"gogo","text":"The EFF quit the Tshwane coalition, and *KEPT THE POST* of deputy mayor."}]},
+{"scene":"next","board":"TSHWANE","crew":[],"sign":"GOGO DRIVES","prop":"key","lines":[{"who":"gogo","text":"Enough! Give me the KEYS!","mood":"brag"}]}]}

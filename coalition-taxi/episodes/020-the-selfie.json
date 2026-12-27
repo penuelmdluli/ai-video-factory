@@ -1,0 +1,109 @@
+{
+ "id": "020-the-selfie",
+ "caption": "One light. FORTY selfies! 😂🤳\n\nWhat got fixed in your street only when a camera came?\n\nThe Coalition Taxi, episode 20. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "da",
+    "pa",
+    "act"
+   ],
+   "props": {
+    "act": "phone",
+    "da": "list"
+   },
+   "lines": [
+    {
+     "who": "act",
+     "text": "Smile! We fixed a STREET LIGHT!",
+     "mood": "brag"
+    },
+    {
+     "who": "pa",
+     "text": "Again! That was my BAD side!",
+     "mood": "angry"
+    },
+    {
+     "who": "da",
+     "text": "I'll make it a REPORT!",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "props": {
+    "act": "phone"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "It's DAYTIME!",
+     "mood": "shock"
+    },
+    {
+     "who": "act",
+     "text": "That's why the photo is so CLEAR!",
+     "mood": "brag",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "eff"
+   ],
+   "props": {
+    "eff": "shovel"
+   },
+   "lines": [
+    {
+     "who": "eff",
+     "text": "Take one of ME fixing it!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "You're holding it UPSIDE DOWN!",
+     "mood": "laugh",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "One street light.",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "FORTY selfies!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "SCHOOL REPORTS",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Now I give MARKS!",
+     "mood": "point"
+    }
+   ]
+  }
+ ]
+}

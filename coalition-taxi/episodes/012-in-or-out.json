@@ -1,0 +1,113 @@
+{
+ "id": "012-in-or-out",
+ "caption": "The door is NOT a seat! 😂🚪\n\nWhich friend can never decide: in or out?\n\nThe Coalition Taxi, episode 12. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "mk"
+   ],
+   "place": "rank",
+   "lines": [
+    {
+     "who": "mk",
+     "text": "I'm IN!",
+     "mood": "brag"
+    },
+    {
+     "who": "mk",
+     "text": "No! I'm OUT!",
+     "mood": "angry",
+     "gap": 0.35
+    },
+    {
+     "who": "gogo",
+     "text": "Which one?",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "mk"
+   ],
+   "place": "rank",
+   "lines": [
+    {
+     "who": "mk",
+     "text": "Who has the WINDOW seat?",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "My CHICKEN.",
+     "mood": "smug",
+     "gap": 0.35
+    },
+    {
+     "who": "mk",
+     "text": "Then I'm OUT!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "pa"
+   ],
+   "place": "rank",
+   "lines": [
+    {
+     "who": "pa",
+     "text": "I was PROMISED that seat!",
+     "mood": "angry"
+    },
+    {
+     "who": "gogo",
+     "text": "By WHO?",
+     "mood": "think"
+    },
+    {
+     "who": "pa",
+     "text": "By EVERYONE!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "rank",
+   "prop": "key",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "In or out?",
+     "mood": "point"
+    },
+    {
+     "who": "gogo",
+     "text": "The DOOR is not a seat!",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE LAST MAYOR",
+   "place": "rank",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Who was driving BEFORE you?",
+     "mood": "think"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "009-the-ribbon",
+ "caption": "You cut the ribbon. Who cut the WATER? 😂✂️\n\nWhat did they open in your area that never worked?\n\nThe Coalition Taxi, episode 9. This is satire and every character is made up. The fact is real: in a February report, 55 of Joburg's 98 reservoirs were in good working order (Sunday Times, 30 November 2026).\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "act",
+    "pa"
+   ],
+   "props": {
+    "act": "scissors",
+    "pa": "scissors"
+   },
+   "lines": [
+    {
+     "who": "act",
+     "text": "Today we open a NEW tap!",
+     "mood": "brag"
+    },
+    {
+     "who": "pa",
+     "text": "I brought my OWN scissors!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "tap": "dry",
+   "hold": 1.5,
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "You opened it LAST year!",
+     "mood": "point"
+    },
+    {
+     "who": "act",
+     "text": "Then I RE-open it!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "act"
+   ],
+   "lines": [
+    {
+     "who": "act",
+     "text": "The ribbon was very NICE...",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "flip": true,
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "You cut the RIBBON.",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "Who cut the WATER?",
+     "mood": "angry",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "fact",
+   "icon": "water",
+   "source": "Sunday Times, 30 November 2026",
+   "colors": [
+    "#0d3f7a",
+    "#0b8fc9"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "True story."
+    },
+    {
+     "who": "gogo",
+     "text": "In a February report, only *55 OF 98* Joburg reservoirs were in good working order."
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE VISITOR",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Somebody is at my DOOR!",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

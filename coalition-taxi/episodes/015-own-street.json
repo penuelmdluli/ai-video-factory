@@ -1,0 +1,112 @@
+{
+ "id": "015-own-street",
+ "caption": "That is not a country. That is a DRIVEWAY! 😂🚩\n\nIf your street was its own country, who would be president?\n\nThe Coalition Taxi, episode 15. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "ffp"
+   ],
+   "props": {
+    "ffp": "megaphone"
+   },
+   "lines": [
+    {
+     "who": "ffp",
+     "text": "I declare my OWN street!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "That's a DRIVEWAY!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "da",
+    "ffp"
+   ],
+   "props": {
+    "da": "list"
+   },
+   "lines": [
+    {
+     "who": "da",
+     "text": "Can I come IN?",
+     "mood": "smug"
+    },
+    {
+     "who": "ffp",
+     "text": "Do you have a PASSPORT?",
+     "mood": "point"
+    },
+    {
+     "who": "da",
+     "text": "I have a SPREADSHEET!",
+     "mood": "brag",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "ffp"
+   ],
+   "props": {
+    "gogo": "bucket"
+   },
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Does your country have WATER?",
+     "mood": "think"
+    },
+    {
+     "who": "ffp",
+     "text": "No...",
+     "mood": "sad"
+    },
+    {
+     "who": "ffp",
+     "text": "But we have a FLAG!",
+     "mood": "brag",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "You want independence?",
+     "mood": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "Do your own LAUNDRY!",
+     "mood": "laugh",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "THE GROUP CHAT",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "My phone won't stop RINGING!",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

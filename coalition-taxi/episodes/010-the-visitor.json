@@ -1,0 +1,116 @@
+{
+ "id": "010-the-visitor",
+ "caption": "My T-shirt drawer is FULL! 😂👕\n\nHow many party T-shirts are in your cupboard right now?\n\nThe Coalition Taxi, episode 10. This is satire and every character is made up.\n\n#TheCoalitionTaxi #Mzansi #SouthAfrica #Comedy",
+ "shots": [
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "da"
+   ],
+   "place": "home",
+   "props": {
+    "da": "phone"
+   },
+   "lines": [
+    {
+     "who": "da",
+     "text": "Gogo! I LOVE your kitchen!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "I last saw you LAST election!",
+     "mood": "smug",
+     "react": {
+      "da": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "anc"
+   ],
+   "place": "home",
+   "lines": [
+    {
+     "who": "anc",
+     "text": "Gogo! I brought a T-SHIRT!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "I asked for a HOUSE!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "meet",
+   "who": [
+    "gogo",
+    "eff"
+   ],
+   "place": "home",
+   "props": {
+    "eff": "bucket"
+   },
+   "lines": [
+    {
+     "who": "eff",
+     "text": "I'll carry your BUCKET!",
+     "mood": "brag"
+    },
+    {
+     "who": "gogo",
+     "text": "There are no cameras here.",
+     "mood": "smug"
+    },
+    {
+     "who": "eff",
+     "text": "Then it's too HEAVY!",
+     "mood": "sad",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "gogo",
+   "place": "home",
+   "prop": "umbrella",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "My roof leaks.",
+     "mood": "sad"
+    },
+    {
+     "who": "gogo",
+     "text": "My taps are dry.",
+     "mood": "sad"
+    },
+    {
+     "who": "gogo",
+     "text": "But my T-shirt drawer is FULL!",
+     "mood": "laugh",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "scene": "next",
+   "sign": "NO CREDIT",
+   "place": "home",
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Now they want to visit my SHOP!",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}
