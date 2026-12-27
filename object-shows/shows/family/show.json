@@ -1,4 +1,5 @@
-{"page": "105512739117796", "name": "The Family IT Guy", "slots": [6, 12, 18], "ender": "thabo",
+{"paused": "The key of the Penuel Mdluli page has expired (27 December 2026). Remove this when iVideo Studio has a new one.",
+ "page": "105512739117796", "name": "The Family IT Guy", "slots": [6, 12, 18], "ender": "thabo",
  "voices": {"thabo": ["am_puck", 1.1, 1.0], "mama": ["af_nova", 1.08, 0.96], "gogo": ["bf_isabella", 0.96, 0.9], "uncle": ["am_fenrir", 1.0, 0.84], "zee": ["af_bella", 1.12, 1.28],
   "boss": ["bm_daniel", 1.08, 1.0]},
  "about": "He works in IT, so the family thinks he can fix EVERYTHING. A cartoon about Thabo and the people who call him.",

@@ -21,6 +21,15 @@ GAP = dt.timedelta(hours=2)
 REPEAT_AFTER = dt.timedelta(days=45)
 
 
+def settings(show):
+    return json.loads((SHOWS / show / "show.json").read_text(encoding="utf-8"))
+
+
+def active():
+    """The shows that post. "paused" in show.json gives the reason why one does not."""
+    return [d.name for d in sorted(SHOWS.iterdir()) if d.is_dir() and not settings(d.name).get("paused")]
+
+
 def due(posted, now, slots):
     """True when fewer reels went up today than the slots that have come round."""
     times = [dt.datetime.fromisoformat(p["at"]) for p in posted]
@@ -80,14 +89,15 @@ def main():
     a.add_argument("--now", action="store_true", help="post even if no slot is due")
     a.add_argument("--dry-run", action="store_true", help="make the reel, post nothing")
     a.add_argument("--due", action="store_true", help="only list the shows that have a reel due, as JSON")
+    a.add_argument("--list", action="store_true", help="only list the shows that are not paused, as JSON")
     a.add_argument("--out", default="reel.mp4")
     o = a.parse_args()
     now = dt.datetime.now(dt.timezone.utc)
     state = lambda show: SHOWS / show / "posted.json"
     history = lambda show: json.loads(state(show).read_text()) if state(show).exists() else []
-    slots = lambda show: json.loads((SHOWS / show / "show.json").read_text(encoding="utf-8"))["slots"]
-    if o.due:
-        print(json.dumps([d.name for d in sorted(SHOWS.iterdir()) if due(history(d.name), now, slots(d.name))]))
+    slots = lambda show: settings(show)["slots"]
+    if o.due or o.list:
+        print(json.dumps([show for show in active() if o.list or due(history(show), now, slots(show))]))
         return
     show, posted = o.show, history(o.show)
     if not (o.now or o.dry_run or due(posted, now, slots(show))):

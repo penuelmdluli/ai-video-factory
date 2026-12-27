@@ -56,16 +56,16 @@ jobs:
         run: |
           pip install -q requests
           if [ "$MODE" = due ]; then shows=$(python run.py --due)
-          elif [ "$SHOW" = all ]; then shows='["family", "fridge", "phone"]'
+          elif [ "$SHOW" = all ]; then shows=$(python run.py --list)
           else shows="[\"$SHOW\"]"; fi
           echo "shows=$shows" | tee -a "$GITHUB_OUTPUT"
       - name: Do the page keys work?
         if: github.event_name != 'schedule'
-        run: python studio.py check
+        run: python studio.py check $(python run.py --list | tr -d '[],"')
       - name: Put the shows' pictures and text on the pages
         if: github.event_name == 'push' && contains(github.event.head_commit.message, '[brand]')
         run: |
-          for show in phone fridge family; do python page.py $show || true; done
+          for show in $(python run.py --list | tr -d '[],"'); do python page.py $show || true; done
           git config user.name "object-shows-autopilot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f shows/*/backup && git diff --cached --quiet && exit 0
