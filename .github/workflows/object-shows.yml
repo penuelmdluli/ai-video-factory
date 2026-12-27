@@ -1,12 +1,13 @@
 name: Object shows autopilot
 
 # Inside My Phone, Fridge Life and The Family IT Guy: three reels a day each, at the South African hours in their show.json.
-# GitHub can start a scheduled run late or drop one, so this looks every hour and run.py posts only what is due.
+# GitHub starts scheduled runs late and drops many (on 27 December 2026 it dropped a whole morning), so this looks every
+# 15 minutes and run.py posts only what is due. The spare runs stop after a few seconds.
 #
 # iVideo Studio keeps the page keys and only answers this file on the main branch. Renaming the file stops the posting.
 on:
   schedule:
-    - cron: '47 3-19 * * *'
+    - cron: '7,22,37,52 3-20 * * *'
   # A change is tested here and posts nothing, unless the commit message says [post now] (the next episode of every show)
   # or [brand] (the pictures and text of the pages).
   push:
