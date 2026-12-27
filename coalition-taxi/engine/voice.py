@@ -12,7 +12,7 @@ from scipy.signal import resample
 SR = 44100
 VOICES = {  # voice, speed, pitch
     "anc": ("bm_george", 1.22, 0.88), "act": ("bf_isabella", 1.15, 1.0), "eff": ("am_fenrir", 1.2, 1.04),
-    "da": ("bm_lewis", 1.12, 1.12), "ffp": ("am_onyx", 1.0, 0.9), "mk": ("am_puck", 1.08, 0.95),
+    "da": ("bm_lewis", 1.12, 1.12), "ffp": ("am_onyx", 1.0, 0.96), "mk": ("am_puck", 1.08, 0.95),
     "pa": ("af_bella", 1.15, 1.0), "ifp": ("bm_daniel", 1.08, 0.86), "gogo": ("bf_emma", 1.0, 0.93),
 }
 CROWD = {"anc": 0.5, "act": 0.45, "eff": 1.0, "mk": 0.4, "pa": 0.45, "ifp": 0.4}
