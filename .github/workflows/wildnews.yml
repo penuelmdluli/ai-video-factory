@@ -11,7 +11,7 @@ on:
     types: [completed]
     branches: [main]
   # A change to the engine or the episodes is tested here: it makes the next reel and posts nothing,
-  # unless the commit message says [post now].
+  # unless the commit message says [post now], or [post if due] and a reel is due.
   push:
     branches: [main]
     paths: ['wildnews/**', '!wildnews/posted.json', '!wildnews/backup/**', '.github/workflows/wildnews.yml']
@@ -27,7 +27,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: wildnews-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post now]') && 'test' || 'post' }}
+  group: wildnews-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post ') && 'test' || 'post' }}
   cancel-in-progress: false
 
 jobs:
@@ -38,7 +38,7 @@ jobs:
       run:
         working-directory: wildnews
     env:
-      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || 'test') || inputs.mode || 'due' }}
+      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || contains(github.event.head_commit.message, '[post if due]') && 'due' || 'test') || inputs.mode || 'due' }}
     steps:
       - uses: actions/checkout@v4
         with:

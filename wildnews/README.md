@@ -32,7 +32,7 @@ Scoop the meerkat interviews one animal about one true, strange fact. Leo, the l
 - The caption states the fact and asks a real question. No links. Never ask for tags, likes, shares, votes or comments:
   Facebook shows such posts to fewer people, and `check.py` refuses them.
 
-**From a commit message:** `[post now]` posts the next episode at once, and `[brand]` puts the pictures and text on the page.
+**From a commit message:** `[post now]` posts the next episode at once, `[post if due]` posts it only when a slot was missed (change `nudge.txt` for this), and `[brand]` puts the pictures and text on the page.
 Any other change to this folder makes a test reel and posts nothing.
 
 **Comments:** every run prints the fans' latest comments, encrypted (`comments.py`), so that replies can be drafted. The private key is not in this repository.
