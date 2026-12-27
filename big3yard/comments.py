@@ -27,6 +27,9 @@ def main():
     print(f"{len(found)} comments on the latest reels, {named} with a name; Facebook counts {total}")
     # Is something else posting on this page? Ours all carry the three club tags.
     latest = run.call("GET", f"{run.GRAPH}/{run.PAGE_ID}/posts", params={"fields": "created_time,status_type,message", "limit": 8}).get("data", [])
+    now = run.dt.datetime.now(run.dt.timezone.utc)
+    run.check_published(json.loads(run.STATE.read_text()), now)
+    print("On the page:", ", ".join(p["created_time"][:16] for p in latest))
     for p in latest:
         text = " ".join((p.get("message") or "").split())
         if p.get("status_type") == "added_video" and "#KaizerChiefs" not in text:
