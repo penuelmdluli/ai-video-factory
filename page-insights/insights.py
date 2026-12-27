@@ -38,7 +38,7 @@ def pages(what, path, limit, most, **params):
 
 
 me = get("me", "me", fields="id,name,followers_count,fan_count,category,about,link")
-if me.get("name") != "Mzansi Daily News":
+if me.get("id") != "112465853843545":  # by number, because the page is being renamed
     sys.exit("::error::This key does not open the expected page. Nothing was read.")
 P = me["id"]
 out["me"] = me
@@ -67,6 +67,10 @@ def reel_numbers(r):
     d = get("reel_insights", f"{r['id']}/video_insights").get("data", [])
     r["ins"] = {x["name"]: x["values"][0]["value"] for x in d}
 
+
+SHOWS = ("1108507522260821", "1686751229585710", "1523929296345546", "1470837131389245")  # the cartoon reels
+out["comments"] = {r: pages(f"comments {r}", f"{r}/comments", 50, 200, fields="id,message,created_time,like_count,permalink_url,from{name}") for r in SHOWS}
+out["show_reels"] = {r: {**get(f"reel {r}", r, fields="description,created_time,views,length,likes.summary(true)"), "ins": get(f"ins {r}", f"{r}/video_insights").get("data")} for r in SHOWS}
 
 with ThreadPoolExecutor(8) as pool:
     list(pool.map(post_numbers, out["posts"][:150]))
