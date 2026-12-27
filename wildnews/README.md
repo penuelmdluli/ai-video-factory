@@ -11,7 +11,7 @@ No computer has to be on.
 - `python -m unittest`: tests the schedule and the posting steps against a pretend Facebook.
 - `page.py`, `brand.js`, `branding/`, `backup/`: the page's pictures and text, and the ones it had before.
 
-**Page:** Mzansi Daily News (112465853843545), to be renamed Wild News with Scoop. The scripts go by the number, so a new name breaks nothing.
+**Page:** Mzansi Daily News (112465853843545), to be renamed Wild News with Scoop by Sabelo. The scripts go by the number, so a new name breaks nothing.
 **Key:** the page's access token lives in the repository secret `FB_PAGE_TOKEN_BLISSFUL_MOMENTS`. Never put it in a file.
 **Pause:** Actions, Wild News autopilot, the "..." menu, Disable workflow.
 
