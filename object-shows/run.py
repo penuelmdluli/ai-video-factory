@@ -35,7 +35,7 @@ def active():
 
 def due(posted, now, slots):
     """True when fewer reels went up today than the slots that have come round."""
-    times = [t for p in posted if (t := dt.datetime.fromisoformat(p["at"])) <= now]
+    times = [t for p in posted if (t := dt.datetime.fromisoformat(p["at"])) <= now + EARLY]
     today = sum(t.astimezone(SAST).date() == (now + EARLY).astimezone(SAST).date() for t in times)
     local = (now + EARLY).astimezone(SAST)
     return today < sum(local.hour >= s for s in slots) and (not times or now - max(times) >= GAP)

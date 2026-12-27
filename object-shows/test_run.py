@@ -31,6 +31,11 @@ class Due(unittest.TestCase):
         later = [rec("a", "2027-01-05T17:00:00"), rec("b", "2027-01-06T05:00:00")]
         self.assertTrue(run.due(later, at("2027-01-05T06:00:00"), [7, 13, 19]))
 
+    def test_a_slot_that_facebook_already_holds_is_not_posted_early(self):
+        day = [rec("a", "2027-01-05T05:00:00"), rec("b", "2027-01-05T11:00:00"), rec("c", "2027-01-05T17:00:00")]
+        self.assertFalse(run.due(day, at("2027-01-05T16:47:00"), [7, 13, 19]))
+        self.assertTrue(run.due(day[:2], at("2027-01-05T16:47:00"), [7, 13, 19]))
+
     def test_free_slots(self):
         now = at("2027-01-05T10:45:00")  # 12:45, too close to 13:00
         want = lambda posted: [f"{h:%d %H}" for h in run.free(posted, now, [7, 13, 19])]
