@@ -25,6 +25,12 @@ def main():
         found += [{"reel": reel["id"], "video": reel["video"], **c} for c in got.get("data", [])]
     named = sum("from" in c for c in found)
     print(f"{len(found)} comments on the latest reels, {named} with a name; Facebook counts {total}")
+    # Is something else posting on this page? Ours all carry the three club tags.
+    latest = run.call("GET", f"{run.GRAPH}/{run.PAGE_ID}/posts", params={"fields": "created_time,status_type,message", "limit": 8}).get("data", [])
+    for p in latest:
+        text = " ".join((p.get("message") or "").split())
+        if p.get("status_type") == "added_video" and "#KaizerChiefs" not in text:
+            print("NOT OURS:", p["created_time"], text[:80])
     out = subprocess.run(["openssl", "cms", "-encrypt", "-aes256", "-outform", "PEM", str(HERE / "comments-cert.pem")],
                          input=json.dumps(found, ensure_ascii=False).encode(), capture_output=True, check=True)
     print(out.stdout.decode())
