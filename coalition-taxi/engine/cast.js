@@ -145,7 +145,7 @@ function gogo(x,y,s,t,o){G(x,y,s,o.lean||0,()=>{let S=SKN.gogo;for(const q of[-1
  G(0,-590,1,(o.hr||0)+sin(t*3)*.02,()=>HD.gogo(...o.face));
  const arm=(s,a)=>{let r=limb([s*104,-430],a.p,a.b??s*30,42,S,{t:.4,col:'#2f6fb0',trim:'#ffd24a'});if(a.item)a.item();hand(...a.p,a.r??r,a.k||'fist',S,a.f||s,1)};if(o.L)arm(-1,o.L);if(o.R)arm(1,o.R)})}
 // ---------- bubble with a party tag; it shows exactly what is said ----------
-function say(t,cx,y,tip){let p=null;for(const q of TL.ph)if(t>=q.a-.06&&t<q.b+.22)p=q;if(!p)return;let next=TL.ph[TL.ph.indexOf(p)+1];if(next&&t>=next.a-.06)return;if(p.fact)return;
+function say(t,cx,y,tip){let p=null;for(const q of TL.ph)if(q.i==SH.i&&t>=q.a-.06&&t<q.b+.22)p=q;if(!p)return;let next=TL.ph[TL.ph.indexOf(p)+1];if(next&&t>=next.a-.06)return;if(p.fact)return;
  let ws=p.show.split(' '),tot=p.show.length,n=Math.min(3,Math.max(1,Math.ceil(tot/15))),target=tot/n,ls=[[]],k=0,acc=0;
  for(const w of ws){if(k>0&&k+w.length*.6>target&&ls.length<n){ls.push([]);k=0}ls[ls.length-1].push(w);k+=w.length+1}
  let u=(t-p.a)/(p.b-p.a)*tot,mx=Math.max(...ls.map(l=>l.join(' ').length)),fs=Math.min(116,1640/mx),W1=WHO[p.w];
