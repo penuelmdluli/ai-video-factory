@@ -2,21 +2,22 @@ name: Gogo's House, three reels a day
 
 # Posts at about 12:00, 18:00 and 23:00 UTC (7am, 1pm and 6pm in New York). GitHub often starts scheduled runs hours late or
 # drops them, so there are many chances. Don't start this after another show's run: two shows that wait for
-# each other start each other for ever. run.py posts only what is due, so the spare runs post nothing.
+# each other start each other for ever. A run also hands Facebook the reels of the
+# next 6 days, so the page keeps going when this timer stays silent.
 on:
   schedule:
     - cron: '43,58 11,17,22 * * *'
     - cron: '13,28,43 12,18,23 * * *'
     - cron: '13,43 0,1,2,3,13,14,15,16,19,20,21 * * *'
   # A change to the engine or the episodes is tested here: it makes the next reel and posts nothing,
-  # unless the commit message says [post now].
+  # unless the commit message says [post now] (the next one, at once) or [post due] (what is due, and the coming days).
   push:
     branches: [main, gogos-house]
     paths: ['gogos-house/**', '!gogos-house/posted.json', '!gogos-house/page.py', '!gogos-house/branding/**', '.github/workflows/gogos-house-daily.yml']
   workflow_dispatch:
     inputs:
       mode:
-        description: 'due = post if one is due, now = post the next one, test = make a video and post nothing'
+        description: 'due = post what is due and schedule the coming days, now = post the next one, test = make a video and post nothing'
         type: choice
         options: [due, now, test]
         default: due
@@ -25,18 +26,18 @@ permissions:
   contents: write
 
 concurrency:
-  group: gogos-house-daily-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post now]') && 'test' || 'post' }}
+  group: gogos-house-daily-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post ') && 'test' || 'post' }}
   cancel-in-progress: false
 
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     defaults:
       run:
         working-directory: gogos-house
     env:
-      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || 'test') || inputs.mode || 'due' }}
+      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || contains(github.event.head_commit.message, '[post due]') && 'due' || 'test') || inputs.mode || 'due' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,7 +45,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Is a reel due?
+      - name: Is there a reel to post or to schedule?
         id: plan
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_TECH_NEWS }}

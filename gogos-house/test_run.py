@@ -30,8 +30,23 @@ class Due(unittest.TestCase):
             self.assertEqual(run.due(posted, at(now)), want, now)
 
 
+    def test_free(self):
+        now = at("2027-01-05T12:30:00")
+        with mock.patch.object(run, "AHEAD", dt.timedelta(days=1)):
+            hours = lambda posted: [h.strftime("%d %H") for h in run.free(posted, now)]
+            self.assertEqual(hours([]), ["05 18", "05 23", "06 12"])
+            self.assertEqual(hours([rec("a", "2027-01-05T18:00:00")]), ["05 23", "06 12"])
+            self.assertEqual(hours([rec("a", "2027-01-05T18:00:00"), rec("b", "2027-01-05T23:00:00"), rec("c", "2027-01-06T12:00:00")]), [])
+        # A reel that Facebook already holds counts once its time has come, and not before.
+        held = [rec("a", "2027-01-05T12:00:00"), rec("b", "2027-01-05T18:00:00")]
+        self.assertFalse(run.due(held, at("2027-01-05T11:43:00")))
+        self.assertFalse(run.due(held, at("2027-01-05T12:30:00")))
+        self.assertFalse(run.due(held, at("2027-01-05T18:10:00")))
+        self.assertTrue(run.due(held, at("2027-01-05T23:10:00")))
+
+
 class Post(unittest.TestCase):
-    def go(self, reels=(), page=None, refuse=False, broken=(), owner=False):
+    def go(self, reels=(), page=None, refuse=False, broken=(), owner=False, args=("--now",)):
         calls = []
 
         def call(method, url, **kw):
@@ -60,7 +75,7 @@ class Post(unittest.TestCase):
             for n in ("001-a", "002-b"):
                 (d / "episodes" / f"{n}.json").write_text(json.dumps({"id": n, "caption": n}))
             with mock.patch.multiple(run, HERE=d, STATE=d / "posted.json", call=call), mock.patch.object(run.make, "make", make), \
-                    mock.patch("sys.argv", ["run.py", "--now", "--out", str(d / "o.mp4")]), mock.patch.dict(os.environ, FB_PAGE_TOKEN="t"):
+                    mock.patch("sys.argv", ["run.py", *args, "--out", str(d / "o.mp4")]), mock.patch.dict(os.environ, FB_PAGE_TOKEN="t"):
                 err = None
                 try:
                     run.main()
@@ -75,6 +90,15 @@ class Post(unittest.TestCase):
         self.assertEqual((done, len(posts), err), (["001-a"], 3, None))
         self.assertEqual(posts[-1][2]["video_state"], "PUBLISHED")
         self.assertEqual(self.state[-1]["next"], "002-b")
+
+    def test_schedules_the_coming_slots_once(self):
+        slot = lambda self_, now: [now + dt.timedelta(hours=6), now + dt.timedelta(hours=12)][len(self_):]
+        with mock.patch.object(run, "due", lambda p, n: False), mock.patch.object(run, "free", slot):
+            done, posts, err = self.go(args=())
+        self.assertEqual((done, err), (["001-a", "002-b"], None))
+        ends = [p[2] for p in posts if p[2] and p[2]["upload_phase"] == "finish"]
+        self.assertEqual([e["video_state"] for e in ends], ["SCHEDULED"] * 2)
+        self.assertEqual([e["scheduled_publish_time"] for e in ends], [int(dt.datetime.fromisoformat(p["at"]).timestamp()) for p in self.state])
 
     def test_not_twice_when_the_record_was_lost(self):
         self.assertEqual(self.go(reels=[{"id": "5", "description": "001-a"}])[:2], (["001-a"], []))

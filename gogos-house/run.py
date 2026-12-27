@@ -1,8 +1,9 @@
-"""Post the next episode if one is due. Runs from .github/workflows/gogos-house-daily.yml.
+"""Fill the coming days of the page. Runs from .github/workflows/gogos-house-daily.yml.
 
 Most followers are in the US, so the slots are 12:00, 18:00 and 23:00 UTC: 7am, 1pm and 6pm in New York,
-14:00, 20:00 and 01:00 in South Africa. Every run asks "how many should be up by now, and how many are?",
-so a run that GitHub starts late, skips or that fails is made up by the next one, and an extra run posts nothing.
+14:00, 20:00 and 01:00 in South Africa. A run hands Facebook one reel for every free slot of the
+next days, and Facebook publishes them by itself, because GitHub's timer can stay silent for a whole day. posted.json lists them
+all, future ones too, so no episode goes out twice. A slot that was missed is made up at once.
 """
 import argparse
 import datetime as dt
@@ -24,17 +25,27 @@ NEW_DAY = 4  # UTC. GitHub can be hours late, so a run after midnight still make
 EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
 REPEAT_AFTER = dt.timedelta(days=45)
+AHEAD = dt.timedelta(days=6)
+NOTICE = dt.timedelta(minutes=30)  # Facebook wants 10 minutes, and the reel has to be made first
 GRAPH = "https://graph.facebook.com/v24.0"
 PAGE_ID = os.environ.get("FB_PAGE_ID", "100919755007786")
 
 
 def due(posted, now):
     """True when fewer reels went up today than the slots that have come round."""
-    times = [dt.datetime.fromisoformat(p["at"]) for p in posted]
+    times = [t for p in posted if (t := dt.datetime.fromisoformat(p["at"])) <= now + EARLY]  # a reel Facebook will publish in a few minutes counts
     shifted = lambda t: t.astimezone(dt.timezone.utc) - dt.timedelta(hours=NEW_DAY)
     clock = shifted(now + EARLY)
     today = sum(shifted(t).date() == clock.date() for t in times)
     return today < sum(clock.hour >= s - NEW_DAY for s in SLOTS) and (not times or now - max(times) >= GAP)
+
+
+def free(posted, now):
+    """The slots of the next days that have no reel yet."""
+    times = [dt.datetime.fromisoformat(p["at"]) for p in posted]
+    first = now.astimezone(dt.timezone.utc).replace(minute=0, second=0, microsecond=0)
+    hours = [first + dt.timedelta(hours=h) for h in range(1, AHEAD // dt.timedelta(hours=1) + 1)]
+    return [h for h in hours if h.hour in SLOTS and h - now >= NOTICE and all(abs(h - t) >= GAP for t in times)]
 
 
 def queue(posted, now):
@@ -120,14 +131,15 @@ def already_up(caption):
     return next((r["id"] for r in reels if words(r.get("description", "")) == words(caption)), None)
 
 
-def publish(video, caption):
+def publish(video, caption, at=None):
     start = call("POST", f"{GRAPH}/{PAGE_ID}/video_reels", data={"upload_phase": "start"})
     vid = start["video_id"]
     with open(video, "rb") as fh:
         call("POST", f"https://rupload.facebook.com/video-upload/v24.0/{vid}", data=fh,
              headers={"offset": "0", "file_size": str(Path(video).stat().st_size), "Content-Type": "application/octet-stream"})
     call("POST", f"{GRAPH}/{PAGE_ID}/video_reels",
-         data={"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": caption})
+         data={"upload_phase": "finish", "video_id": vid, "description": caption,
+               **({"video_state": "SCHEDULED", "scheduled_publish_time": int(at.timestamp())} if at else {"video_state": "PUBLISHED"})})
     return vid
 
 
@@ -147,9 +159,9 @@ def wait_live(vid):
 
 def main():
     a = argparse.ArgumentParser()
-    a.add_argument("--now", action="store_true", help="post even if no slot is due")
+    a.add_argument("--now", action="store_true", help="post the next one, whatever is due")
     a.add_argument("--dry-run", action="store_true", help="make the reel, post nothing")
-    a.add_argument("--due", action="store_true", help="only say whether a reel is due")
+    a.add_argument("--due", action="store_true", help="only say whether there is a reel to post or to schedule")
     a.add_argument("--check-key", action="store_true", help="test the key, post nothing")
     a.add_argument("--out", default="reel.mp4")
     o = a.parse_args()
@@ -159,18 +171,31 @@ def main():
         check_key()
         return
     if o.due:
-        print("yes" if due(posted, now) else "no")
+        print("yes" if due(posted, now) or free(posted, now) and any(queue(posted, now)) else "no")
         return
-    if not (o.now or o.dry_run or due(posted, now)):
-        print("Nothing is due.")
-        return
-    fresh, old = queue(posted, now)
-    print(f"{len(fresh)} new episodes left")
     if not o.dry_run:
         page_key = use_page_key()
         if page_key:
             print(f"::add-mask::{page_key}")
             os.environ["FB_PAGE_TOKEN"] = page_key
+    if o.now or o.dry_run or due(posted, now):
+        if not one(posted, o):
+            sys.exit("No episode could be made. Add new files to gogos-house/episodes.")
+    if o.now or o.dry_run:
+        return
+    for at in free(posted, now):
+        if at - dt.datetime.now(dt.timezone.utc) < NOTICE:
+            continue  # it came too close while the others were being made; the next run posts it late
+        if not one(posted, o, at):
+            print(f"::warning::No new episode for {at:%a %d %b %H:%M} UTC and later. Add new files to gogos-house/episodes.")
+            break
+
+
+def one(posted, o, at=None):
+    """Make the next episode and post it, now or at a later time. False when there is none left."""
+    now = at or dt.datetime.now(dt.timezone.utc)
+    fresh, old = queue(posted, now)
+    print(f"{len(fresh)} new episodes left")
     for path in fresh + old:
         try:
             after = after_this(path, posted, now)
@@ -179,21 +204,23 @@ def main():
         except Exception as e:  # one broken episode must not stop the page
             print(f"::warning::skipped {path.name}: {e}")
     else:
-        sys.exit("No episode could be made. Add new files to gogos-house/episodes.")
+        return False
     if o.dry_run:
-        return
+        return True
     vid = already_up(ep["caption"]) if path in fresh else None
-    live = True
     if vid:
         print("This one is already on the page, so it is only being recorded.")
+        now = dt.datetime.now(dt.timezone.utc)
     else:
-        vid = publish(o.out, ep["caption"])
+        vid = publish(o.out, ep["caption"], at)
     # Record it before waiting: from here a second attempt would be a double post.
     teased = {"next": after.stem} if after else {}
     posted.append({"id": ep["id"], "at": now.isoformat(timespec="seconds"), "video": vid, **teased})
     STATE.write_text(json.dumps(posted, indent=1) + "\n")
     live = wait_live(vid)
-    print(f"Posted {ep['id']}: https://www.facebook.com/reel/{vid}" + ("" if live else " (still processing)"))
+    print(f"::notice::{'Scheduled' if at else 'Posted'} {ep['id']}: https://www.facebook.com/reel/{vid}"
+          + (f" for {at:%a %d %b %H:%M} UTC" if at else "") + ("" if live else " (still processing)"))
+    return True
 
 
 if __name__ == "__main__":

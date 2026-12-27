@@ -4,8 +4,8 @@ A family comedy cartoon, three new reels a day on the Facebook page Pawsome Dail
 
 - `episodes/NNN-name.json`: one episode each. Posted in file order. `from` and `expires` (dates) are for holidays. `python check.py` lists what is wrong with a file.
 - `make.py episodes/x.json out.mp4 [workdir] [next episode]`: voices (Kokoro), sound, drawing, finished video.
-- `run.py`: posts what is due. Slots are 12:00, 18:00 and 23:00 UTC because most followers are in the US. `posted.json` records what went out.
-- `.github/workflows/gogos-house-daily.yml` runs it. A push that changes this folder only tests it; "[post now]" in the message posts the next one.
+- `run.py`: posts what is due and hands Facebook the reels of the next 6 days to publish by itself. Slots are 12:00, 18:00 and 23:00 UTC because most followers are in the US. `posted.json` lists what went out and what Facebook holds, so don't change an episode that is in it.
+- `.github/workflows/gogos-house-daily.yml` runs it. A push that changes this folder only tests it; "[post due]" in the message posts what is due and fills the coming days, "[post now]" posts the next one at once.
 - `page.py` and `.github/workflows/gogos-house.yml` (branch gogos-house only): the page's pictures and text.
 
 When every episode has been used, the ones shown longest ago (45 days or more) come back. Add new ones before that.
