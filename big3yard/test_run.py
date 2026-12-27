@@ -94,6 +94,43 @@ class Post(unittest.TestCase):
         self.assertIn("refused", str(err))
 
 
+class Ahead(unittest.TestCase):
+    def test_free_slots_and_no_double_post(self):
+        now = at("2027-01-05T08:00:00")  # 10:00 in South Africa
+        up = [rec("a", "2027-01-05T04:50:00")]
+        slots = run.free(up, now)
+        self.assertEqual([f"{s:%d %H}" for s in slots], ["05 13", "05 19", "06 07", "06 13", "06 19", "07 07", "07 13", "07 19", "08 07"])
+        full = up + [{"id": str(s), "at": s.isoformat(), "video": "1"} for s in slots]
+        self.assertEqual(run.free(full, now), [])
+        for t in ("08:00", "10:47", "10:59", "11:05", "16:50", "17:30"):  # scheduled reels fill their slots, so nothing is made up
+            self.assertFalse(run.due(full, at(f"2027-01-05T{t}:00")), t)
+        self.assertTrue(run.due(up, at("2027-01-05T11:05:00")))
+        self.assertEqual(run.free(up, at("2027-01-05T10:40:00"))[0].hour, 19)  # too late to hand over 13:00
+
+    def test_schedules_with_facebook(self):
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / "episodes").mkdir()
+            for n in ("001-a", "002-b", "003-c", "004-d", "005-e", "006-f", "007-g", "008-h", "009-i", "010-j"):
+                (d / "episodes" / f"{n}.json").write_text(json.dumps({"id": n, "caption": n}))
+            sent = []
+
+            def call(method, url, **kw):
+                if method == "POST" and isinstance(kw.get("data"), dict) and kw["data"]["upload_phase"] == "finish":
+                    sent.append(kw["data"])
+                return {"id": run.PAGE_ID, "name": "P", "video_id": "7", "data": [], "status": {"video_status": "ready"}}
+            make = lambda path, out, after=None, when=None: (Path(out).write_bytes(b"x"), json.loads(path.read_text()))[1]
+            with mock.patch.multiple(run, HERE=d, STATE=d / "posted.json", call=call, due=lambda *_: False), mock.patch.object(run.make, "make", make), \
+                    mock.patch("sys.argv", ["run.py", "--out", str(d / "o.mp4")]):
+                run.main()
+            state = json.loads((d / "posted.json").read_text())
+            self.assertEqual(len(sent), run.PER_RUN)
+            self.assertEqual({s["video_state"] for s in sent}, {"SCHEDULED"})
+            self.assertEqual([int(at(p["at"][:19]).timestamp()) for p in state], [s["scheduled_publish_time"] for s in sent])
+            self.assertEqual(len({p["id"] for p in state}), run.PER_RUN)
+            self.assertEqual([p["next"] for p in state[:-1]], [p["id"] for p in state[1:]])
+
+
 class Bank(unittest.TestCase):
     def test_dates_and_repeats(self):
         with tempfile.TemporaryDirectory() as d:

@@ -18,7 +18,7 @@ def main():
         print(f"::add-mask::{page_key}")
         run.os.environ["FB_PAGE_TOKEN"] = page_key
     found, total = [], 0
-    for reel in json.loads(run.STATE.read_text())[-12:]:
+    for reel in [p for p in json.loads(run.STATE.read_text()) if run.dt.datetime.fromisoformat(p["at"]) <= run.dt.datetime.now(run.dt.timezone.utc)][-12:]:
         got = run.call("GET", f"{run.GRAPH}/{reel['video']}/comments",
                        params={"fields": "id,message,created_time,like_count,comment_count,from{name},permalink_url", "limit": 50, "order": "reverse_chronological", "summary": "true"})
         total += got.get("summary", {}).get("total_count", 0)
