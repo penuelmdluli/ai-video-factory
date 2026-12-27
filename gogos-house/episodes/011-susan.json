@@ -1,0 +1,142 @@
+{
+ "id": "011-susan",
+ "tease": "Gogo buys a live chicken!",
+ "caption": "If a chicken moved into your house, what would you name it? 🐔\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Gogo! You bought a CHICKEN!",
+     "mood": "happy",
+     "pose": "up"
+    },
+    {
+     "who": "gogo",
+     "text": "That is tomorrow's DINNER.",
+     "mood": "calm"
+    },
+    {
+     "who": "jun",
+     "text": "But I named her SUSAN!",
+     "mood": "sad",
+     "pose": "heart"
+    },
+    {
+     "who": "gogo",
+     "text": "Never NAME the food!",
+     "mood": "angry"
+    }
+   ],
+   "place": "yard",
+   "floor": [
+    [
+     "hen",
+     540,
+     1740
+    ]
+   ],
+   "props": {
+    "gogo": "spoon"
+   },
+   "ev": [
+    {
+     "type": "cluck",
+     "after": 0,
+     "sfx": "cluck"
+    }
+   ]
+  },
+  {
+   "scene": "card",
+   "text": "Next morning",
+   "hold": 1.0,
+   "ev": [
+    {
+     "type": "tick",
+     "sfx": "ting"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Is Susan... DINNER?",
+     "mood": "sad",
+     "pose": "mouth"
+    },
+    {
+     "who": "gogo",
+     "text": "Susan has her own ROOM now.",
+     "mood": "smug",
+     "pose": "heart",
+     "react": {
+      "jun": "happy"
+     }
+    }
+   ],
+   "place": "lounge",
+   "floor": [
+    [
+     "hen",
+     540,
+     1740
+    ]
+   ],
+   "ev": [
+    {
+     "type": "cluck",
+     "after": 1,
+     "sfx": "cluck"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "But I sleep on the COUCH!",
+     "mood": "angry",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "Susan lays EGGS. What do YOU lay?",
+     "mood": "smug",
+     "pose": "pointL",
+     "react": {
+      "vusi": "guilty"
+     }
+    }
+   ],
+   "place": "lounge",
+   "floor": [
+    [
+     "hen",
+     540,
+     1740
+    ]
+   ],
+   "ev": [
+    {
+     "type": "cluck",
+     "after": 2,
+     "sfx": "cluck"
+    }
+   ]
+  }
+ ]
+}

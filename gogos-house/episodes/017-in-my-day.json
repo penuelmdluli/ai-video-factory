@@ -1,0 +1,97 @@
+{
+ "id": "017-in-my-day",
+ "tease": "Gogo sees the water bill!",
+ "caption": "What costs way too much these days? 💸\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "In MY day, bread cost FIVE cents!",
+     "mood": "angry"
+    },
+    {
+     "who": "thandi",
+     "text": "How much did you EARN?",
+     "mood": "sus",
+     "pose": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "FOUR cents.",
+     "mood": "calm",
+     "gap": 0.5
+    }
+   ],
+   "props": {
+    "gogo": "spoon"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "My coffee costs more than my SHOES!",
+     "mood": "sad"
+    },
+    {
+     "who": "gogo",
+     "text": "Drink WATER! Water is FREE!",
+     "mood": "smug",
+     "pose": "shrug"
+    }
+   ],
+   "props": {
+    "thandi": "mug"
+   }
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Gogo... the water BILL came.",
+     "mood": "guilty"
+    },
+    {
+     "who": "gogo",
+     "text": "HOW MUCH?!",
+     "mood": "shock",
+     "pose": "head",
+     "gap": 0.5
+    }
+   ],
+   "props": {
+    "vusi": "paper"
+   },
+   "hold": 1.6,
+   "ev": [
+    {
+     "type": "faint",
+     "who": "gogo",
+     "after": 2,
+     "plus": 0.1
+    },
+    {
+     "type": "title",
+     "text": "DOOF!",
+     "after": 2,
+     "plus": 0.55,
+     "y": 520,
+     "len": 1.0
+    }
+   ]
+  }
+ ]
+}

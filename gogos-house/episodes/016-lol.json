@@ -1,0 +1,95 @@
+{
+ "id": "016-lol",
+ "tease": "Gogo learns to text!",
+ "caption": "What is the worst text your mom or grandma ever sent? 📱😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Rose broke her leg. I sent her L O L.",
+     "mood": "sad",
+     "say": "Rose broke her leg. I sent her, L. O. L."
+    },
+    {
+     "who": "thandi",
+     "text": "What do you think it MEANS?!",
+     "mood": "shock",
+     "pose": "head"
+    },
+    {
+     "who": "gogo",
+     "text": "Lots Of LOVE!",
+     "mood": "happy",
+     "pose": "hold"
+    }
+   ],
+   "props": {
+    "gogo": "phone"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "It means LAUGHING OUT LOUD!",
+     "mood": "shock",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "I sent it to the whole CHURCH.",
+     "mood": "guilty",
+     "gap": 0.9
+    }
+   ],
+   "props": {
+    "gogo": "phone"
+   },
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 1,
+     "plus": 0.1
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "The pastor answered you!",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "What did he SAY?!",
+     "mood": "shock",
+     "pose": "mouth"
+    },
+    {
+     "who": "jun",
+     "text": "L O L.",
+     "mood": "smug",
+     "gap": 0.5,
+     "say": "L. O. L."
+    }
+   ],
+   "props": {
+    "jun": "phone"
+   }
+  }
+ ]
+}

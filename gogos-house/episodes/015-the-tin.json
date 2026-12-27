@@ -1,0 +1,108 @@
+{
+ "id": "015-the-tin",
+ "tease": "Junior opens the cookie tin!",
+ "caption": "Did you ever open that blue cookie tin and find... NOT cookies? 🍪💔\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Gogo's cookie tin. FINALLY!",
+     "mood": "happy"
+    }
+   ],
+   "props": {
+    "jun": "tin"
+   }
+  },
+  {
+   "cast": [
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "It's... NEEDLES.",
+     "mood": "shock",
+     "gap": 0.6
+    }
+   ],
+   "props": {
+    "jun": "needles"
+   },
+   "music": "stop",
+   "moods": {
+    "jun": "shock"
+   },
+   "ev": [
+    {
+     "type": "horn",
+     "after": 1,
+     "plus": 0.1,
+     "sfx": "horn"
+    }
+   ],
+   "hold": 1.1
+  },
+  {
+   "cast": [
+    "vusi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Every child learns this one day.",
+     "mood": "sad",
+     "pose": "heart"
+    },
+    {
+     "who": "vusi",
+     "text": "I still CRY about it.",
+     "mood": "sad",
+     "pose": "head"
+    },
+    {
+     "who": "jun",
+     "text": "Then where are the COOKIES?",
+     "mood": "sus",
+     "pose": "shrug"
+    }
+   ],
+   "props": {
+    "jun": "needles"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "dolly"
+   ],
+   "lines": [
+    {
+     "who": "dolly",
+     "text": "Where DO you hide them, sister?",
+     "mood": "sus",
+     "pose": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "In the box marked VEGETABLES.",
+     "mood": "smug",
+     "pose": "heart",
+     "react": {
+      "dolly": "happy"
+     }
+    },
+    {
+     "who": "gogo",
+     "text": "Nobody EVER looks there.",
+     "mood": "smug"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "002-the-twin",
+ "tease": "The twin moves in!",
+ "caption": "She said ONE night. How long did your last house guest really stay? 😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "dolly",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "dolly",
+     "text": "SISTER! Hug me!",
+     "mood": "happy",
+     "pose": "up"
+    },
+    {
+     "who": "gogo",
+     "text": "One night. ONE.",
+     "mood": "angry",
+     "pose": "hips"
+    },
+    {
+     "who": "dolly",
+     "text": "Of course! Just ONE night!",
+     "mood": "smug",
+     "pose": "heart"
+    }
+   ],
+   "moods": {
+    "gogo": "shock"
+   }
+  },
+  {
+   "cast": [
+    "jun",
+    "dolly"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Then why do you have FIVE suitcases?",
+     "mood": "sus",
+     "pose": "pointR"
+    },
+    {
+     "who": "dolly",
+     "text": "Those are just my SHOES.",
+     "mood": "cool",
+     "pose": "shrug"
+    }
+   ],
+   "floor": [
+    [
+     "suitcases",
+     540,
+     1740
+    ]
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo",
+    "dolly"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "So who ate the CHICKEN?",
+     "mood": "sus",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "SHE did!",
+     "mood": "angry",
+     "pose": "pointR",
+     "react": {
+      "dolly": "shock"
+     }
+    },
+    {
+     "who": "dolly",
+     "text": "No! SHE did!",
+     "mood": "angry",
+     "pose": "pointL"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "The thief in my video had NO glasses!",
+     "mood": "happy",
+     "pose": "wave",
+     "to": "cam"
+    }
+   ],
+   "props": {
+    "jun": "selfie"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "So... who wants PANCAKES?",
+     "mood": "guilty",
+     "pose": "heart",
+     "gap": 1.0,
+     "to": "vusi"
+    },
+    {
+     "who": "vusi",
+     "text": "ME!",
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "moods": {
+    "gogo": "guilty",
+    "vusi": "sus"
+   },
+   "music": "low",
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 0,
+     "plus": 0.1
+    },
+    {
+     "type": "jump",
+     "who": "vusi",
+     "on": 1
+    }
+   ]
+  }
+ ]
+}

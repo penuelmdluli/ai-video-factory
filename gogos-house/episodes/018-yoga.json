@@ -1,0 +1,92 @@
+{
+ "id": "018-yoga",
+ "tease": "Gogo tries yoga!",
+ "caption": "Can you touch your toes right now without making a sound? 😅\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Yoga time! Touch your TOES!",
+     "mood": "happy",
+     "pose": "up"
+    },
+    {
+     "who": "gogo",
+     "text": "Why? I can SEE them from here.",
+     "mood": "calm",
+     "pose": "fold"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Watch ME! I'm very flexible!",
+     "mood": "smug",
+     "pose": "up"
+    }
+   ],
+   "place": "lounge",
+   "hold": 1.5,
+   "ev": [
+    {
+     "type": "title",
+     "text": "RIIIP!",
+     "after": 1,
+     "plus": 0.15,
+     "sfx": "scratch",
+     "y": 470,
+     "len": 1.2
+    },
+    {
+     "type": "shake",
+     "after": 1,
+     "plus": 0.15
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Nobody LOOK.",
+     "mood": "guilty",
+     "gap": 0.4,
+     "pose": "hips"
+    },
+    {
+     "who": "gogo",
+     "text": "Are those my good CURTAINS?!",
+     "mood": "shock",
+     "pose": "pointL"
+    },
+    {
+     "who": "vusi",
+     "text": "...They were on SALE.",
+     "mood": "guilty",
+     "gap": 0.5,
+     "react": {
+      "gogo": "angry"
+     }
+    }
+   ],
+   "place": "lounge",
+   "music": "low"
+  }
+ ]
+}

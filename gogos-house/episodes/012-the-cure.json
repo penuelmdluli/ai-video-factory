@@ -1,0 +1,112 @@
+{
+ "id": "012-the-cure",
+ "tease": "Gogo's medicine fixes everything!",
+ "caption": "What did your grandma use to cure absolutely everything? 😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Gogo, I have a HEADACHE.",
+     "mood": "sad",
+     "pose": "head"
+    },
+    {
+     "who": "gogo",
+     "text": "Rub THIS on it.",
+     "mood": "calm"
+    }
+   ],
+   "props": {
+    "gogo": "balm"
+   }
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "My KNEE hurts!",
+     "mood": "sad"
+    },
+    {
+     "who": "gogo",
+     "text": "Rub THIS on it.",
+     "mood": "calm"
+    }
+   ],
+   "props": {
+    "gogo": "balm"
+   }
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "My HEART is broken!",
+     "mood": "sad",
+     "pose": "heart"
+    },
+    {
+     "who": "gogo",
+     "text": "Rub THIS on it.",
+     "mood": "calm"
+    }
+   ],
+   "props": {
+    "gogo": "balm"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "My phone is on ONE percent.",
+     "mood": "sad"
+    },
+    {
+     "who": "gogo",
+     "text": "Rub THIS on it.",
+     "mood": "sus",
+     "gap": 0.7
+    },
+    {
+     "who": "thandi",
+     "text": "It's CHARGING?!",
+     "mood": "shock",
+     "gap": 0.9,
+     "react": {
+      "gogo": "smug"
+     }
+    }
+   ],
+   "props": {
+    "thandi": "phone",
+    "gogo": "balm"
+   },
+   "ev": [
+    {
+     "type": "ting",
+     "after": 2,
+     "plus": 0.4,
+     "sfx": "ting"
+    }
+   ]
+  }
+ ]
+}
