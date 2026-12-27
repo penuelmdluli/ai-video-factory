@@ -1,12 +1,15 @@
 name: The Big 3 Yard autopilot
 
-# Posts at about 07:00, 13:00 and 19:00 South African time. GitHub can start a scheduled run late or drop one,
-# so each slot has a second run an hour later. run.py posts only what is due, so the spare runs post nothing.
+# Posts at about 07:00, 13:00 and 19:00 South African time. GitHub starts scheduled runs hours late or drops them,
+# so each slot has many chances. run.py posts only what is due, so the spare runs post nothing.
+# Backup for a silent timer: a commit that changes big3yard/nudge.txt and says [post if due].
 on:
   schedule:
-    - cron: '47 4,5,10,11,16,17,18 * * *'
+    - cron: '47,54 4,10,16 * * *'
+    - cron: '7,19,37,51 5,11,17 * * *'
+    - cron: '9,39 6,7,12,13,18,19 * * *'
   # A change to the engine or the episodes is tested here: it makes the next reel and posts nothing,
-  # unless the commit message says [post now].
+  # unless the commit message says [post now] or [post if due].
   push:
     branches: [main]
     paths: ['big3yard/**', '!big3yard/posted.json', '.github/workflows/big3yard.yml']
@@ -22,7 +25,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: big3yard-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post now]') && 'test' || 'post' }}
+  group: big3yard-${{ github.event_name == 'push' && !contains(github.event.head_commit.message, '[post now]') && !contains(github.event.head_commit.message, '[post if due]') && 'test' || 'post' }}
   cancel-in-progress: false
 
 jobs:
@@ -33,7 +36,7 @@ jobs:
       run:
         working-directory: big3yard
     env:
-      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || 'test') || inputs.mode || 'due' }}
+      MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || contains(github.event.head_commit.message, '[post if due]') && 'due' || 'test') || inputs.mode || 'due' }}
     steps:
       - uses: actions/checkout@v4
         with:
