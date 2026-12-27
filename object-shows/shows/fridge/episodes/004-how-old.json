@@ -1,0 +1,136 @@
+{
+ "id": "004-how-old",
+ "set": "shelf",
+ "tease": "How old is Uncle Tub?",
+ "caption": "Nobody remembers. Nobody opens it. What is the oldest thing in your fridge right now? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "Uncle Tub... how OLD are you?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "sus"
+    ],
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "What year is it?"
+    },
+    {
+     "who": "egg",
+     "text": "Why does that MATTER?"
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "What ARE you, exactly?"
+    },
+    {
+     "who": "tub",
+     "text": "I was RICE. Now I'm... a garden."
+    }
+   ],
+   "fx": [
+    [
+     "growl",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "Something inside me said HELLO today."
+    }
+   ],
+   "music": 0.1,
+   "hold": 0.4,
+   "fx": [
+    [
+     "plop",
+     "end",
+     0.1
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "shock",
+     "panic"
+    ],
+    [
+     "avo",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "What's in THIS one?"
+    },
+    {
+     "who": "avo",
+     "text": "Don't OPEN it!"
+    }
+   ],
+   "light": 0.8,
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ],
+   "hold": 0.6
+  }
+ ]
+}

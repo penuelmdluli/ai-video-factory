@@ -1,0 +1,145 @@
+{
+ "id": "007-sent-to-everyone",
+ "set": "lounge",
+ "tease": "Mama sent it to EVERYONE",
+ "caption": "Private message. Family group. One small mistake. Have you ever sent something to the wrong chat? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "mama",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Thabo! How do I UNSEND?"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "mama",
+     "guilty"
+    ],
+    [
+     "thabo",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "What did you send?"
+    },
+    {
+     "who": "mama",
+     "text": "That Aunty Rose can't COOK."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "mama",
+     "guilty"
+    ],
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "To WHO?"
+    },
+    {
+     "who": "mama",
+     "text": "To the FAMILY group."
+    }
+   ],
+   "music": 0.3,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Twenty people have SEEN it!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ],
+    [
+     "ting",
+     "start",
+     0.2
+    ],
+    [
+     "ting",
+     "start",
+     0.4
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "mama",
+     "sad"
+    ],
+    [
+     "uncle",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "uncle",
+     "text": "FINALLY! Somebody SAID it!"
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

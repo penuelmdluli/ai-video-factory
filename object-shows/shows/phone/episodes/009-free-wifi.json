@@ -1,0 +1,132 @@
+{
+ "id": "009-free-wifi",
+ "set": "home",
+ "tease": "Data meets free Wi-Fi",
+ "caption": "Free Wi-Fi changes a person. Where do you always use the Wi-Fi? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "shock",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "He connected to free WI-FI?"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "angry"
+    ],
+    [
+     "battery",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "It's only for today."
+    },
+    {
+     "who": "data",
+     "text": "After everything I GAVE him!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "storage",
+     "happy"
+    ],
+    [
+     "data",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He's downloading a whole MOVIE!"
+    },
+    {
+     "who": "data",
+     "text": "He never did that with ME."
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Wait. The Wi-Fi is GONE!"
+    }
+   ],
+   "fx": [
+    [
+     "scratch",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "guilty"
+    ],
+    [
+     "data",
+     "smug",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Hello, Data? Are you there?"
+    },
+    {
+     "who": "data",
+     "text": "Say PLEASE."
+    }
+   ],
+   "hold": 0.6,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

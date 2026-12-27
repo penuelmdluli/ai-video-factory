@@ -1,0 +1,136 @@
+{
+ "id": "002-where-is-data",
+ "set": "home",
+ "tease": "Who ate all the data?",
+ "caption": "One video. That is all it took. How long does your data last? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "sad",
+     "faint",
+     {
+      "bars": 0
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "I am... finished."
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "start",
+     0.3
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "shock"
+    ],
+    [
+     "storage",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "We bought her THIS MORNING!"
+    },
+    {
+     "who": "storage",
+     "text": "What did he watch?"
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "One video. Of a man washing a CARPET."
+    }
+   ],
+   "music": 0.3,
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sad",
+     "",
+     {
+      "bars": 0
+     }
+    ],
+    [
+     "battery",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Was it at least good?"
+    },
+    {
+     "who": "data",
+     "text": "It was... SO clean."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "happy",
+     "jump",
+     {
+      "bars": 1
+     }
+    ],
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Oh! Part TWO!"
+    },
+    {
+     "who": "data",
+     "text": "Worth it."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     0,
+     0
+    ]
+   ],
+   "hold": 0.5
+  }
+ ]
+}

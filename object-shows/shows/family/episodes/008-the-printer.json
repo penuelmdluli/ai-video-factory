@@ -1,0 +1,127 @@
+{
+ "id": "008-the-printer",
+ "set": "lounge",
+ "tease": "Nobody can beat the PRINTER",
+ "caption": "He can build a website. He cannot print one page. Has a printer ever obeyed you? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "smug",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "I can fix ANYTHING."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "smug"
+    ],
+    [
+     "mama",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Good. The PRINTER won't print."
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "shock",
+     "faint"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "No. Not the PRINTER."
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ],
+   "music": 0
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "sad",
+     "sweat"
+    ],
+    [
+     "zee",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "zee",
+     "text": "What does it say?"
+    },
+    {
+     "who": "thabo",
+     "text": "It has no BLUE. To print BLACK."
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "shock"
+    ],
+    [
+     "gogo",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I wrote it by HAND. I'm finished."
+    }
+   ],
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "id": "012-the-rival",
+ "set": "drawer",
+ "tease": "Cake has a RIVAL",
+ "caption": "One shelf. Too many of us. What always takes up all the space in your fridge? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "They bought ANOTHER cake!"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "angry",
+     "hips"
+    ],
+    [
+     "egg",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "ANOTHER one? What's wrong with ME?"
+    },
+    {
+     "who": "egg",
+     "text": "There is a big HOLE in you."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "happy"
+    ],
+    [
+     "cake",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "Welcome to the club, darling."
+    },
+    {
+     "who": "cake",
+     "text": "What club?"
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "He loved me for TEN minutes."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "cake",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "The new one is SUGAR FREE."
+    },
+    {
+     "who": "cake",
+     "text": "I'm BACK!"
+    }
+   ],
+   "light": 0.6,
+   "hold": 0.6,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

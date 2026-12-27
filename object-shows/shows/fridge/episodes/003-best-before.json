@@ -1,0 +1,132 @@
+{
+ "id": "003-best-before",
+ "set": "door",
+ "tease": "Milk looks at the date",
+ "caption": "Best before today. Do you trust the date, or do you trust your nose? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "What is TODAY'S date?"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "shiver",
+     {
+      "date": "BEST: 10TH"
+     }
+    ],
+    [
+     "chilli",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "The tenth. Why?"
+    },
+    {
+     "who": "milk",
+     "text": "I'm good until the TENTH!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "sad",
+     "sweat"
+    ],
+    [
+     "chilli",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Do I smell? Be HONEST."
+    },
+    {
+     "who": "chilli",
+     "text": "I burn people. I can't smell."
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Let me SMELL it first."
+    }
+   ],
+   "light": 0.8,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ],
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "happy",
+     "jump"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "I PASSED! He drank me!"
+    },
+    {
+     "who": "tub",
+     "text": "I have never been smelled. TWO years."
+    }
+   ],
+   "hold": 0.6
+  }
+ ]
+}

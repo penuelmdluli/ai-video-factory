@@ -1,0 +1,149 @@
+{
+ "id": "003-storage-full",
+ "set": "gallery",
+ "tease": "Storage must delete something",
+ "caption": "9,000 photos, and Storage may not delete a single one. What is filling up your phone? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "angry",
+     "sweat"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "I am FULL!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "happy"
+    ],
+    [
+     "storage",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "So delete a photo."
+    },
+    {
+     "who": "storage",
+     "text": "Which one? There are NINE THOUSAND."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "sus"
+    ],
+    [
+     "storage",
+     "sad",
+     "point"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "This one is his own THUMB."
+    },
+    {
+     "who": "storage",
+     "text": "He said it's a MEMORY."
+    }
+   ],
+   "props": [
+    [
+     "photo",
+     540,
+     1240,
+     1.1,
+     "front",
+     0.2,
+     0.1
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "auto",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "He has FORTY of them!"
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "shock"
+    ],
+    [
+     "storage",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Let me take ONE more."
+    },
+    {
+     "who": "storage",
+     "text": "NOOOO!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     0,
+     0
+    ],
+    [
+     "boom",
+     1,
+     0
+    ]
+   ],
+   "hold": 0.5
+  }
+ ]
+}

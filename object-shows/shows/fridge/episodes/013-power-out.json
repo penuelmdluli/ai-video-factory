@@ -1,0 +1,143 @@
+{
+ "id": "013-power-out",
+ "set": "shelf",
+ "tease": "The lights go OUT",
+ "caption": "The power is out. Do not open the door! What do you save first when the lights go off? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "panic"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "The fridge STOPPED!"
+    }
+   ],
+   "dark": 0.8,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ],
+   "music": 0
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "chilli",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "It's getting WARM."
+    },
+    {
+     "who": "chilli",
+     "text": "FINALLY!"
+    }
+   ],
+   "dark": 0.7,
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "sweat"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "How long do I HAVE?"
+    }
+   ],
+   "dark": 0.6,
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "milk",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Is the fridge still COLD?"
+    },
+    {
+     "who": "avo",
+     "text": "Don't OPEN it to CHECK!"
+    }
+   ],
+   "light": 0.5,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "angry"
+    ],
+    [
+     "milk",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "And now?"
+    },
+    {
+     "who": "avo",
+     "text": "He opened it to check... AGAIN."
+    }
+   ],
+   "hold": 0.7,
+   "dark": 0.4
+  }
+ ]
+}

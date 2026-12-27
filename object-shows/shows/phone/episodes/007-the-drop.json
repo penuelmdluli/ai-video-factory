@@ -1,0 +1,167 @@
+{
+ "id": "007-the-drop",
+ "set": "home",
+ "tease": "The phone is falling!",
+ "caption": "Screen down. Nobody breathes. Have you ever turned your phone over very slowly? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "shock",
+     "panic"
+    ],
+    [
+     "data",
+     "shock",
+     "panic"
+    ],
+    [
+     "storage",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He DROPPED us!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "spring",
+     "start",
+     0
+    ],
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "guilty"
+    ],
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "storage",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Is the screen okay?"
+    },
+    {
+     "who": "data",
+     "text": "Nobody MOVE."
+    }
+   ],
+   "dark": 0.7,
+   "music": 0
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "guilty",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He's turning us over... SLOWLY."
+    }
+   ],
+   "dark": 0.45,
+   "music": 0,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0.2
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "happy",
+     "jump"
+    ],
+    [
+     "data",
+     "happy",
+     "jump"
+    ],
+    [
+     "storage",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Not ONE scratch!"
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "start",
+     0.2
+    ],
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Oops."
+    },
+    {
+     "who": "battery",
+     "text": "He dropped us AGAIN."
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     0,
+     0.3
+    ]
+   ],
+   "hold": 0.6
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "004-autocorrect",
+ "set": "chat",
+ "tease": "Autocorrect ruins a love text",
+ "caption": "Autocorrect only wanted to help. What is the worst thing your phone has changed? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "auto",
+     "smug",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "I FIXED his love message!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0.1
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sus"
+    ],
+    [
+     "auto",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "What did he write?"
+    },
+    {
+     "who": "auto",
+     "text": "My dear, I MISS you."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "auto",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "And what did you SEND?"
+    },
+    {
+     "who": "auto",
+     "text": "My deer, I MISSED you."
+    }
+   ],
+   "hold": 0.4,
+   "music": 0.2
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "She thinks he's a HUNTER!"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "auto",
+     "happy",
+     "point"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "She replied! What does it say?"
+    },
+    {
+     "who": "auto",
+     "text": "We are OVER... I'll fix it. OVEN!"
+    }
+   ],
+   "hold": 0.6
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "011-the-smell",
+ "set": "shelf",
+ "tease": "What is that SMELL?",
+ "caption": "Everyone smells it. Nobody did it. Who cleans the fridge in your house? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "What is that SMELL?"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "sus"
+    ],
+    [
+     "milk",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "Milk?"
+    },
+    {
+     "who": "milk",
+     "text": "Why is it ALWAYS me?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "guilty"
+    ],
+    [
+     "chilli",
+     "sus"
+    ],
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "Egg?"
+    },
+    {
+     "who": "egg",
+     "text": "When it's me, you will KNOW."
+    }
+   ],
+   "hold": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "I made PERFUME."
+    }
+   ],
+   "music": 0,
+   "hold": 0.6,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock",
+     "panic"
+    ],
+    [
+     "milk",
+     "sad",
+     "faint"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Who DIED in here?"
+    },
+    {
+     "who": "cake",
+     "text": "CLOSE the door! No! OPEN it!"
+    }
+   ],
+   "light": 0.8,
+   "hold": 0.5,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ]
+  }
+ ]
+}

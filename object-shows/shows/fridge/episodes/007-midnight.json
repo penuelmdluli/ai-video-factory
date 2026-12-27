@@ -1,0 +1,138 @@
+{
+ "id": "007-midnight",
+ "set": "shelf",
+ "tease": "The midnight visitor",
+ "caption": "Midnight. One light. No plate. What do you eat when nobody is looking? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "milk",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "It's MIDNIGHT. He's back."
+    },
+    {
+     "who": "milk",
+     "text": "He said he's on a DIET!"
+    }
+   ],
+   "dark": 0.7,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ],
+    [
+     "knock",
+     "start",
+     0.35
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Just one BITE."
+    },
+    {
+     "who": "cake",
+     "text": "He always says ONE."
+    }
+   ],
+   "light": 0.8
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "He's eating CHEESE. From the PACKET."
+    }
+   ],
+   "fx": [
+    [
+     "bite",
+     "start",
+     0
+    ],
+    [
+     "bite",
+     "start",
+     0.3
+    ]
+   ],
+   "light": 0.4
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "He's STANDING. He has no PLATE."
+    }
+   ],
+   "light": 0.4,
+   "music": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "guilty"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "And now he's telling us THANK YOU."
+    },
+    {
+     "who": "tub",
+     "text": "We are his best FRIENDS."
+    }
+   ],
+   "dark": 0.5,
+   "hold": 0.7
+  }
+ ]
+}

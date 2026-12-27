@@ -1,0 +1,169 @@
+{
+ "id": "005-do-not-touch",
+ "set": "shelf",
+ "tease": "The cake with a NAME on it",
+ "caption": "There was a note on it. There always is. Has anyone ever eaten your food at home? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "cake",
+     "smug",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "I have a NOTE. I am TAKEN."
+    }
+   ],
+   "props": [
+    [
+     "sign",
+     540,
+     1690,
+     0.62,
+     "front",
+     0.3,
+     0,
+     "DO NOT TOUCH"
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0.3
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "cake",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "A note never stopped ANYONE."
+    },
+    {
+     "who": "cake",
+     "text": "They RESPECT me."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "shiver"
+    ],
+    [
+     "cake",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Just a tiny piece."
+    },
+    {
+     "who": "milk",
+     "text": "It's MIDNIGHT. It's HIM."
+    }
+   ],
+   "light": 0.7,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "He took the whole CORNER!"
+    }
+   ],
+   "fx": [
+    [
+     "bite",
+     "start",
+     0
+    ],
+    [
+     "bite",
+     "start",
+     0.25
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "sus"
+    ],
+    [
+     "cake",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "He moved the NOTE..."
+    },
+    {
+     "who": "cake",
+     "text": "...to cover the HOLE."
+    }
+   ],
+   "props": [
+    [
+     "sign",
+     790,
+     1640,
+     0.55,
+     "front",
+     0,
+     0.12,
+     "DO NOT TOUCH"
+    ]
+   ],
+   "music": 0.1,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

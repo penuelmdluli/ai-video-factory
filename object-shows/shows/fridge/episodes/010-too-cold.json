@@ -1,0 +1,168 @@
+{
+ "id": "010-too-cold",
+ "set": "shelf",
+ "tease": "Who touched the cold button?",
+ "caption": "Somebody turned it to MAX. Who changes the settings in your house? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "sad",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Who t-t-touched the BUTTON?",
+     "say": "Who touched the BUTTON?"
+    }
+   ],
+   "props": [
+    [
+     "snow",
+     0,
+     0,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     "buzz",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sad",
+     "shiver"
+    ],
+    [
+     "chilli",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "It's on MAX! I'm a STONE!"
+    },
+    {
+     "who": "chilli",
+     "text": "I feel FINE."
+    }
+   ],
+   "props": [
+    [
+     "snow",
+     0,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sus"
+    ],
+    [
+     "chilli",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "Chilli... was it YOU?"
+    },
+    {
+     "who": "chilli",
+     "text": "I was trying to be COOL."
+    }
+   ],
+   "props": [
+    [
+     "snow",
+     0,
+     0,
+     1
+    ]
+   ],
+   "hold": 0.5
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "I'm becoming ICE CREAM."
+    }
+   ],
+   "props": [
+    [
+     "snow",
+     0,
+     0,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ],
+    [
+     "milk",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Ooh! ICE CREAM!"
+    },
+    {
+     "who": "milk",
+     "text": "Wait. NO."
+    }
+   ],
+   "light": 0.7,
+   "hold": 0.7,
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

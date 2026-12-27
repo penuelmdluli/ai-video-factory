@@ -1,0 +1,148 @@
+{
+ "id": "014-party",
+ "set": "shelf",
+ "tease": "The fridge has a party",
+ "caption": "When the door closes, the music starts. What song would your fridge play? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "happy",
+     "jump"
+    ],
+    [
+     "chilli",
+     "happy",
+     "jump"
+    ],
+    [
+     "egg",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "The door is SHUT! PARTY!"
+    }
+   ],
+   "dark": 0.35,
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ],
+    [
+     "wow",
+     "start",
+     0.2
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "happy",
+     "jump"
+    ],
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Dance with me, Uncle Tub!"
+    },
+    {
+     "who": "tub",
+     "text": "If I move, I'll SPILL."
+    }
+   ],
+   "dark": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "Why did the music STOP?"
+    }
+   ],
+   "music": 0,
+   "fx": [
+    [
+     "scratch",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "calm"
+    ],
+    [
+     "chilli",
+     "calm"
+    ],
+    [
+     "egg",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I heard MUSIC."
+    }
+   ],
+   "light": 1,
+   "music": 0,
+   "hold": 0.7
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "DANCE! DANCE! ...Oh. Hello."
+    }
+   ],
+   "light": 0.4,
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "splat",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

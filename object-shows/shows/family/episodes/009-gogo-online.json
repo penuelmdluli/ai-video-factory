@@ -1,0 +1,133 @@
+{
+ "id": "009-gogo-online",
+ "set": "lounge",
+ "tease": "Gogo is on the internet",
+ "caption": "Gogo bought one thing. Then the truck came. What was your worst online order? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "gogo",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I bought a TV on the INTERNET!"
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "happy"
+    ],
+    [
+     "thabo",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "How much was it?"
+    },
+    {
+     "who": "gogo",
+     "text": "Only NINETY rand!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "smug"
+    ],
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Gogo, that's a SCAM!"
+    },
+    {
+     "who": "gogo",
+     "text": "It's HERE. It came today."
+    }
+   ],
+   "fx": [
+    [
+     "knock",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Gogo... it's a TV for DOLLS."
+    }
+   ],
+   "music": 0.1,
+   "hold": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "calm"
+    ],
+    [
+     "zee",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "zee",
+     "text": "I can watch CARTOONS on it!"
+    },
+    {
+     "who": "gogo",
+     "text": "See? It WORKS."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

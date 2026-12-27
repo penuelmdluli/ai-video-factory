@@ -1,0 +1,129 @@
+{
+ "id": "006-too-hot",
+ "set": "door",
+ "tease": "Chilli wants a hug",
+ "caption": "Chilli is not angry. Chilli is just like this. How hot do you eat your food? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "angry"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "WHY does nobody HUG me?"
+    }
+   ],
+   "shake": 1
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "guilty"
+    ],
+    [
+     "chilli",
+     "angry"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "Because you SHOUT."
+    },
+    {
+     "who": "chilli",
+     "text": "I'm NOT SHOUTING!"
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "happy"
+    ],
+    [
+     "chilli",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Come here. I will hug you."
+    }
+   ],
+   "music": 0.4,
+   "hold": 0.3,
+   "props": [
+    [
+     "heart",
+     540,
+     1050,
+     1.5,
+     "back",
+     0.4
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "You're not BURNING?"
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "smug",
+     "hips"
+    ],
+    [
+     "chilli",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "I'm MILK. I am the CURE."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "hold": 0.8
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "011-low-battery-lie",
+ "set": "home",
+ "tease": "Battery tells a big lie",
+ "caption": "It says 20 percent. Then it says goodbye. Does your battery tell the truth? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "smug",
+     "hips",
+     {
+      "level": 0.2
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "I still have TWENTY percent."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sus"
+    ],
+    [
+     "battery",
+     "happy",
+     "",
+     {
+      "level": 0.2
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Are you sure?"
+    },
+    {
+     "who": "battery",
+     "text": "I can go ALL DAY."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "battery",
+     "shock",
+     "",
+     {
+      "level": 0.2
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Let me just take a photo."
+    },
+    {
+     "who": "battery",
+     "text": "A photo? With FLASH?"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic"
+    ],
+    [
+     "battery",
+     "sad",
+     "faint",
+     {
+      "level": 0
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "He's at ZERO!"
+    }
+   ],
+   "light": 1,
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "He said ALL DAY."
+    }
+   ],
+   "dark": 0.6,
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

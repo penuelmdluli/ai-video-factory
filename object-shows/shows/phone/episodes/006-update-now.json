@@ -1,0 +1,125 @@
+{
+ "id": "006-update-now",
+ "set": "settings",
+ "tease": "Update picks the worst time",
+ "caption": "Update always knows the worst possible moment. When did your phone last do this to you? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "happy",
+     "point"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "Is NOW a good time?"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "happy"
+    ],
+    [
+     "battery",
+     "angry"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "He's paying at the TILL!"
+    },
+    {
+     "who": "update",
+     "text": "Perfect! It takes one hour."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "smug"
+    ],
+    [
+     "battery",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "There are people BEHIND him!"
+    },
+    {
+     "who": "update",
+     "text": "Now it says TWO hours."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "What does this update even DO?"
+    }
+   ],
+   "music": 0.2
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "It moves ONE button."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

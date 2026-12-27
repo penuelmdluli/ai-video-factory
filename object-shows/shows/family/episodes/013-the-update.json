@@ -1,0 +1,130 @@
+{
+ "id": "013-the-update",
+ "set": "lounge",
+ "tease": "Zee fixed it in ONE second",
+ "caption": "Three hours of work, one small finger. How old is the tech expert in your house? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "sad",
+     "sweat"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "THREE hours. Nothing WORKS."
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "sad"
+    ],
+    [
+     "mama",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Should I call a REAL IT man?"
+    },
+    {
+     "who": "thabo",
+     "text": "I AM the real IT man!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "sus"
+    ],
+    [
+     "zee",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "zee",
+     "text": "Can I try?"
+    },
+    {
+     "who": "thabo",
+     "text": "Zee, this is very COMPLICATED."
+    }
+   ],
+   "props": [
+    [
+     "laptop",
+     540,
+     1700,
+     0.62
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "zee",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "zee",
+     "text": "Done."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0.1
+    ]
+   ],
+   "hold": 0.5
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "sad",
+     "faint"
+    ],
+    [
+     "mama",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "ZEE! You work with COMPUTERS, right?"
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  }
+ ]
+}

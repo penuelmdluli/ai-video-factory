@@ -1,0 +1,144 @@
+{
+ "id": "005-five-minutes",
+ "set": "home",
+ "tease": "Alarm has one job",
+ "caption": "Snooze. Snooze. Snooze. How many alarms do you set in the morning? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "angry",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "WAKE UP! WAKE UP!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ],
+    [
+     "ting",
+     "start",
+     0.25
+    ],
+    [
+     "ting",
+     "start",
+     0.5
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "shock"
+    ],
+    [
+     "battery",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Five more minutes."
+    },
+    {
+     "who": "alarm",
+     "text": "He said that at SIX. It's NINE!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "sad"
+    ],
+    [
+     "battery",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "How many times did you ring?"
+    },
+    {
+     "who": "alarm",
+     "text": "ELEVEN. He hit me ELEVEN times."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "So I called his BOSS."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "happy",
+     "jump"
+    ],
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'm UP! I'm UP!"
+    },
+    {
+     "who": "alarm",
+     "text": "Good MORNING!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ],
+   "hold": 0.5
+  }
+ ]
+}

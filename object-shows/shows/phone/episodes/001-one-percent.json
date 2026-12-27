@@ -1,0 +1,149 @@
+{
+ "id": "001-one-percent",
+ "set": "home",
+ "tease": "Battery is at ONE percent",
+ "caption": "Battery is at one percent and the owner opens a GAME. What is the lowest your battery has ever gone? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "shock",
+     "panic",
+     {
+      "level": 0.01
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "I'm at ONE percent!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "buzz",
+     "start",
+     0.1
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "calm",
+     "hips"
+    ],
+    [
+     "battery",
+     "sad",
+     "sweat",
+     {
+      "level": 0.01
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Relax. He'll charge you."
+    },
+    {
+     "who": "battery",
+     "text": "He just opened a GAME!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "battery",
+     "sad",
+     "shiver",
+     {
+      "level": 0.01
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Tell my charger... I LOVED her."
+    },
+    {
+     "who": "data",
+     "text": "She's a CABLE, Battery."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "happy",
+     "jump",
+     {
+      "level": 0.01
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "She CAME! She plugged me in!"
+    }
+   ],
+   "props": [
+    [
+     "plug",
+     300,
+     1420,
+     1.1
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0.3
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "She forgot the wall SWITCH."
+    }
+   ],
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "music": 0,
+   "hold": 0.7
+  }
+ ]
+}

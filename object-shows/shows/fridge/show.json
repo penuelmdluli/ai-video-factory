@@ -1,0 +1,5 @@
+{"page": "106788301081578", "name": "Fridge Life", "slots": [8, 14, 20], "ender": "avo",
+ "voices": {"avo": ["af_bella", 1.1, 1.08], "milk": ["am_puck", 1.12, 1.14], "tub": ["bm_george", 0.96, 0.84], "chilli": ["am_eric", 1.18, 1.2],
+  "cake": ["af_nova", 1.0, 0.96], "egg": ["bf_emma", 1.1, 1.2], "boss": ["am_michael", 1.05, 0.92]},
+ "about": "The food talks when the fridge door is shut. A cartoon about Avo, Milk, Uncle Tub and the rest of the shelf.",
+ "description": "Avo is ripe for ten minutes. Milk is scared of Friday. Nobody knows how old Uncle Tub is. Fridge Life is an original cartoon about the food in your fridge, with new episodes every day."}

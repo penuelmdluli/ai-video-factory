@@ -1,0 +1,140 @@
+{
+ "id": "012-smart-speaker",
+ "set": "kitchen",
+ "tease": "The house can TALK",
+ "caption": "The speaker only said good morning. How do you talk to a machine: please, or shouting? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "happy",
+     "point"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "I bought a SPEAKER that listens!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "shock"
+    ],
+    [
+     "thabo",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Good morning. How can I help?"
+    },
+    {
+     "who": "gogo",
+     "text": "WHO is in my kitchen?"
+    }
+   ],
+   "light": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "sus"
+    ],
+    [
+     "thabo",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Ask it ANYTHING."
+    },
+    {
+     "who": "gogo",
+     "text": "Whose child ARE you?"
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "gogo",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I have no parents."
+    },
+    {
+     "who": "gogo",
+     "text": "Shame. You are too THIN. EAT."
+    }
+   ],
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "happy"
+    ],
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I gave it SOUP."
+    },
+    {
+     "who": "thabo",
+     "text": "You WHAT?"
+    }
+   ],
+   "props": [
+    [
+     "smoke",
+     540,
+     1300,
+     1.1,
+     "back",
+     0
+    ]
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "buzz",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

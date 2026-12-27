@@ -1,0 +1,123 @@
+{
+ "id": "010-the-cloud",
+ "set": "yard",
+ "tease": "Where IS the cloud?",
+ "caption": "Thabo said it is in the cloud. Then the sky went dark. How do you explain the cloud? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "gogo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Where are my PHOTOS?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "sus"
+    ],
+    [
+     "thabo",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Don't worry. They're in the CLOUD."
+    },
+    {
+     "who": "gogo",
+     "text": "WHICH one?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "shock"
+    ],
+    [
+     "thabo",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "No, it's a computer FAR away."
+    },
+    {
+     "who": "gogo",
+     "text": "You gave my photos to a STRANGER?"
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "gogo",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "It's going to RAIN!"
+    }
+   ],
+   "dark": 0.45,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "happy",
+     "jump"
+    ],
+    [
+     "thabo",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Bring the BUCKETS! Save the wedding!"
+    }
+   ],
+   "dark": 0.35,
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

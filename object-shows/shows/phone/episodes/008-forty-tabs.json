@@ -1,0 +1,141 @@
+{
+ "id": "008-forty-tabs",
+ "set": "settings",
+ "tease": "Why is the phone so HOT?",
+ "caption": "Forty open tabs, and one of them is from last year. How many do you have open right now? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "shock",
+     "sweat",
+     {
+      "level": 0.5
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Why is it so HOT in here?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "sus"
+    ],
+    [
+     "battery",
+     "sad",
+     "sweat",
+     {
+      "level": 0.35
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "He has FORTY tabs open."
+    },
+    {
+     "who": "battery",
+     "text": "Close them!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "shock"
+    ],
+    [
+     "battery",
+     "sus",
+     "",
+     {
+      "level": 0.2
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "This one is from last YEAR."
+    },
+    {
+     "who": "battery",
+     "text": "What is it?"
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "How to make my phone FASTER."
+    }
+   ],
+   "hold": 0.5,
+   "music": 0,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "shock"
+    ],
+    [
+     "battery",
+     "sad",
+     "faint",
+     {
+      "level": 0.03
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Let me open one more."
+    },
+    {
+     "who": "battery",
+     "text": "Goodbye."
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "end",
+     0.1
+    ]
+   ],
+   "hold": 0.8
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "002-gogos-phone",
+ "set": "lounge",
+ "tease": "Gogo's phone is BROKEN",
+ "caption": "Her phone was not broken. It was just very, very quiet. Who do you help with their phone? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "gogo",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "My phone is BROKEN."
+    }
+   ],
+   "props": [
+    [
+     "phone",
+     830,
+     1270,
+     0.8,
+     "front",
+     0.2,
+     0.15
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "sad"
+    ],
+    [
+     "thabo",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "What is it doing?"
+    },
+    {
+     "who": "gogo",
+     "text": "NOTHING. Nobody calls me."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "sad"
+    ],
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Gogo! It's on SILENT!"
+    },
+    {
+     "who": "gogo",
+     "text": "Since WHEN?"
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Since EASTER. 412 missed calls!",
+     "say": "Since EASTER. Four hundred missed calls!"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "happy"
+    ],
+    [
+     "thabo",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Ah. So people DO love me."
+    },
+    {
+     "who": "thabo",
+     "text": "They're all from ME."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

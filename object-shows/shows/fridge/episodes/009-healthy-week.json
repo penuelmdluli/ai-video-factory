@@ -1,0 +1,137 @@
+{
+ "id": "009-healthy-week",
+ "set": "drawer",
+ "tease": "Monday is salad day",
+ "caption": "Monday: salad. Tuesday: we do not talk about Tuesday. How long does your healthy week last? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "He bought SALAD! He's changing!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "happy"
+    ],
+    [
+     "tub",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "What day is it?"
+    },
+    {
+     "who": "avo",
+     "text": "MONDAY."
+    }
+   ],
+   "hold": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "I have seen fifty Mondays."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "One PIZZA, please."
+    },
+    {
+     "who": "avo",
+     "text": "It's TUESDAY!"
+    }
+   ],
+   "fx": [
+    [
+     "scratch",
+     0,
+     0
+    ],
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sad"
+    ],
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "What happens to the SALAD?"
+    },
+    {
+     "who": "tub",
+     "text": "It becomes SOUP. In the bag."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "splat",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

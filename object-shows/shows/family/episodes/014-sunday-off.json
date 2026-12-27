@@ -1,0 +1,125 @@
+{
+ "id": "014-sunday-off",
+ "set": "yard",
+ "tease": "Thabo hides from the family",
+ "caption": "He switched off his phone. They know where he lives. Where do you hide on your day off? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Sunday. No calls. My phone is OFF."
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "uncle",
+     "happy"
+    ],
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "uncle",
+     "text": "There you ARE! Quick question."
+    },
+    {
+     "who": "thabo",
+     "text": "How did you FIND me?"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "happy"
+    ],
+    [
+     "thabo",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "You showed me the MAP."
+    },
+    {
+     "who": "thabo",
+     "text": "I shared my LOCATION."
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "For how LONG?"
+    }
+   ],
+   "hold": 0.3,
+   "music": 0
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "mama",
+     "happy"
+    ],
+    [
+     "uncle",
+     "happy"
+    ],
+    [
+     "gogo",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "FOREVER! And I brought the TOASTER."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

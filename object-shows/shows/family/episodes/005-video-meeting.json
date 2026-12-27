@@ -1,0 +1,141 @@
+{
+ "id": "005-video-meeting",
+ "set": "lounge",
+ "tease": "Thabo has a BIG meeting",
+ "caption": "The camera was on. So was the family. What happened in your worst video call? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "guilty"
+    ],
+    [
+     "mama",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "I have a BIG meeting. Please, SILENCE."
+    },
+    {
+     "who": "mama",
+     "text": "We are not even here."
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Good morning, Thabo."
+    },
+    {
+     "who": "thabo",
+     "text": "Good morning, SIR."
+    }
+   ],
+   "props": [
+    [
+     "laptop",
+     540,
+     1720,
+     0.62
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "shock"
+    ],
+    [
+     "uncle",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "uncle",
+     "text": "WHERE is the toilet paper?"
+    }
+   ],
+   "fx": [
+    [
+     "scratch",
+     "start",
+     0
+    ]
+   ],
+   "music": 0,
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "shock",
+     "panic"
+    ],
+    [
+     "mama",
+     "happy",
+     "point"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Is that your boss? He looks TIRED!"
+    },
+    {
+     "who": "boss",
+     "text": "...I AM tired."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Your mother is HIRED."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

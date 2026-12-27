@@ -1,0 +1,128 @@
+{
+ "id": "008-the-egg",
+ "set": "door",
+ "tease": "Egg keeps a big secret",
+ "caption": "Egg has a secret, and one bad fall could end it. Do you keep eggs in the fridge or outside? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "guilty",
+     "sweat"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "I have a SECRET."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "chilli",
+     "sus"
+    ],
+    [
+     "egg",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "Tell me. I'm very CALM."
+    },
+    {
+     "who": "egg",
+     "text": "You have never been calm."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "chilli",
+     "shock"
+    ],
+    [
+     "egg",
+     "sad",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "There are TEN of us in the box..."
+    },
+    {
+     "who": "egg",
+     "text": "...and TWELVE on the label."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "WHERE are the other TWO?"
+    }
+   ],
+   "shake": 1
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "chilli",
+     "shock"
+    ],
+    [
+     "egg",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "This omelette is GREAT."
+    },
+    {
+     "who": "egg",
+     "text": "...Don't look."
+    }
+   ],
+   "hold": 0.8,
+   "music": 0,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

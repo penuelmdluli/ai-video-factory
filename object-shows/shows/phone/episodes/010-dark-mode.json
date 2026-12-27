@@ -1,0 +1,146 @@
+{
+ "id": "010-dark-mode",
+ "set": "settings",
+ "tease": "Who switched off the lights?",
+ "caption": "Dark mode at night, full brightness at 3 AM. Are you a dark mode person? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "shock",
+     "panic"
+    ],
+    [
+     "storage",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "Who switched off the LIGHTS?"
+    }
+   ],
+   "dark": 0.8,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "sus"
+    ],
+    [
+     "storage",
+     "guilty",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "It's DARK MODE. It's modern."
+    },
+    {
+     "who": "auto",
+     "text": "I'm standing on somebody."
+    }
+   ],
+   "dark": 0.75,
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "angry",
+     "",
+     {
+      "level": 0.6
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "That is my FOOT."
+    }
+   ],
+   "dark": 0.6,
+   "fx": [
+    [
+     "bark",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "auto",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "It's nice. Very calm for the eyes."
+    }
+   ],
+   "dark": 0.6
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "shock",
+     "panic"
+    ],
+    [
+     "battery",
+     "shock",
+     "panic"
+    ],
+    [
+     "storage",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "What time is it?"
+    },
+    {
+     "who": "storage",
+     "text": "FULL BRIGHTNESS! My EYES!"
+    }
+   ],
+   "light": 1,
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     0,
+     0
+    ]
+   ],
+   "hold": 0.6
+  }
+ ]
+}

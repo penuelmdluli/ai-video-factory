@@ -1,0 +1,142 @@
+{
+ "id": "014-grandma-calls",
+ "set": "home",
+ "tease": "Grandma makes a video call",
+ "caption": "Every grandma video call is a tour of the ceiling. Who in your family holds the phone like this? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "shock",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "Video call! It's GRANDMA!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ],
+    [
+     "ting",
+     "start",
+     0.25
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "happy"
+    ],
+    [
+     "alarm",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Quick! Let us see her FACE!"
+    },
+    {
+     "who": "alarm",
+     "text": "I can only see... her EAR."
+    }
+   ],
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sus"
+    ],
+    [
+     "alarm",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "And now?"
+    },
+    {
+     "who": "alarm",
+     "text": "Now the CEILING. It's a nice ceiling."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic",
+     {
+      "bars": 1
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "It's been TWO HOURS of ceiling!"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sad",
+     "faint",
+     {
+      "bars": 0
+     }
+    ],
+    [
+     "alarm",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "She's still looking for the RED button."
+    }
+   ],
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

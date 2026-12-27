@@ -1,0 +1,152 @@
+{
+ "id": "001-the-door-opens",
+ "set": "shelf",
+ "tease": "What food does at night",
+ "caption": "The door opens, and everybody acts normal. What do you think your food says about you? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Somebody is COMING!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ],
+    [
+     "knock",
+     "start",
+     0.3
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "tub",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "Everybody, act like FOOD!"
+    },
+    {
+     "who": "tub",
+     "text": "I AM food."
+    }
+   ],
+   "fx": [
+    [
+     "scratch",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "calm"
+    ],
+    [
+     "milk",
+     "calm"
+    ],
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Hmm. There's nothing to EAT."
+    }
+   ],
+   "light": 1,
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "angry",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "NOTHING? I am RIGHT HERE!"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "He came back! He's looking AGAIN!"
+    },
+    {
+     "who": "tub",
+     "text": "He thinks we had BABIES."
+    }
+   ],
+   "light": 0.6,
+   "hold": 0.6
+  }
+ ]
+}

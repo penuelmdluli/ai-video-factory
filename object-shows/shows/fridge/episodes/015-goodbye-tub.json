@@ -1,0 +1,139 @@
+{
+ "id": "015-goodbye-tub",
+ "set": "shelf",
+ "tease": "Goodbye, Uncle Tub",
+ "caption": "It is cleaning day, and Uncle Tub is calm. How often do you clean your fridge? Be honest! #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "It's CLEANING day!"
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "sad"
+    ],
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Uncle Tub... they'll throw you OUT."
+    },
+    {
+     "who": "tub",
+     "text": "I had a good TWO years."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sad"
+    ],
+    [
+     "egg",
+     "sad"
+    ],
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "We will MISS you."
+    },
+    {
+     "who": "tub",
+     "text": "Don't cry. You'll get SALTY."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Ooh! I still NEED this tub."
+    }
+   ],
+   "light": 0.8,
+   "hold": 0.3,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "happy"
+    ],
+    [
+     "tub",
+     "smug",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "He put me BACK. He always does."
+    }
+   ],
+   "hold": 0.8,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

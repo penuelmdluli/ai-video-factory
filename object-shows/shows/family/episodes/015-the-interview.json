@@ -1,0 +1,124 @@
+{
+ "id": "015-the-interview",
+ "set": "lounge",
+ "tease": "What does Thabo DO?",
+ "caption": "Nobody at home knows what he does all day. How does your family explain your job? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "zee",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "zee",
+     "text": "What does Thabo DO at work?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "uncle",
+     "smug"
+    ],
+    [
+     "zee",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "uncle",
+     "text": "He presses BUTTONS."
+    },
+    {
+     "who": "zee",
+     "text": "Which ones?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "smug"
+    ],
+    [
+     "mama",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "He is the owner of the INTERNET."
+    },
+    {
+     "who": "mama",
+     "text": "I tell everybody."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "I make sure systems never go DOWN."
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "gogo",
+     "shock"
+    ],
+    [
+     "mama",
+     "shock"
+    ],
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Thabo. The Wi-Fi is DOWN."
+    }
+   ],
+   "hold": 0.8,
+   "music": 0,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

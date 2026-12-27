@@ -1,0 +1,140 @@
+{
+ "id": "006-the-tv",
+ "set": "lounge",
+ "tease": "The TV has NO signal",
+ "caption": "Everybody had a theory. Zee had a battery. Who fixes things in your house? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "uncle",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "uncle",
+     "text": "The TV is DEAD! And the game is ON!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "uncle",
+     "angry"
+    ],
+    [
+     "thabo",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Maybe it's the CABLE."
+    },
+    {
+     "who": "uncle",
+     "text": "I HIT it. I hit it WELL."
+    }
+   ],
+   "fx": [
+    [
+     "knock",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "uncle",
+     "sad"
+    ],
+    [
+     "thabo",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "We need a new TV."
+    },
+    {
+     "who": "uncle",
+     "text": "How MUCH?"
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "zee",
+     "calm"
+    ],
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "zee",
+     "text": "The REMOTE needs a battery."
+    }
+   ],
+   "props": [
+    [
+     "battery",
+     540,
+     1280,
+     0.9,
+     "front",
+     0.4,
+     0.2
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "zee",
+     "smug",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "zee",
+     "text": "That will be fifty rand."
+    }
+   ],
+   "hold": 0.8
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "002-ten-minutes",
+ "set": "shelf",
+ "tease": "Avo is ripe for TEN minutes",
+ "caption": "Not ready. Not ready. Not ready. Too late. How do you know when an avocado is ready? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "shock",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "I am RIPE! Eat me NOW!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "happy"
+    ],
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "You were a ROCK for a week."
+    },
+    {
+     "who": "avo",
+     "text": "In ten minutes, I will be MUD. RUN!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock",
+     "panic"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll have it TOMORROW."
+    },
+    {
+     "who": "avo",
+     "text": "There IS no tomorrow!"
+    }
+   ],
+   "light": 0.8,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "Avo? Are you okay?"
+    }
+   ],
+   "music": 0,
+   "hold": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sad",
+     "faint",
+     {
+      "brown": 1
+     }
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "Tell them... I was CREAMY."
+    }
+   ],
+   "hold": 0.9,
+   "fx": [
+    [
+     "splat",
+     "start",
+     0.3
+    ]
+   ]
+  }
+ ]
+}

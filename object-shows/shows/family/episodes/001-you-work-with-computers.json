@@ -1,0 +1,130 @@
+{
+ "id": "001-you-work-with-computers",
+ "set": "kitchen",
+ "tease": "Mama has a job for Thabo",
+ "caption": "You work with computers? Then you can fix the microwave. What does your family always ask you to fix? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "mama",
+     "happy",
+     "point"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "You work with COMPUTERS, right?"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "sus"
+    ],
+    [
+     "mama",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Yes, Mama. Why?"
+    },
+    {
+     "who": "mama",
+     "text": "Good. Fix the MICROWAVE."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "shock"
+    ],
+    [
+     "mama",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "That is not a computer!"
+    },
+    {
+     "who": "mama",
+     "text": "It has NUMBERS on it."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "guilty",
+     "sweat"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Mama... it's not PLUGGED IN."
+    }
+   ],
+   "music": 0.2,
+   "hold": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "shock"
+    ],
+    [
+     "mama",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "My son is a GENIUS! Next: the ROOF!"
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "start",
+     0.2
+    ]
+   ]
+  }
+ ]
+}

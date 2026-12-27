@@ -1,0 +1,131 @@
+{
+ "id": "003-off-and-on",
+ "set": "yard",
+ "tease": "The magic trick of IT",
+ "caption": "Four years at university. One trick. Did you try turning it off and on? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "uncle",
+     "angry",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "uncle",
+     "text": "My CAR won't start. Fix it."
+    }
+   ],
+   "fx": [
+    [
+     "growl",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "uncle",
+     "sus"
+    ],
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Uncle, I build WEBSITES."
+    },
+    {
+     "who": "uncle",
+     "text": "The car has a SCREEN."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "uncle",
+     "sus"
+    ],
+    [
+     "thabo",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "Okay. Turn it off... and ON."
+    },
+    {
+     "who": "uncle",
+     "text": "THAT is what you studied?"
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "uncle",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "uncle",
+     "text": "It STARTED!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "growl",
+     "start",
+     0
+    ],
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "uncle",
+     "happy",
+     "jump"
+    ],
+    [
+     "thabo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "uncle",
+     "text": "FOUR YEARS at university! Worth it!"
+    },
+    {
+     "who": "thabo",
+     "text": "I'm scared of myself."
+    }
+   ],
+   "hold": 0.7
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "015-new-phone",
+ "set": "home",
+ "tease": "The owner wants a NEW phone",
+ "caption": "They heard everything. How old is your phone? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "He's looking at NEW phones."
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "sad"
+    ],
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "storage",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Using US? To replace US?"
+    },
+    {
+     "who": "storage",
+     "text": "I have his BABY photos!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "smug"
+    ],
+    [
+     "battery",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "I changed his search."
+    },
+    {
+     "who": "battery",
+     "text": "To WHAT?"
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "auto",
+     "smug",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "He wrote new PHONE. I sent new PONY."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "happy",
+     "jump"
+    ],
+    [
+     "battery",
+     "shock"
+    ],
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Why is there a HORSE at my gate?"
+    },
+    {
+     "who": "storage",
+     "text": "DELIVERY is fast these days."
+    }
+   ],
+   "hold": 0.6,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ]
+  }
+ ]
+}

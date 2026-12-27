@@ -1,0 +1,128 @@
+{
+ "id": "011-the-fee",
+ "set": "lounge",
+ "tease": "Thabo sends an INVOICE",
+ "caption": "He worked out the price. Mama worked out hers. What do your parents say you owe them? #FamilyITGuy #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "thabo",
+     "smug",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "From today, I charge MONEY."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "smug"
+    ],
+    [
+     "uncle",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "One hundred rand per PROBLEM."
+    },
+    {
+     "who": "uncle",
+     "text": "For FAMILY?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "guilty"
+    ],
+    [
+     "mama",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Good. Here is MY bill."
+    },
+    {
+     "who": "thabo",
+     "text": "Your bill?"
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "mama",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Nine months RENT. Plus NAPPIES."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "thabo",
+     "guilty"
+    ],
+    [
+     "mama",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "thabo",
+     "text": "So... what's wrong with the TV?"
+    }
+   ],
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

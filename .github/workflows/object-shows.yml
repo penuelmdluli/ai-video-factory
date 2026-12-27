@@ -1,0 +1,142 @@
+name: Object shows autopilot
+
+# Inside My Phone, Fridge Life and The Family IT Guy: three reels a day each, at the South African hours in their show.json.
+# GitHub can start a scheduled run late or drop one, so this looks every hour and run.py posts only what is due.
+#
+# iVideo Studio keeps the page keys and only answers this file on the main branch. Renaming the file stops the posting.
+on:
+  schedule:
+    - cron: '47 3-19 * * *'
+  # A change is tested here and posts nothing, unless the commit message says [post now] (the next episode of every show)
+  # or [brand] (the pictures and text of the pages).
+  push:
+    branches: [main]
+    paths: ['object-shows/**', '!object-shows/shows/*/posted.json', '!object-shows/shows/*/backup/**', '.github/workflows/object-shows.yml']
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'due = post what is due, now = post the next one, test = make a video and post nothing'
+        type: choice
+        options: [due, now, test]
+        default: due
+      show:
+        description: 'Which show, for now and test'
+        type: choice
+        options: [all, phone, fridge, family]
+        default: all
+
+permissions:
+  contents: write
+  id-token: write
+
+env:
+  MODE: ${{ github.event_name == 'push' && (contains(github.event.head_commit.message, '[post now]') && 'now' || 'test') || inputs.mode || 'due' }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: object-shows
+    outputs:
+      shows: ${{ steps.plan.outputs.shows }}
+      mode: ${{ env.MODE }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Which shows have a reel due?
+        id: plan
+        env:
+          SHOW: ${{ inputs.show || 'all' }}
+        run: |
+          pip install -q requests
+          if [ "$MODE" = due ]; then shows=$(python run.py --due)
+          elif [ "$SHOW" = all ]; then shows='["family", "fridge", "phone"]'
+          else shows="[\"$SHOW\"]"; fi
+          echo "shows=$shows" | tee -a "$GITHUB_OUTPUT"
+      - name: Do the page keys work?
+        if: github.event_name != 'schedule'
+        run: python studio.py check
+      - name: Put the shows' pictures and text on the pages
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[brand]')
+        run: |
+          for show in phone fridge family; do python page.py $show || true; done
+          git config user.name "object-shows-autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f shows/*/backup && git diff --cached --quiet && exit 0
+          git commit -qm "Object shows: keep the pages' old pictures and text"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
+
+  reel:
+    needs: plan
+    if: needs.plan.outputs.shows != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        show: ${{ fromJSON(needs.plan.outputs.shows) }}
+    concurrency:
+      group: object-shows-${{ matrix.show }}-${{ needs.plan.outputs.mode == 'test' && 'test' || 'post' }}
+      cancel-in-progress: false
+    defaults:
+      run:
+        working-directory: object-shows
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: ~/models
+          key: kokoro-v1.0
+      - name: Install the tools
+        run: |
+          mkdir -p ~/models && cd ~/models
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -f $f ] || curl -fsSL --retry 4 -o $f $base/$f; done
+          sha256sum -c - <<'SUMS'
+          7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx
+          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin
+          SUMS
+          cd "$GITHUB_WORKSPACE/object-shows"
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q -r requirements.txt
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Make the reel and post it
+        env:
+          SHOW: ${{ matrix.show }}
+        run: |
+          export VOICE_MODELS=~/models
+          case "$MODE" in
+            test) python check.py && python -m unittest && python run.py $SHOW --dry-run ;;
+            now) python run.py $SHOW --now ;;
+            *) python run.py $SHOW ;;
+          esac
+      - name: Remember what was posted
+        # Also after a failure: the reel may be up even if a later check failed.
+        if: always() && env.MODE != 'test'
+        env:
+          SHOW: ${{ matrix.show }}
+        run: |
+          [ -n "$(git status --porcelain --ignored shows/$SHOW/posted.json)" ] || exit 0
+          git config user.name "object-shows-autopilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f shows/$SHOW/posted.json && git commit -qm "Object shows: posted $SHOW $(python -c 'import json,sys;print(json.load(open(sys.argv[1]))[-1]["id"])' shows/$SHOW/posted.json)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 4)); done; exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reel-${{ matrix.show }}
+          path: object-shows/reel.mp4
+          retention-days: 7
+          if-no-files-found: ignore
