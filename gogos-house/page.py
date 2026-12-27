@@ -1,6 +1,6 @@
 """The Gogo's House Facebook page: check it, brand it, or post one video by hand.
 
-Usage: python page.py pawsome|news check | backup | brand | cover | post episode-1
+Usage: python page.py pawsome|news check | backup | brand | cover | stats | post episode-1
 Uses the Facebook calls in big3yard/run.py, with the chosen page's own key from the environment.
 """
 import json
@@ -89,6 +89,23 @@ def cover():
     attempt("description", "POST", f"{fb.GRAPH}/{fb.PAGE_ID}", data={"description": DESCRIPTION})
 
 
+def stats():
+    """Views and counts of the latest reels, and what else posted. Numbers only: these logs are public. Read-only."""
+    reels = fb.call("GET", f"{fb.GRAPH}/{fb.PAGE_ID}/video_reels", params={"fields": "id,created_time,published,length,views,likes.summary(true).limit(0),comments.summary(true).limit(0)", "limit": 20}).get("data", [])
+    for r in reels:
+        n = lambda k: r.get(k, {}).get("summary", {}).get("total_count")
+        note(f"reel {r['id']} {r['created_time'][5:16]} published={r.get('published')} {r.get('length', 0):.0f}s views={r.get('views')} likes={n('likes')} comments={n('comments')}")
+        if n("comments") and r.get("published"):
+            print("has comments")
+    feed = attempt("posts", "GET", f"{fb.GRAPH}/{fb.PAGE_ID}/posts", params={"fields": "created_time,application{name},status_type", "limit": 15}) or {}
+    note("posts: " + "; ".join(f"{p['created_time'][5:16]} {p.get('application', {}).get('name')}" for p in feed.get("data", [])))
+    vid = "1150381028004042"
+    for metric in ("post_video_view_time_by_country_id", "blue_reels_play_count", "post_impressions_unique", "post_video_avg_time_watched", "fb_reels_total_plays"):
+        got = attempt(metric, "GET", f"{fb.GRAPH}/{vid}/video_insights", params={"metric": metric})
+        if got:
+            note(f"{metric}: " + json.dumps([v.get("values") for v in got.get("data", [])])[:600])
+
+
 def post(episode):
     caption = (HERE / episode / "caption.txt").read_text(encoding="utf-8").strip()
     vid = fb.already_up(caption)
@@ -106,4 +123,4 @@ if __name__ == "__main__":
     if action in ("brand", "cover") and not PAGES[which]["brand"]:
         sys.exit("::error::This page keeps its own name and pictures. Nothing was changed.")
     open_page(which)
-    {"check": check, "backup": backup, "brand": brand, "cover": cover, "post": post}[action](*rest)
+    {"check": check, "backup": backup, "brand": brand, "cover": cover, "stats": stats, "post": post}[action](*rest)
