@@ -146,8 +146,12 @@ def publish(video, caption, at=None):
 def wait_live(vid):
     """Facebook processes a reel after accepting it, and can still refuse it then."""
     status = {}
-    for _ in range(30):
-        status = call("GET", f"{GRAPH}/{vid}", params={"fields": "status"}).get("status", {})
+    for n in range(30):
+        try:
+            status = call("GET", f"{GRAPH}/{vid}", params={"fields": "status"}).get("status", {})
+        except RuntimeError as e:  # a reel that was accepted a second ago can be unknown for a while
+            if "does not exist" not in str(e) or n == 29:
+                raise
         if status.get("video_status") == "ready" or status.get("publishing_phase", {}).get("status") == "complete":
             return True
         if status.get("video_status") == "error" or "error" in (status.get("processing_phase", {}).get("status"), status.get("publishing_phase", {}).get("status")):
@@ -155,6 +159,23 @@ def wait_live(vid):
         time.sleep(10)
     print("Still processing after 5 minutes:", json.dumps(status)[:300])
     return False
+
+
+def lost(posted, now):
+    """The coming reels that Facebook does not know any more. Each is asked for three times before it counts as lost."""
+    gone = [p for p in posted if dt.datetime.fromisoformat(p["at"]) > now]
+    for n in range(3):
+        missing = []
+        for p in gone:
+            try:
+                call("GET", f"{GRAPH}/{p['video']}", params={"fields": "status"})
+            except RuntimeError as e:
+                if "does not exist" in str(e):
+                    missing.append(p)
+        gone = missing
+        if gone and n < 2:
+            time.sleep(20)
+    return gone
 
 
 def main():
@@ -178,6 +199,11 @@ def main():
         if page_key:
             print(f"::add-mask::{page_key}")
             os.environ["FB_PAGE_TOKEN"] = page_key
+    if not o.now and not o.dry_run:
+        for p in lost(posted, now):
+            print(f"::warning::Facebook lost {p['id']}, planned for {p['at']}. Its slot is filled again.")
+            posted.remove(p)
+            STATE.write_text(json.dumps(posted, indent=1) + "\n")
     if o.now or o.dry_run or due(posted, now):
         if not one(posted, o):
             sys.exit("No episode could be made. Add new files to gogos-house/episodes.")

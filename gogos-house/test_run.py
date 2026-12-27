@@ -100,6 +100,21 @@ class Post(unittest.TestCase):
         self.assertEqual([e["video_state"] for e in ends], ["SCHEDULED"] * 2)
         self.assertEqual([e["scheduled_publish_time"] for e in ends], [int(dt.datetime.fromisoformat(p["at"]).timestamp()) for p in self.state])
 
+    def test_lost_and_late_reels(self):
+        def call(method, url, **kw):
+            if url.endswith("/gone") or url.endswith("/late") and not tries.append(1) and len(tries) < 3:
+                raise RuntimeError("Object with ID 'x' does not exist")
+            return {"status": {"video_status": "ready"}}
+
+        soon = [{**rec(i, "2027-01-05T18:00:00"), "video": i} for i in ("held", "gone", "late")] + [{**rec("old", "2027-01-05T11:00:00"), "video": "gone"}]
+        with mock.patch.object(run, "call", call), mock.patch.object(run.time, "sleep"):
+            tries = []
+            self.assertEqual([p["id"] for p in run.lost(soon, at("2027-01-05T12:00:00"))], ["gone"])
+            tries = []
+            self.assertTrue(run.wait_live("late"))
+            with self.assertRaises(RuntimeError):
+                run.wait_live("gone")
+
     def test_not_twice_when_the_record_was_lost(self):
         self.assertEqual(self.go(reels=[{"id": "5", "description": "001-a"}])[:2], (["001-a"], []))
 
