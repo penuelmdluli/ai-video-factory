@@ -39,6 +39,8 @@ class Ahead(unittest.TestCase):
 
     def test_a_reel_handed_over_in_advance_counts_only_when_its_time_has_come(self):
         ahead = [rec("a", "2027-01-05T07:00:00"), rec("b", "2027-01-05T12:00:00")]
+        self.assertFalse(run.due(ahead, at("2027-01-05T06:43:00")))  # just before its slot: posting now would double it
+        self.assertFalse(run.due(ahead, at("2027-01-05T11:41:00")))
         self.assertFalse(run.due(ahead, at("2027-01-05T07:10:00")))
         self.assertFalse(run.due(ahead, at("2027-01-05T12:05:00")))
         self.assertTrue(run.due(ahead, at("2027-01-05T15:45:00")))

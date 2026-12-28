@@ -32,7 +32,7 @@ PAGE_ID = os.environ.get("FB_PAGE_ID", "112465853843545")
 
 def due(posted, now):
     """True when fewer reels went up today than the slots that have come round."""
-    times = [t for p in posted if (t := dt.datetime.fromisoformat(p["at"])) <= now]
+    times = [t for p in posted if (t := dt.datetime.fromisoformat(p["at"])) <= now + EARLY]  # a planned one for this slot counts
     today = sum(t.astimezone(SAST).date() == (now + EARLY).astimezone(SAST).date() for t in times)
     local = (now + EARLY).astimezone(SAST)
     return today < sum(local.hour >= s for s in SLOTS) and (not times or now - max(times) >= GAP)
