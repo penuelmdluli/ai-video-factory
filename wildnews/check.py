@@ -11,8 +11,8 @@ KINDS = set(re.findall(r"^(\w+):\{head:", (HERE / "engine/animals.js").read_text
 PLACES = set(re.findall(r"(\w+):\['#", JS))
 VIEWS = {"desk", "two", "animal", "scoop", "leo"}
 MOODS = {"happy", "sad", "angry", "shock", "smug", "sus", "calm", "guilty"}
-PROPS = {"cube", "mug", "bee", "shrimp", "burger", "pebble", "leaf", "mic", "zzz", "heart", "tomato"}
-FX = {"bark", "buzz", "snore", "splat", "plop", "spring", "wow", "sting", "crickets", "boom", "ting", "growl", "knock", "bite", "scratch"}
+PROPS = {"cube", "mug", "bee", "shrimp", "burger", "pebble", "leaf", "mic", "zzz", "heart", "tomato", "bean", "bag"}
+FX = {"whistle", "bark", "buzz", "snore", "splat", "plop", "spring", "wow", "sting", "crickets", "boom", "ting", "growl", "knock", "bite", "scratch"}
 # Facebook shows a post to fewer people when it asks for tags, likes, shares, votes or comments outright.
 BAIT = re.compile(r"\b(tag (a|the|your|them|someone|that)|share (this|if|with)|like (this|if)|vote|comment|type (yes|no|1)|drop (yours|a|your)|double tap)\b", re.I)
 

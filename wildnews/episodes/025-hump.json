@@ -1,0 +1,127 @@
+{
+ "id": "025-hump",
+ "kind": "camel",
+ "name": "Camilla",
+ "place": "desert",
+ "voice": [
+  "bf_alice",
+  0.98,
+  0.9
+ ],
+ "tease": "What is really inside a hump?",
+ "caption": "A camel's hump holds fat, not water. But a thirsty camel can drink about 75 litres at one time. What did you believe about camels? #WildNews #Animals #Cartoon",
+ "source": "https://www.livescience.com/32366-why-do-camels-have-humps.html",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "There is NO water in a camel's HUMP!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "big": "FAT!",
+   "bigAt": 1.6,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "So what is IN there?"
+    },
+    {
+     "who": "animal",
+     "text": "FAT. And I am PROUD of it."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "So my tummy is a HUMP?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "No, dear. That is PIZZA."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "sus",
+    "look": [
+     0.8,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "guilty"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "But who drank all our WATER?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "guilty"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "plop",
+     "end",
+     0.05
+    ],
+    [
+     "plop",
+     "end",
+     0.3
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Only 75 LITRES. I was thirsty.",
+     "say": "Only seventy five liters. I was thirsty."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "022-my-name",
+ "kind": "dolphin",
+ "name": "Dot",
+ "place": "sea",
+ "voice": [
+  "af_jessica",
+  1.08,
+  1.12
+ ],
+ "tease": "Which animals call each other by name?",
+ "caption": "Bottlenose dolphins each have their own whistle, like a name, and close friends copy it to call them. What is your nickname? #WildNews #Animals #Cartoon",
+ "source": "https://www.npr.org/sections/thetwo-way/2013/02/20/172538036/researchers-find-that-dolphins-call-each-other-by-name",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Dolphins call each other by NAME!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 1.1,
+   "fx": [
+    [
+     "whistle",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "So, what is YOUR name?"
+    },
+    {
+     "who": "animal",
+     "text": "My name is..."
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Can you SPELL that?"
+    },
+    {
+     "who": "animal",
+     "text": "Easy! E, E, E, E, E!",
+     "say": "Easy! E! E! E! E! E!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Do you have a name for ME?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 1.0,
+   "fx": [
+    [
+     "splat",
+     "end",
+     0.25
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Yes. We call you..."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "happy",
+    "act": "arms",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "hold": 0.7,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "That is PERFECT!"
+    }
+   ]
+  }
+ ]
+}

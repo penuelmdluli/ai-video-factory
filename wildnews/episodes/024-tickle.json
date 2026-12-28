@@ -1,0 +1,132 @@
+{
+ "id": "024-tickle",
+ "kind": "rat",
+ "name": "Rita",
+ "place": "town",
+ "voice": [
+  "af_bella",
+  1.14,
+  1.2
+ ],
+ "tease": "What happens when you tickle a rat?",
+ "caption": "Rats laugh when you tickle them, but the sound is too high for people to hear. Where are you most ticklish? #WildNews #Animals #Cartoon",
+ "source": "https://www.npr.org/sections/health-shots/2016/11/10/501447965/brain-scientists-trace-rat-ticklishness-to-play-behavior",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Rats LAUGH when you tickle them!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "happy",
+    "act": "panic"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "May I, Rita?"
+    },
+    {
+     "who": "animal",
+     "text": "No, please... HA HA HA!",
+     "say": "No, please! Ha ha ha ha!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "happy",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "People cannot HEAR it. It's too HIGH!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "She never laughs at your JOKES."
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "smug"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Let's tickle the LION!"
+    },
+    {
+     "who": "scoop",
+     "text": "Good IDEA!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "hold": 0.6,
+   "fx": [
+    [
+     "spring",
+     "start",
+     0
+    ],
+    [
+     "spring",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "No! Not my TUMMY! HA HA HA!",
+     "say": "No! Not my tummy! Ha ha ha ha!"
+    }
+   ]
+  }
+ ]
+}

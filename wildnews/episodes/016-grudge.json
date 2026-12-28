@@ -1,0 +1,130 @@
+{
+ "id": "016-grudge",
+ "kind": "crow",
+ "name": "Carl",
+ "place": "town",
+ "voice": [
+  "am_fenrir",
+  1.05,
+  0.95
+ ],
+ "tease": "Who can stay angry for 17 years?",
+ "caption": "Crows remember faces. In one study, crows held a grudge against a mask for up to 17 years. How long can you stay angry? #WildNews #Animals #Cartoon",
+ "source": "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "A crow can hold a GRUDGE for YEARS!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "sus"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Carl, do you remember FACES?"
+    },
+    {
+     "who": "animal",
+     "text": "ALL of them. Even HIS."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "ME? What did I do?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "angry"
+   },
+   "music": 0,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "You stole my SANDWICH. Ten years ago."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "angry"
+   },
+   "big": "17 YEARS",
+   "bigAt": 0.9,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Some stay angry for SEVENTEEN years!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "guilty"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Can I say SORRY?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Sure. In SEVEN years."
+    }
+   ]
+  }
+ ]
+}

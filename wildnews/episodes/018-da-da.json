@@ -1,0 +1,142 @@
+{
+ "id": "018-da-da",
+ "kind": "bat",
+ "name": "Benny",
+ "place": "night",
+ "voice": [
+  "af_nova",
+  1.12,
+  1.3
+ ],
+ "tease": "Which baby animal says da-da?",
+ "caption": "Some baby bats babble like human babies, repeating sounds again and again to practise. What was your first word? #WildNews #Animals #Cartoon",
+ "source": "https://www.smithsonianmag.com/smart-news/baby-bats-babblejust-human-infants-180978513/",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Some baby bats BABBLE like our babies!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Benny, say your first WORD!"
+    },
+    {
+     "who": "animal",
+     "text": "Da, da, da!",
+     "say": "Dah, dah, dah!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "happy",
+    "act": "arms",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "props": [
+    [
+     "heart",
+     520,
+     1000,
+     1.2,
+     "front",
+     0.3
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "He called me DADDY!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Da, da... DINNER!",
+     "say": "Dah, dah, dinner!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sus"
+   },
+   "music": 0,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Scoop... he is looking at YOU."
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "happy",
+    "act": "panic"
+   },
+   "fx": [
+    [
+     "spring",
+     "end",
+     0
+    ]
+   ],
+   "hold": 0.7,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "I am NOT your dinner!"
+    }
+   ]
+  }
+ ]
+}

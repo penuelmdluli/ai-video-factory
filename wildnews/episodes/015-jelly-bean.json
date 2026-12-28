@@ -1,0 +1,138 @@
+{
+ "id": "015-jelly-bean",
+ "kind": "kangaroo",
+ "name": "Kylie",
+ "place": "outback",
+ "voice": [
+  "bf_emma",
+  1.08,
+  1.0
+ ],
+ "tease": "What is as small as a jelly bean?",
+ "caption": "A newborn kangaroo is about the size of a jelly bean. It crawls into the pouch and grows there for months. What is the smallest baby you ever held? #WildNews #Animals #Cartoon",
+ "source": "https://askabiologist.asu.edu/kangaroo-joey",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Her baby is as small as a JELLY BEAN!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Kylie, where is your BABY?"
+    },
+    {
+     "who": "animal",
+     "text": "In my POCKET. Next to my KEYS."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "shock"
+   },
+   "music": 0,
+   "fx": [
+    [
+     "boom",
+     "end",
+     -0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Oh no. My pocket is EMPTY!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy",
+    "hold": "bean",
+    "look": [
+     -0.8,
+     0.6
+    ]
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Mmm! A JELLY BEAN!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "angry"
+   },
+   "fx": [
+    [
+     "scratch",
+     "start",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Leo! That is the BABY!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock",
+    "hold": "bean",
+    "look": [
+     -0.8,
+     0.6
+    ]
+   },
+   "fx": [
+    [
+     "spring",
+     "end",
+     0
+    ]
+   ],
+   "hold": 0.7,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "It just KICKED me!"
+    }
+   ]
+  }
+ ]
+}

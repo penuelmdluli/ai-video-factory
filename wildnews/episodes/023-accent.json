@@ -1,0 +1,126 @@
+{
+ "id": "023-accent",
+ "kind": "goat",
+ "name": "Gary",
+ "place": "farm",
+ "voice": [
+  "bm_fable",
+  1.08,
+  0.95
+ ],
+ "tease": "Can a goat have an accent?",
+ "caption": "Young goats that grow up together start to sound alike, like people with the same accent. What accent do people hear when you talk? #WildNews #Animals #Cartoon",
+ "source": "https://www.qmul.ac.uk/media/news/2012/se/goat-kids-develop-accents.html",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Goats can have an ACCENT!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "sus"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Really? Say something, Gary!"
+    },
+    {
+     "who": "animal",
+     "text": "Good EVENING, old chap."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "happy",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Goats in one group start to sound ALIKE!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I speak goat too! BAAA!",
+     "say": "I speak goat too! Baah!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "calm"
+   },
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "That is SHEEP, sir."
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "angry"
+   },
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "And he said something RUDE."
+    },
+    {
+     "who": "animal",
+     "text": "VERY rude."
+    }
+   ]
+  }
+ ]
+}

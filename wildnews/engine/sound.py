@@ -130,6 +130,8 @@ def build(work):
         x=tt(.9);add(fx,(band(noise(.9),90,700)+np.sin(2*np.pi*55*x))*np.abs(np.sin(2*np.pi*16*x))*np.sin(np.pi*x/.9)**2,t,g)
     def splat(t,g=.6):
         x=tt(.3);add(fx,band(noise(.3),200,1800)*np.exp(-x*16)+.6*np.sin(2*np.pi*sweep(240-500*x))*np.exp(-x*14),t,g)
+    def whistle(t,g=.22):
+        x=tt(.55);f=2600+1500*np.sin(2*np.pi*2.2*x)+900*x;add(fx,np.sin(2*np.pi*sweep(f))*np.sin(np.pi*x/.55)**.6,t,g)
     def plop(t,g=.5):
         x=tt(.12);add(fx,np.sin(2*np.pi*sweep(260+2600*x))*np.exp(-x*26),t,g)
     def spring(t,g=.25):
@@ -145,7 +147,7 @@ def build(work):
         boom(t)
     def oneting(t,g=0):
         ting(t)
-    sounds=dict(bark=bark,buzz=buzz,snore=snore,splat=splat,plop=plop,spring=spring,wow=wow,sting=sting,crickets=crickets,boom=oneboom,ting=oneting,growl=lambda t,g=0:growl(t,.6,.4),knock=lambda t,g=0:knock(t,1.2),bite=lambda t,g=0:bite(t,.8),scratch=lambda t,g=0:scratch(t))
+    sounds=dict(whistle=whistle,bark=bark,buzz=buzz,snore=snore,splat=splat,plop=plop,spring=spring,wow=wow,sting=sting,crickets=crickets,boom=oneboom,ting=oneting,growl=lambda t,g=0:growl(t,.6,.4),knock=lambda t,g=0:knock(t,1.2),bite=lambda t,g=0:bite(t,.8),scratch=lambda t,g=0:scratch(t))
     sting(0);boom(0)
     # fx: [name, when, seconds after]; when is "start", "end" of the talking, or a line number counted from 0
     for s in tl["sh"]:

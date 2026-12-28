@@ -1,0 +1,143 @@
+{
+ "id": "017-hundred",
+ "kind": "panda",
+ "name": "Penny",
+ "place": "jungle",
+ "voice": [
+  "af_sarah",
+  1.05,
+  1.08
+ ],
+ "tease": "What does a panda do 100 times a day?",
+ "caption": "Pandas eat for up to 16 hours a day and poop around 100 times a day. What do you do 100 times a day? #WildNews #Animals #Cartoon",
+ "source": "https://www.ifaw.org/international/journal/15-fascinating-facts-giant-pandas",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Pandas poop 100 times a DAY!",
+     "say": "Pandas poop a hundred times a day!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "props": [
+    [
+     "leaf",
+     500,
+     1500,
+     1.2,
+     "front",
+     0.6
+    ]
+   ],
+   "fx": [
+    [
+     "bite",
+     "start",
+     0.8
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Penny, HOW?"
+    },
+    {
+     "who": "animal",
+     "text": "I eat for SIXTEEN hours, darling."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "sus",
+    "look": [
+     0.8,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "fx": [
+    [
+     "plop",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "And when you SLEEP?"
+    },
+    {
+     "who": "animal",
+     "text": "I poop THEN too."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sus"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "So... who CLEANS the studio?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "fx": [
+    [
+     "plop",
+     "end",
+     0.05
+    ]
+   ],
+   "hold": 0.7,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "YOU do, Leo!"
+    },
+    {
+     "who": "animal",
+     "text": "Number NINETY-NINE!",
+     "say": "Number ninety nine!"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "020-fingerprints",
+ "kind": "koala",
+ "name": "Kev",
+ "place": "outback",
+ "voice": [
+  "bm_daniel",
+  0.95,
+  0.9
+ ],
+ "tease": "Which animal has fingerprints like you?",
+ "caption": "Koala fingerprints look almost the same as human ones, even under a microscope. Who eats your food at home? #WildNews #Animals #Cartoon",
+ "source": "https://www.livescience.com/14007-koalas-human-fingerprints.html",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "A koala has fingerprints like YOURS!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "angry"
+   },
+   "animal": {
+    "mood": "guilty"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Kev, who ate my SALAD?"
+    },
+    {
+     "who": "animal",
+     "text": "Must have been a HUMAN."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "calm"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Even a MICROSCOPE can hardly tell!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Don't look at ME! I eat PIZZA!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "sus"
+   },
+   "animal": {
+    "mood": "guilty"
+   },
+   "props": [
+    [
+     "leaf",
+     600,
+     1560,
+     1.3
+    ]
+   ],
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Kev... is that my LEAF?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "props": [
+    [
+     "leaf",
+     540,
+     1420,
+     1.3
+    ]
+   ],
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "bite",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Prove it, MATE."
+    }
+   ]
+  }
+ ]
+}

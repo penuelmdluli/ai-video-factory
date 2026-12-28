@@ -1,0 +1,110 @@
+{
+ "id": "021-teeth",
+ "kind": "snail",
+ "name": "Shelly",
+ "place": "farm",
+ "voice": [
+  "bf_isabella",
+  0.92,
+  0.95
+ ],
+ "tease": "Which tiny animal has 1,000 teeth?",
+ "caption": "A snail can have from 1,000 to 12,000 tiny teeth, all on its tongue. How long would you need to brush them? #WildNews #Animals #Cartoon",
+ "source": "https://www.sciencefocus.com/nature/do-snails-have-teeth",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This snail has THOUSANDS of teeth!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Shelly, WHERE are they?"
+    },
+    {
+     "who": "animal",
+     "text": "On my TONGUE, darling."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "How do you BRUSH them all?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "calm"
+   },
+   "music": 0.3,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I start on MONDAY. I finish on FRIDAY."
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "What does your DENTIST say?"
+    },
+    {
+     "who": "animal",
+     "text": "He ran AWAY."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "angry"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I am still CHASING him."
+    }
+   ]
+  }
+ ]
+}

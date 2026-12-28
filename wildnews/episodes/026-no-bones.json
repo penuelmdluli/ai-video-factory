@@ -1,0 +1,117 @@
+{
+ "id": "026-no-bones",
+ "kind": "shark",
+ "name": "Shane",
+ "place": "sea",
+ "voice": [
+  "am_michael",
+  1.02,
+  0.86
+ ],
+ "tease": "What does a shark NOT have?",
+ "caption": "Sharks have no bones at all. Their skeleton is made of cartilage, like the tip of your nose. Are you scared of sharks? #WildNews #Animals #Cartoon",
+ "source": "https://www.fisheries.noaa.gov/feature-story/12-shark-facts-may-surprise-you",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This shark has NO BONES!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Not even ONE, Shane?"
+    },
+    {
+     "who": "animal",
+     "text": "ZERO. I'm soft like your NOSE."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sus"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Then how do you STAND up?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "calm"
+   },
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I don't. I'm a FISH."
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "smug"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "We have a very SMART lion."
+    },
+    {
+     "who": "animal",
+     "text": "He looks TASTY too."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sad"
+   },
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I want my MUM!",
+     "say": "I want my mom!"
+    }
+   ]
+  }
+ ]
+}
