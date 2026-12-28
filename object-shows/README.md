@@ -13,7 +13,7 @@ Three cartoon shows that share one engine and post by themselves, three reels a 
 publishes them on time by itself. `posted.json` in each show lists what went out and what is scheduled.
 When a show runs out of new episodes, it repeats the ones older than 45 days, and posts nothing if there are none.
 
-A push here only tests. In the commit message, `[post now]` posts the next episode of every show, `[post due]` fills the coming days (do this after adding episodes), and `[brand]` puts the pictures
+A push here only tests. In the commit message, `[post now]` posts the next episode of every show, `[post due]` fills the coming days (do this after adding episodes), `[views]` lists the newest reels with their views, and `[brand]` puts the pictures
 and text on the pages (the old ones are kept in `shows/<show>/backup/`).
 
 The page keys are not here. iVideo Studio holds them and posts for this workflow, which proves who it is with GitHub's signed

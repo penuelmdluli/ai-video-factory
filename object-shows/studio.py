@@ -1,6 +1,6 @@
 """Talk to Facebook through iVideo Studio, where the keys of these pages are stored.
 
-Run: python studio.py check. The studio knows this job by the signed identity GitHub gives to its workflow, so there is no
+Run: python studio.py check, or python studio.py latest for the newest reels and their views. The studio knows this job by the signed identity GitHub gives to its workflow, so there is no
 password anywhere, and a page key never comes here. The other end is src/app/api/cartoon-pages/route.ts in genesis-studio.
 """
 import os
@@ -37,7 +37,11 @@ def call(page, action, file=None, **fields):
 if __name__ == "__main__":
     for page in sys.argv[2:] or sorted(d.name for d in (Path(__file__).parent / "shows").iterdir()):
         try:
-            me = call(page, sys.argv[1])
+            if sys.argv[1] == "latest":
+                for r in call(page, "latest").get("data", []):
+                    print(f"::notice::{page} {r['created_time'][:16]} {r.get('views', '?')} views {r['id']}: {' '.join(r.get('description', '').split())[:60]}")
+                continue
+            me = call(page, "check")
             print(f"::notice::{page}: the key works for {me['name']} ({me['followers_count']} followers)")
         except (RuntimeError, requests.RequestException) as e:
             # Only our own wording: a network error can quote anything.
