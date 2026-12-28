@@ -20,22 +20,19 @@
   "id": "004-malume-meat",
   "at": "2026-12-27T17:00:00+00:00",
   "video": "1862827058337427",
-  "next": "005-the-salary",
-  "scheduled": true
+  "next": "005-the-salary"
  },
  {
   "id": "005-the-salary",
   "at": "2026-12-28T05:00:00+00:00",
   "video": "1860195631770701",
-  "next": "006-the-wait",
-  "scheduled": true
+  "next": "006-the-wait"
  },
  {
   "id": "006-the-wait",
   "at": "2026-12-28T11:00:00+00:00",
   "video": "1042016311735730",
-  "next": "007-gogo-calls",
-  "scheduled": true
+  "next": "007-gogo-calls"
  },
  {
   "id": "007-gogo-calls",
@@ -84,6 +81,20 @@
   "at": "2026-12-30T17:00:00+00:00",
   "video": "1048405997632026",
   "next": "014-diet",
+  "scheduled": true
+ },
+ {
+  "id": "014-diet",
+  "at": "2026-12-31T05:00:00+00:00",
+  "video": "2638098170024357",
+  "next": "023-new-year",
+  "scheduled": true
+ },
+ {
+  "id": "023-new-year",
+  "at": "2026-12-31T11:00:00+00:00",
+  "video": "2106979476636959",
+  "next": "024-the-log",
   "scheduled": true
  }
 ]
