@@ -1,0 +1,136 @@
+{
+ "id": "022-turn-left",
+ "set": "home",
+ "tease": "The map says ROAD",
+ "caption": "The map was very sure. Where is the strangest place your phone ever sent you? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "happy",
+     "point"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "Turn LEFT. Trust me."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sus"
+    ],
+    [
+     "update",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "That is a RIVER."
+    },
+    {
+     "who": "update",
+     "text": "The map says ROAD."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic"
+    ],
+    [
+     "update",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Why are there COWS?"
+    },
+    {
+     "who": "update",
+     "text": "Turn around. When you CAN."
+    }
+   ],
+   "fx": [
+    [
+     "splat",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "sad",
+     "",
+     {
+      "bars": 0
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "I have no SIGNAL here."
+    }
+   ],
+   "music": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "smug"
+    ],
+    [
+     "update",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Ask that man with the GOAT."
+    },
+    {
+     "who": "update",
+     "text": "The goat knows the WAY."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

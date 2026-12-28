@@ -1,0 +1,140 @@
+{
+ "id": "020-not-even-hot",
+ "set": "door",
+ "tease": "Somebody wants to eat CHILLI",
+ "caption": "It is not even hot, he said. What is the hottest thing you have ever eaten? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "smug",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "Somebody wants to EAT me."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "chilli",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Does he KNOW?"
+    },
+    {
+     "who": "chilli",
+     "text": "He says he isn't AFRAID."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "sus"
+    ],
+    [
+     "chilli",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "This chilli isn't HOT at all."
+    },
+    {
+     "who": "chilli",
+     "text": "Wait for it."
+    }
+   ],
+   "fx": [
+    [
+     "bite",
+     0,
+     0
+    ]
+   ],
+   "music": 0.2,
+   "hold": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Three... two... ONE."
+    }
+   ],
+   "music": 0
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "happy",
+     "jump"
+    ],
+    [
+     "chilli",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "MILK! MILK! MILK!"
+    },
+    {
+     "who": "milk",
+     "text": "This is my MOMENT!"
+    }
+   ],
+   "shake": 1,
+   "hold": 0.7,
+   "fx": [
+    [
+     "boom",
+     0,
+     0
+    ],
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

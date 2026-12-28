@@ -1,0 +1,149 @@
+{
+ "id": "016-new-year",
+ "set": "gallery",
+ "tease": "400 videos of FIREWORKS",
+ "caption": "400 videos of fireworks, and one big promise. How long do your New Year promises last? #InsideMyPhone #Cartoon #Funny",
+ "expires": "2027-01-02",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He filmed 400 FIREWORKS!",
+     "say": "He filmed four hundred FIREWORKS!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ],
+    [
+     "boom",
+     "start",
+     0.5
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sus"
+    ],
+    [
+     "storage",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Will he ever WATCH them?"
+    },
+    {
+     "who": "storage",
+     "text": "Nobody EVER has."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "battery",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "This year, less PHONE."
+    },
+    {
+     "who": "battery",
+     "text": "I can finally REST!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "It has been nine SECONDS."
+    }
+   ],
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "happy",
+     "jump"
+    ],
+    [
+     "battery",
+     "sad",
+     "faint"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "One quick VIDEO."
+    },
+    {
+     "who": "data",
+     "text": "Happy NEW YEAR!"
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

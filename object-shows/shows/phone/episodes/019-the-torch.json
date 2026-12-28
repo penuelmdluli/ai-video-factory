@@ -1,0 +1,160 @@
+{
+ "id": "019-the-torch",
+ "set": "home",
+ "tease": "What is he looking for?",
+ "caption": "He searched everywhere for twenty minutes. What do you always lose in your own house? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "shock",
+     "sweat",
+     {
+      "level": 0.12
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Why is the TORCH on?"
+    }
+   ],
+   "light": 0.6,
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sus"
+    ],
+    [
+     "battery",
+     "sad",
+     "",
+     {
+      "level": 0.1
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "He's looking for something."
+    },
+    {
+     "who": "battery",
+     "text": "For TWENTY minutes!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "battery",
+     "sus",
+     "",
+     {
+      "level": 0.08
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Where is my PHONE?"
+    },
+    {
+     "who": "data",
+     "text": "Did he just say PHONE?"
+    }
+   ],
+   "music": 0.2,
+   "fx": [
+    [
+     "scratch",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "sus",
+     "",
+     {
+      "level": 0.05
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "He is HOLDING us."
+    }
+   ],
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "smug"
+    ],
+    [
+     "battery",
+     "sad",
+     "faint",
+     {
+      "level": 0
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Oh. FOUND it."
+    },
+    {
+     "who": "data",
+     "text": "We are all very PROUD."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

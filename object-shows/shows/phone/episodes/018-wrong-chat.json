@@ -1,0 +1,142 @@
+{
+ "id": "018-wrong-chat",
+ "set": "chat",
+ "tease": "He sent it to his BOSS",
+ "caption": "One wrong chat, and there is no way back. Who was the worst person to get your message by mistake? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "auto",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "He sent it to his BOSS!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "auto",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Sent WHAT?"
+    },
+    {
+     "who": "auto",
+     "text": "I miss you. With a KISS."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic"
+    ],
+    [
+     "auto",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "DELETE it! Quick!"
+    },
+    {
+     "who": "auto",
+     "text": "Too late. He SAW it."
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "The boss is TYPING..."
+    }
+   ],
+   "dark": 0.5,
+   "music": 0,
+   "hold": 0.6,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0.2
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sus"
+    ],
+    [
+     "auto",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "What did he SAY?"
+    },
+    {
+     "who": "auto",
+     "text": "He sent a kiss BACK."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

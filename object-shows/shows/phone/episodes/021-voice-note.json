@@ -1,0 +1,128 @@
+{
+ "id": "021-voice-note",
+ "set": "chat",
+ "tease": "A 14 minute voice note",
+ "caption": "Fourteen minutes, and the news comes at the end. Who sends you the longest voice notes? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "A voice note. FOURTEEN minutes!"
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "sus"
+    ],
+    [
+     "storage",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "Is it IMPORTANT?"
+    },
+    {
+     "who": "storage",
+     "text": "She's still saying HELLO."
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "shock"
+    ],
+    [
+     "storage",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll play it FASTER."
+    },
+    {
+     "who": "alarm",
+     "text": "Now she sounds like a BEE."
+    }
+   ],
+   "fx": [
+    [
+     "buzz",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "Shh! She's getting to the POINT!"
+    }
+   ],
+   "music": 0
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "shock"
+    ],
+    [
+     "storage",
+     "sad",
+     "faint"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "She said... I will CALL you."
+    }
+   ],
+   "hold": 0.8,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0.1
+    ]
+   ]
+  }
+ ]
+}

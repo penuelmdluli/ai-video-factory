@@ -1,0 +1,133 @@
+{
+ "id": "023-the-selfie",
+ "set": "gallery",
+ "tease": "Photo number FIFTY SEVEN",
+ "caption": "57 photos, and he picked that one. How many do you take before you find a good one? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "angry"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "Photo number FIFTY SEVEN."
+    }
+   ],
+   "light": 0.6,
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "sad"
+    ],
+    [
+     "storage",
+     "angry"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "One more. My EYES were closed."
+    },
+    {
+     "who": "battery",
+     "text": "They are ALWAYS closed."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "happy"
+    ],
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "I added a FILTER."
+    },
+    {
+     "who": "storage",
+     "text": "Now he's a DOG."
+    }
+   ],
+   "fx": [
+    [
+     "bark",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He LIKES it."
+    }
+   ],
+   "music": 0,
+   "hold": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "smug",
+     "hips"
+    ],
+    [
+     "storage",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He sent it with his job FORM."
+    },
+    {
+     "who": "auto",
+     "text": "What a GOOD dog!"
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "bark",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

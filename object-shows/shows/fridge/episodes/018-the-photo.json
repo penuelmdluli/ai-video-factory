@@ -1,0 +1,140 @@
+{
+ "id": "018-the-photo",
+ "set": "shelf",
+ "tease": "Avo wants to be on TOAST",
+ "caption": "The food was ready. The photo was not. Do you take a picture before you eat? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "Today I will be on TOAST!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "happy"
+    ],
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "Come, Egg! We go TOGETHER!"
+    },
+    {
+     "who": "egg",
+     "text": "On top of YOU?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Let me take a PHOTO first."
+    },
+    {
+     "who": "avo",
+     "text": "Take it FAST!"
+    }
+   ],
+   "light": 0.8
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "sad",
+     "",
+     {
+      "brown": 1
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "That is photo number ELEVEN."
+    }
+   ],
+   "music": 0.2,
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sad",
+     "faint",
+     {
+      "brown": 1
+     }
+    ],
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Oh no. It's BROWN."
+    },
+    {
+     "who": "egg",
+     "text": "I wonder WHY."
+    }
+   ],
+   "hold": 0.8,
+   "fx": [
+    [
+     "splat",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

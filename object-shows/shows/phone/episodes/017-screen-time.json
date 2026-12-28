@@ -1,0 +1,136 @@
+{
+ "id": "017-screen-time",
+ "set": "settings",
+ "tease": "The screen time REPORT",
+ "caption": "The report is in, and nobody wants to open it. How many hours a day are you on your phone? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "sus",
+     "point"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "The screen time REPORT is here."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "guilty"
+    ],
+    [
+     "update",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "How BAD is it?"
+    },
+    {
+     "who": "update",
+     "text": "NINE hours. A DAY."
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "shock"
+    ],
+    [
+     "storage",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "When does he SLEEP?"
+    },
+    {
+     "who": "storage",
+     "text": "With us on his FACE."
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "That is WRONG. I'll check."
+    },
+    {
+     "who": "update",
+     "text": "Nine hours... and ONE minute."
+    }
+   ],
+   "hold": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "smug"
+    ],
+    [
+     "update",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Turn OFF the reports."
+    },
+    {
+     "who": "update",
+     "text": "FINALLY, an update he likes."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

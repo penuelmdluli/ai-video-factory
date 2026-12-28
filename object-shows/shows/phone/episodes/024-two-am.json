@@ -1,0 +1,132 @@
+{
+ "id": "024-two-am",
+ "set": "home",
+ "tease": "It is TWO in the morning",
+ "caption": "One more video, he said. What time did you put your phone down last night? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "It's TWO in the morning."
+    }
+   ],
+   "dark": 0.55,
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "happy"
+    ],
+    [
+     "battery",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Just one more VIDEO."
+    },
+    {
+     "who": "battery",
+     "text": "He said that at TEN."
+    }
+   ],
+   "dark": 0.45
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "alarm",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "How did we get to a GOAT video?"
+    },
+    {
+     "who": "data",
+     "text": "Nobody KNOWS."
+    }
+   ],
+   "dark": 0.45
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "He's asleep! FREEDOM!"
+    }
+   ],
+   "dark": 0.5,
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic"
+    ],
+    [
+     "battery",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "We're FALLING! On his FACE!"
+    }
+   ],
+   "shake": 1,
+   "dark": 0.3,
+   "hold": 0.7,
+   "fx": [
+    [
+     "spring",
+     "start",
+     0
+    ],
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "017-no-glass",
+ "set": "door",
+ "tease": "He drank from the BOX",
+ "caption": "He looked left. He looked right. He did it. Who in your house drinks straight from the box? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "He drank from the BOX!"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ],
+    [
+     "milk",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "With his MOUTH?"
+    },
+    {
+     "who": "milk",
+     "text": "With his WHOLE mouth!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "angry"
+    ],
+    [
+     "milk",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "There are GLASSES for that!"
+    },
+    {
+     "who": "milk",
+     "text": "He says a glass is a DISH to wash."
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "I have CRUMBS in me now."
+    }
+   ],
+   "music": 0.2,
+   "fx": [
+    [
+     "plop",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "guilty"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Mama, do you want MILK?"
+    },
+    {
+     "who": "tub",
+     "text": "Don't say anything. SMILE."
+    }
+   ],
+   "light": 0.7,
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

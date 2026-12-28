@@ -38,8 +38,9 @@ if __name__ == "__main__":
     for page in sys.argv[2:] or sorted(d.name for d in (Path(__file__).parent / "shows").iterdir()):
         try:
             if sys.argv[1] == "latest":
+                talk = {r["id"]: r["comments"]["summary"]["total_count"] for r in call(page, "comments").get("data", []) if "comments" in r}
                 for r in call(page, "latest").get("data", []):
-                    print(f"::notice::{page} {r['created_time'][:16]} {r.get('views', '?')} views {r['id']}: {' '.join(r.get('description', '').split())[:60]}")
+                    print(f"::notice::{page} {r['created_time'][:16]} {r.get('views', '?')} views, {talk.get(r['id'], '?')} comments {r['id']}: {' '.join(r.get('description', '').split())[:60]}")
                 continue
             me = call(page, "check")
             print(f"::notice::{page}: the key works for {me['name']} ({me['followers_count']} followers)")

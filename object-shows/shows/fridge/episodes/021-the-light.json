@@ -1,0 +1,132 @@
+{
+ "id": "021-the-light",
+ "set": "shelf",
+ "tease": "Does the light stay ON?",
+ "caption": "Everybody has wondered. Have you ever tried to catch the fridge light? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "Does the light stay ON?"
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sus"
+    ],
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "When the door is CLOSED?"
+    },
+    {
+     "who": "egg",
+     "text": "Nobody has ever CHECKED."
+    }
+   ],
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock",
+     "panic"
+    ],
+    [
+     "egg",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "It's OFF! It's DARK in here!"
+    }
+   ],
+   "dark": 0.75,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ],
+   "shake": 1
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "I told you. For TWO years."
+    }
+   ],
+   "dark": 0.6,
+   "music": 0
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Does the light stay ON?"
+    },
+    {
+     "who": "egg",
+     "text": "He's asking it TOO!"
+    }
+   ],
+   "light": 1,
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     0,
+     0
+    ],
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

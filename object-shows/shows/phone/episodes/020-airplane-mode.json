@@ -1,0 +1,150 @@
+{
+ "id": "020-airplane-mode",
+ "set": "settings",
+ "tease": "It went very QUIET",
+ "caption": "No calls. No messages. No plane. Have you ever used airplane mode to hide from somebody? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic",
+     {
+      "bars": 0
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "I can't feel ANYTHING!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "scratch",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock",
+     "",
+     {
+      "bars": 0
+     }
+    ],
+    [
+     "update",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "Relax. It's AIRPLANE mode."
+    },
+    {
+     "who": "data",
+     "text": "We're in the SKY?"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sus",
+     "",
+     {
+      "bars": 0
+     }
+    ],
+    [
+     "battery",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "No calls. No messages. PEACE."
+    },
+    {
+     "who": "data",
+     "text": "I don't hear a PLANE."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He's hiding from his MOTHER."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic",
+     {
+      "bars": 0
+     }
+    ],
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "She's at the DOOR."
+    }
+   ],
+   "shake": 1,
+   "hold": 0.8,
+   "music": 0,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ],
+    [
+     "knock",
+     "end",
+     0.1
+    ]
+   ]
+  }
+ ]
+}

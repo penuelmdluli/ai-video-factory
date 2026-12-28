@@ -1,0 +1,143 @@
+{
+ "id": "022-visitors",
+ "set": "shelf",
+ "tease": "VISITORS are coming",
+ "caption": "Visitors are coming, and the fridge has to look good. What do you hide when people visit? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "VISITORS are coming!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ],
+    [
+     "knock",
+     "start",
+     0.3
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ],
+    [
+     "tub",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Quick! Hide the old FOOD!"
+    },
+    {
+     "who": "tub",
+     "text": "That HURTS my feelings."
+    }
+   ],
+   "light": 0.6
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "happy",
+     "hips"
+    ],
+    [
+     "egg",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "Front row! Look HEALTHY!"
+    },
+    {
+     "who": "egg",
+     "text": "I was BORN healthy."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "Why am I behind the CAKE?"
+    }
+   ],
+   "dark": 0.4,
+   "music": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ],
+    [
+     "tub",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Ooh! What's in THIS one?"
+    },
+    {
+     "who": "tub",
+     "text": "HELLO, visitors!"
+    }
+   ],
+   "light": 0.8,
+   "shake": 1,
+   "hold": 0.7,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "016-party-food",
+ "set": "shelf",
+ "tease": "The party food moves IN",
+ "caption": "The party is over, and all of it is in the fridge. Which food do you eat for days after a party? #FridgeLife #Cartoon #Funny",
+ "expires": "2027-01-03",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "The PARTY food is coming in!"
+    }
+   ],
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ],
+    [
+     "knock",
+     "start",
+     0.3
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "panic"
+    ],
+    [
+     "cake",
+     "angry",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "There's no SPACE!"
+    },
+    {
+     "who": "cake",
+     "text": "This is MY shelf."
+    }
+   ],
+   "shake": 1
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "sus"
+    ],
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "We'll eat this TOMORROW."
+    },
+    {
+     "who": "tub",
+     "text": "They said that about ME."
+    }
+   ],
+   "light": 0.6,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "Who put a whole POT in here?"
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sad"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "How long will they STAY?"
+    },
+    {
+     "who": "tub",
+     "text": "See you all NEXT YEAR."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

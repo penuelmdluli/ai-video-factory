@@ -1,0 +1,135 @@
+{
+ "id": "019-hungry-shopping",
+ "set": "drawer",
+ "tease": "He went shopping HUNGRY",
+ "caption": "Never go shopping hungry. What do you always buy and never eat? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "He went shopping HUNGRY!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ],
+    [
+     "milk",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "What did he BUY?"
+    },
+    {
+     "who": "milk",
+     "text": "Everything. But no BREAD."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "happy",
+     "jump"
+    ],
+    [
+     "avo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "Four CAKES! I have SISTERS!"
+    },
+    {
+     "who": "avo",
+     "text": "And NINE avocados."
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "We'll ALL be ripe on TUESDAY!"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sad"
+    ],
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "There's nothing to EAT."
+    },
+    {
+     "who": "tub",
+     "text": "And there it IS."
+    }
+   ],
+   "light": 0.7,
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

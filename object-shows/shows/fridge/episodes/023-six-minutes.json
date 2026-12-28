@@ -1,0 +1,133 @@
+{
+ "id": "023-six-minutes",
+ "set": "door",
+ "tease": "Egg hears the water BOIL",
+ "caption": "Nobody in this house knows how long. How many minutes do you boil an egg? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "I hear water BOILING."
+    }
+   ],
+   "music": 0.2,
+   "fx": [
+    [
+     "growl",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "calm"
+    ],
+    [
+     "egg",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Maybe it's for TEA."
+    },
+    {
+     "who": "egg",
+     "text": "He took out the SALT."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sus"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "How long do you boil an EGG?"
+    },
+    {
+     "who": "egg",
+     "text": "He doesn't KNOW?"
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "angry"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "SIX minutes! I'm not a ROCK!"
+    }
+   ],
+   "shake": 1
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "happy"
+    ],
+    [
+     "egg",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll just order FOOD."
+    },
+    {
+     "who": "egg",
+     "text": "I was READY, you know."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

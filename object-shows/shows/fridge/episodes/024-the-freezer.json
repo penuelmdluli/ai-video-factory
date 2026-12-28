@@ -1,0 +1,152 @@
+{
+ "id": "024-the-freezer",
+ "set": "shelf",
+ "tease": "Back from the FREEZER",
+ "caption": "No label. No date. No idea. What is hiding at the bottom of your freezer? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "Somebody is back from the FREEZER!"
+    }
+   ],
+   "props": [
+    [
+     "snow",
+     0,
+     0,
+     1
+    ]
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "tub",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Who went IN there?"
+    },
+    {
+     "who": "tub",
+     "text": "My BROTHER. Three years ago."
+    }
+   ],
+   "props": [
+    [
+     "snow",
+     0,
+     0,
+     1
+    ]
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sus"
+    ],
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Is this CHICKEN or SOUP?"
+    },
+    {
+     "who": "avo",
+     "text": "Nobody wrote a NAME on it."
+    }
+   ],
+   "light": 0.5
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "He looks so YOUNG."
+    }
+   ],
+   "music": 0.3,
+   "props": [
+    [
+     "heart",
+     850,
+     1130,
+     1.2,
+     "back",
+     0.2
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "sus"
+    ],
+    [
+     "tub",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll put it back INSIDE."
+    },
+    {
+     "who": "tub",
+     "text": "See you in three YEARS!"
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}
