@@ -1,0 +1,117 @@
+{
+ "id": "028-homework",
+ "tease": "Vusi does Junior's homework!",
+ "caption": "Who helped you with your homework, and did it help? 📚😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Uncle, help me with my HOMEWORK!",
+     "mood": "sad"
+    },
+    {
+     "who": "vusi",
+     "text": "Easy! I was a GENIUS at school!",
+     "mood": "smug",
+     "pose": "heart"
+    }
+   ],
+   "props": {
+    "jun": "book"
+   }
+  },
+  {
+   "cast": [
+    "jun",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "I have ten cookies. FOUR are gone.",
+     "mood": "calm"
+    },
+    {
+     "who": "vusi",
+     "text": "WHO TOOK THEM?!",
+     "mood": "angry",
+     "pose": "head",
+     "say": "Who took them?!"
+    },
+    {
+     "who": "jun",
+     "text": "It's just MATH!",
+     "mood": "shock"
+    }
+   ],
+   "props": {
+    "jun": "book"
+   },
+   "ev": [
+    {
+     "type": "shake",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "It's a CRIME!",
+     "mood": "angry",
+     "pose": "up"
+    },
+    {
+     "who": "jun",
+     "text": "So how many are LEFT?",
+     "mood": "sus"
+    },
+    {
+     "who": "vusi",
+     "text": "Show me the cookies FIRST.",
+     "mood": "sus",
+     "pose": "think"
+    }
+   ],
+   "props": {
+    "jun": "book"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Junior, what is the answer?",
+     "mood": "calm",
+     "pose": "hips"
+    },
+    {
+     "who": "jun",
+     "text": "ZERO. Uncle Vusi was HERE.",
+     "mood": "smug",
+     "gap": 0.5,
+     "react": {
+      "gogo": "shock"
+     }
+    }
+   ],
+   "props": {
+    "jun": "book"
+   }
+  }
+ ]
+}

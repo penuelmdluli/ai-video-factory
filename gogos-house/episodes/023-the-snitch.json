@@ -1,0 +1,97 @@
+{
+ "id": "023-the-snitch",
+ "tease": "The phone knows who ate the chicken!",
+ "caption": "Would you trust your phone to keep your secrets? 📱👀\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Ask my phone ANYTHING! It knows!",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "WHO ate my chicken?",
+     "mood": "angry",
+     "pose": "hips"
+    }
+   ],
+   "props": {
+    "thandi": "phone"
+   },
+   "moods": {
+    "gogo": "sus"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "It says... Uncle VUSI.",
+     "mood": "smug",
+     "gap": 0.5,
+     "react": {
+      "gogo": "angry",
+      "vusi": "shock"
+     }
+    },
+    {
+     "who": "vusi",
+     "text": "That phone is a SNITCH!",
+     "mood": "shock",
+     "pose": "head"
+    }
+   ],
+   "props": {
+    "thandi": "phone"
+   },
+   "moods": {
+    "vusi": "guilty"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "It saw me ONE time! ONE!",
+     "mood": "guilty",
+     "pose": "shrug"
+    },
+    {
+     "who": "thandi",
+     "text": "Uncle... the phone is OFF.",
+     "mood": "smug",
+     "gap": 0.7,
+     "react": {
+      "vusi": "shock"
+     }
+    }
+   ],
+   "props": {
+    "thandi": "phone"
+   },
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 2,
+     "plus": 0.1
+    }
+   ],
+   "hold": 1.1
+  }
+ ]
+}

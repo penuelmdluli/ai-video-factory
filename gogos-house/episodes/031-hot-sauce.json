@@ -1,0 +1,131 @@
+{
+ "id": "031-hot-sauce",
+ "tease": "Vusi eats the hottest sauce!",
+ "caption": "How much hot sauce is too much? 🌶️🔥\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "NOTHING is too hot for me! Watch!",
+     "mood": "smug"
+    },
+    {
+     "who": "jun",
+     "text": "I'm FILMING this!",
+     "mood": "happy"
+    }
+   ],
+   "props": {
+    "vusi": "spoon",
+    "jun": "selfie"
+   }
+  },
+  {
+   "cast": [
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "See? It's not even...",
+     "mood": "smug"
+    },
+    {
+     "who": "vusi",
+     "text": "I can hear COLORS.",
+     "mood": "shock",
+     "gap": 1.1
+    }
+   ],
+   "props": {
+    "vusi": "spoon"
+   },
+   "music": "stop",
+   "ev": [
+    {
+     "type": "title",
+     "text": "GULP!",
+     "after": 1,
+     "plus": 0.2,
+     "sfx": "bite",
+     "y": 520,
+     "len": 0.7
+    },
+    {
+     "type": "shake",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "WATER! MILK! The whole COW!",
+     "mood": "shock",
+     "pose": "up",
+     "say": "Water! Milk! The whole cow!"
+    },
+    {
+     "who": "gogo",
+     "text": "Why is he CRYING?",
+     "mood": "calm",
+     "pose": "think"
+    },
+    {
+     "who": "jun",
+     "text": "He tried your hot SAUCE!",
+     "mood": "happy"
+    }
+   ],
+   "ev": [
+    {
+     "type": "shake",
+     "on": 0
+    }
+   ],
+   "props": {
+    "jun": "selfie"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "That was the KETCHUP.",
+     "mood": "calm",
+     "gap": 0.4,
+     "react": {
+      "vusi": "shock"
+     }
+    },
+    {
+     "who": "gogo",
+     "text": "THIS is the sauce.",
+     "mood": "smug",
+     "gap": 0.7,
+     "prop": "balm",
+     "pose": "hold"
+    }
+   ],
+   "moods": {
+    "vusi": "sad"
+   },
+   "hold": 1.2
+  }
+ ]
+}

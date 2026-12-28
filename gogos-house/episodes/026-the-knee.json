@@ -1,0 +1,114 @@
+{
+ "id": "026-the-knee",
+ "tease": "Gogo's knee predicts the rain!",
+ "caption": "Who in your family can feel the weather in their bones? 🌧️\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "My phone says NO rain today!",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "My KNEE says rain.",
+     "mood": "calm",
+     "pose": "fold"
+    }
+   ],
+   "place": "yard",
+   "props": {
+    "thandi": "phone"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "My phone has SATELLITES!",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "My knee has SEVENTY YEARS.",
+     "mood": "smug",
+     "pose": "hips"
+    }
+   ],
+   "place": "yard",
+   "props": {
+    "thandi": "phone"
+   },
+   "hold": 1.5,
+   "ev": [
+    {
+     "type": "title",
+     "text": "SPLASH!",
+     "after": 2,
+     "plus": 0.25,
+     "sfx": "whoosh",
+     "y": 480,
+     "len": 1.15,
+     "col": "#7fd4ff"
+    },
+    {
+     "type": "shake",
+     "after": 2,
+     "plus": 0.25
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Why are you all WET?",
+     "mood": "smug",
+     "pose": "pointR"
+    },
+    {
+     "who": "thandi",
+     "text": "I don't want to TALK about it.",
+     "mood": "angry",
+     "pose": "fold"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "What does your knee say about TOMORROW?",
+     "mood": "sad",
+     "pose": "heart"
+    },
+    {
+     "who": "gogo",
+     "text": "My knee wants CAKE first.",
+     "mood": "smug",
+     "gap": 0.5,
+     "pose": "heart"
+    }
+   ],
+   "place": "lounge"
+  }
+ ]
+}

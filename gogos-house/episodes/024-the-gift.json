@@ -1,0 +1,104 @@
+{
+ "id": "024-the-gift",
+ "tease": "Gogo opens her present!",
+ "caption": "Did you ever get a gift that you gave to someone else first? 🎁😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Gogo! I got you a PRESENT!",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "A CANDLE! How beautiful!",
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "props": {
+    "jun": "gift"
+   }
+  },
+  {
+   "cast": [
+    "dolly",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "dolly",
+     "text": "I gave YOU that candle last year!",
+     "mood": "angry",
+     "pose": "hips"
+    },
+    {
+     "who": "gogo",
+     "text": "I gave it to ROSE!",
+     "mood": "guilty",
+     "pose": "shrug"
+    }
+   ],
+   "moods": {
+    "gogo": "shock"
+   }
+  },
+  {
+   "cast": [
+    "vusi",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Rose gave it to ME!",
+     "mood": "shock",
+     "pose": "heart"
+    },
+    {
+     "who": "thandi",
+     "text": "And you gave it to ME!",
+     "mood": "angry",
+     "pose": "pointL"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "So where did YOU get it?",
+     "mood": "sus",
+     "pose": "fold"
+    },
+    {
+     "who": "jun",
+     "text": "From the box marked GIVE TO GOGO.",
+     "mood": "guilty",
+     "gap": 0.6
+    }
+   ],
+   "props": {
+    "jun": "gift"
+   },
+   "ev": [
+    {
+     "type": "cricket",
+     "after": 2,
+     "plus": 0.1,
+     "sfx": "cricket"
+    }
+   ],
+   "hold": 1.2
+  }
+ ]
+}

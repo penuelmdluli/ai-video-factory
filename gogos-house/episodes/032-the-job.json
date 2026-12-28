@@ -1,0 +1,108 @@
+{
+ "id": "032-the-job",
+ "tease": "Uncle Vusi gets a job!",
+ "caption": "What was the shortest job you ever had? 😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Good news! I got a JOB!",
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "hold": 1.6,
+   "ev": [
+    {
+     "type": "faint",
+     "who": "gogo",
+     "after": 1,
+     "plus": 0.1
+    },
+    {
+     "type": "title",
+     "text": "DOOF!",
+     "after": 1,
+     "plus": 0.55,
+     "y": 520,
+     "len": 1.0
+    }
+   ],
+   "moods": {
+    "gogo": "shock"
+   }
+  },
+  {
+   "cast": [
+    "vusi",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "What JOB?!",
+     "mood": "shock",
+     "pose": "hips"
+    },
+    {
+     "who": "vusi",
+     "text": "I'm GUARDING a cake shop!",
+     "mood": "smug",
+     "pose": "heart"
+    },
+    {
+     "who": "thandi",
+     "text": "They gave YOU the cakes?",
+     "mood": "sus",
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "scene": "card",
+   "text": "1 hour later",
+   "hold": 1.0,
+   "ev": [
+    {
+     "type": "tick",
+     "sfx": "ting"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "I LOST the job.",
+     "mood": "sad",
+     "pose": "heart"
+    },
+    {
+     "who": "gogo",
+     "text": "What HAPPENED?",
+     "mood": "sus",
+     "pose": "hips"
+    },
+    {
+     "who": "vusi",
+     "text": "They lost the CAKE.",
+     "mood": "guilty",
+     "gap": 0.6,
+     "prop": "cake",
+     "react": {
+      "gogo": "shock"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "030-forty-boxes",
+ "tease": "Gogo shops online!",
+ "caption": "What is the strangest thing you ever bought online? 📦😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Gogo! There are FORTY boxes outside!",
+     "mood": "shock",
+     "pose": "up"
+    },
+    {
+     "who": "gogo",
+     "text": "Forty? I bought ONE!",
+     "mood": "shock",
+     "pose": "shrug"
+    }
+   ],
+   "place": "yard",
+   "floor": [
+    [
+     "box",
+     250,
+     1500
+    ],
+    [
+     "box",
+     540,
+     1500
+    ],
+    [
+     "box",
+     830,
+     1500
+    ],
+    [
+     "box",
+     400,
+     1330
+    ],
+    [
+     "box",
+     690,
+     1330
+    ],
+    [
+     "box",
+     540,
+     1740
+    ],
+    [
+     "box",
+     300,
+     1775
+    ],
+    [
+     "box",
+     800,
+     1775
+    ]
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "How many times did you press BUY?",
+     "mood": "sus"
+    },
+    {
+     "who": "gogo",
+     "text": "It kept asking, are you SURE?",
+     "mood": "angry",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "I was sure EVERY time!",
+     "mood": "angry",
+     "pose": "hips"
+    }
+   ],
+   "place": "lounge",
+   "props": {
+    "thandi": "phone"
+   }
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Please say it's FOOD.",
+     "mood": "happy",
+     "pose": "heart"
+    },
+    {
+     "who": "gogo",
+     "text": "It's SLIPPERS.",
+     "mood": "smug",
+     "gap": 0.6,
+     "prop": "slipper",
+     "react": {
+      "vusi": "shock"
+     }
+    }
+   ],
+   "place": "yard",
+   "floor": [
+    [
+     "box",
+     250,
+     1500
+    ],
+    [
+     "box",
+     540,
+     1500
+    ],
+    [
+     "box",
+     830,
+     1500
+    ],
+    [
+     "box",
+     400,
+     1330
+    ],
+    [
+     "box",
+     690,
+     1330
+    ]
+   ],
+   "hold": 1.7,
+   "ev": [
+    {
+     "type": "faint",
+     "who": "vusi",
+     "after": 2,
+     "plus": 0.2
+    },
+    {
+     "type": "title",
+     "text": "DOOF!",
+     "after": 2,
+     "plus": 0.65,
+     "y": 520,
+     "len": 1.0
+    }
+   ]
+  }
+ ]
+}

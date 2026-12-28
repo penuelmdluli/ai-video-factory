@@ -1,0 +1,115 @@
+{
+ "id": "027-video-call",
+ "tease": "Gogo makes a video call!",
+ "caption": "How do your parents hold the phone on a video call: the ear, the nose or the ceiling? 📱😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "ROSE! CAN YOU HEAR ME?!",
+     "mood": "happy",
+     "say": "Rose! Can you hear me?!"
+    },
+    {
+     "who": "thandi",
+     "text": "She can hear you WITHOUT the phone!",
+     "mood": "shock",
+     "pose": "head"
+    }
+   ],
+   "props": {
+    "gogo": "phone"
+   }
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Gogo, she only sees your EAR!",
+     "mood": "happy",
+     "pose": "pointR"
+    },
+    {
+     "who": "gogo",
+     "text": "It's my GOOD ear!",
+     "mood": "smug"
+    }
+   ],
+   "props": {
+    "gogo": "phone"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "dolly"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "OK! Goodbye, Rose! LOVE you!",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "Wow. She got so OLD.",
+     "mood": "sus",
+     "gap": 0.7,
+     "pose": "mouth"
+    },
+    {
+     "who": "dolly",
+     "text": "And that HAIR!",
+     "mood": "smug",
+     "pose": "mouth"
+    }
+   ],
+   "props": {
+    "gogo": "phone"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Gogo... you didn't hang UP.",
+     "mood": "shock",
+     "gap": 0.4,
+     "react": {
+      "gogo": "shock"
+     }
+    },
+    {
+     "who": "gogo",
+     "text": "...I LOVE your hair, Rose!",
+     "mood": "guilty",
+     "gap": 1.0
+    }
+   ],
+   "props": {
+    "gogo": "phone"
+   },
+   "music": "stop",
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 1,
+     "plus": 0.1
+    }
+   ]
+  }
+ ]
+}

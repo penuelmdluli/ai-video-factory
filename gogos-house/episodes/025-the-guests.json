@@ -1,0 +1,111 @@
+{
+ "id": "025-the-guests",
+ "tease": "Gogo cleans for the guests!",
+ "caption": "What does your family only clean when guests are coming? 🧹😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "GUESTS are coming! Clean EVERYTHING!",
+     "mood": "angry"
+    },
+    {
+     "who": "vusi",
+     "text": "Even the CEILING?!",
+     "mood": "shock",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "ESPECIALLY the ceiling!",
+     "mood": "angry"
+    }
+   ],
+   "props": {
+    "gogo": "broom"
+   },
+   "place": "lounge"
+  },
+  {
+   "cast": [
+    "jun",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Can I sit on the couch?",
+     "mood": "sus",
+     "pose": "pointL"
+    },
+    {
+     "who": "thandi",
+     "text": "NO! That couch is for GUESTS!",
+     "mood": "shock",
+     "pose": "head"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "scene": "card",
+   "text": "3 hours later",
+   "hold": 1.0,
+   "ev": [
+    {
+     "type": "tick",
+     "sfx": "ting"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "dolly",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "dolly",
+     "text": "Hello! It's only ME!",
+     "mood": "happy",
+     "pose": "wave"
+    },
+    {
+     "who": "gogo",
+     "text": "It's only HER.",
+     "mood": "calm",
+     "gap": 0.7
+    },
+    {
+     "who": "gogo",
+     "text": "Put the dirt BACK!",
+     "mood": "angry",
+     "gap": 0.3,
+     "react": {
+      "dolly": "shock"
+     }
+    }
+   ],
+   "place": "lounge",
+   "props": {
+    "gogo": "broom"
+   },
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 1,
+     "plus": 0.1
+    },
+    {
+     "type": "shake",
+     "on": 2
+    }
+   ]
+  }
+ ]
+}

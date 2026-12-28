@@ -1,0 +1,117 @@
+{
+ "id": "029-one-two-three-four",
+ "tease": "Gogo tells everyone her password!",
+ "caption": "Be honest: is your password someone's birthday? 🔐😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Gogo, your password is too WEAK!",
+     "mood": "shock"
+    },
+    {
+     "who": "gogo",
+     "text": "Weak? It's one, two, three, FOUR!",
+     "mood": "smug",
+     "pose": "up"
+    }
+   ],
+   "props": {
+    "thandi": "phone"
+   }
+  },
+  {
+   "cast": [
+    "gogo",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Don't say it out LOUD!",
+     "mood": "shock",
+     "pose": "mouth"
+    },
+    {
+     "who": "gogo",
+     "text": "Who will steal it? We're FAMILY!",
+     "mood": "happy",
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Ha! It's the same as your BANK card!",
+     "mood": "smug",
+     "pose": "pointR"
+    },
+    {
+     "who": "gogo",
+     "text": "How do you know my BANK card?",
+     "mood": "sus",
+     "gap": 1.0,
+     "pose": "hips",
+     "react": {
+      "vusi": "shock"
+     }
+    },
+    {
+     "who": "vusi",
+     "text": "...Lucky GUESS?",
+     "mood": "guilty",
+     "gap": 0.7,
+     "pose": "shrug"
+    }
+   ],
+   "music": "low",
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 1,
+     "plus": 0.1
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Make a new one. A STRONG one.",
+     "mood": "angry",
+     "pose": "fold"
+    },
+    {
+     "who": "thandi",
+     "text": "What should it be?",
+     "mood": "sus"
+    },
+    {
+     "who": "gogo",
+     "text": "VUSI PAYS ME BACK.",
+     "mood": "angry",
+     "gap": 0.4,
+     "pose": "hold"
+    }
+   ],
+   "props": {
+    "thandi": "phone"
+   }
+  }
+ ]
+}
