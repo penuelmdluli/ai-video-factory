@@ -1,0 +1,82 @@
+{
+ "id": "032-car-guard",
+ "caption": "What is the funniest thing a car guard ever told you? 🚗😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Who is watching Bra Cash's car?",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "sun",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Who is watching my car?!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Me. Fifty rand, my boss.",
+     "mood": "smug"
+    },
+    {
+     "who": "pir",
+     "text": "Malume, you are a car guard now?",
+     "mood": "laugh",
+     "react": {
+      "sun": "think"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "sun"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I have been guarding fourth place!",
+     "mood": "brag"
+    },
+    {
+     "who": "sun",
+     "text": "And somebody STOLE it!",
+     "mood": "laugh",
+     "react": {
+      "chf": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Wait. Where IS my car?",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "street",
+   "stamp": "CAR: GONE",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Nice car. Very smooth."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "034-the-doctor",
+ "caption": "What does your body do when your team concedes in the last minute? 🩺😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume sees a doctor. It is serious.",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "pir"
+   ],
+   "place": "lounge",
+   "props": {
+    "pir": "list"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Doctor, my chest hurts at weekends.",
+     "mood": "sad"
+    },
+    {
+     "who": "pir",
+     "text": "Only when Chiefs play?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Doctor! How did you know?!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "props": {
+    "pir": "list",
+    "sun": "trophy"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Take one Sundowns after every meal.",
+     "mood": "smug"
+    },
+    {
+     "who": "sun",
+     "text": "Side effects: TROPHIES!",
+     "mood": "brag",
+     "react": {
+      "chf": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I would rather keep the pain!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "NO CURE FOUND",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Next patient, please."
+    }
+   ]
+  }
+ ]
+}

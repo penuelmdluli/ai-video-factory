@@ -1,0 +1,76 @@
+{
+ "id": "030-voice-note",
+ "caption": "Voice notes longer than one minute: listen, or delete? 🎙️😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume sends a nine minute voice note.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "NINE minutes?! Who sends this?",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "pir"
+   ],
+   "place": "street",
+   "props": {
+    "pir": "phone"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "It is the full match report!",
+     "mood": "brag"
+    },
+    {
+     "who": "pir",
+     "text": "Malume, you lost in the first minute.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "The other eight are crying.",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "props": {
+    "sun": "phone"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I listened at double speed.",
+     "mood": "smug"
+    },
+    {
+     "who": "sun",
+     "text": "You still lost.",
+     "mood": "laugh",
+     "react": {
+      "chf": "sad",
+      "pir": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

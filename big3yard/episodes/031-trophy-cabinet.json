@@ -1,0 +1,89 @@
+{
+ "id": "031-trophy-cabinet",
+ "caption": "Which trophy does your club need most this season? 🏆 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "What is inside Malume's cabinet?",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "trophy",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I need a bigger cabinet. Again!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "props": {
+    "pir": "trophy"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Mine is new. It is still shining!",
+     "mood": "smug"
+    },
+    {
+     "who": "chf",
+     "text": "Mine is an antique!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "face": -1,
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Open it, Malume. Let us see.",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "sun"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Careful! There are... plates.",
+     "mood": "sad"
+    },
+    {
+     "who": "sun",
+     "text": "PLATES?!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "CABINET: EMPTY",
+   "lines": [
+    {
+     "who": "don",
+     "text": "One plate is missing."
+    },
+    {
+     "who": "don",
+     "text": "I was hungry."
+    }
+   ]
+  }
+ ]
+}

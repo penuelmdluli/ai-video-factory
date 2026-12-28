@@ -1,0 +1,90 @@
+{
+ "id": "028-everyone-coach",
+ "caption": "If you coached your team for one match, what is the first thing you change? 📋 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume becomes the coach.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "whistle",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Give me the team! I will coach!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "stadium",
+   "props": {
+    "chf": "list"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "What is the plan, coach?",
+     "mood": "smug"
+    },
+    {
+     "who": "chf",
+     "text": "Eleven strikers. No goalkeeper!",
+     "mood": "point",
+     "react": {
+      "pir": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Finally! A coach I want to play against!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "props": {
+    "chf": "whistle"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "And who stops the ball, Malume?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "Prayer.",
+     "mood": "smug",
+     "react": {
+      "sun": "laugh",
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "stadium",
+   "stamp": "PRAYER: PENDING",
+   "lines": [
+    {
+     "who": "don",
+     "text": "The ball is in the net. Again."
+    }
+   ]
+  }
+ ]
+}

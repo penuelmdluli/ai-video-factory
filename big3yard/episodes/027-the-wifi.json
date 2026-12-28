@@ -1,0 +1,91 @@
+{
+ "id": "027-the-wifi",
+ "caption": "Your visitor asks for the wifi password. Do you give it? 📶😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "What is Malume's wifi password?",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "props": {
+    "pir": "phone"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, what is the wifi password?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "Champions. Capital C.",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "phone",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "It says: password too OLD.",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "props": {
+    "sun": "phone"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Then try: next season!",
+     "mood": "point"
+    },
+    {
+     "who": "sun",
+     "text": "It says: never connected!",
+     "mood": "laugh",
+     "react": {
+      "chf": "shock",
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Fine! Use your own data!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "CONNECTED",
+   "lines": [
+    {
+     "who": "don",
+     "text": "It is: the donkey is the boss."
+    },
+    {
+     "who": "don",
+     "text": "No spaces."
+    }
+   ]
+  }
+ ]
+}

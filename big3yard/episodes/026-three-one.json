@@ -1,0 +1,84 @@
+{
+ "id": "026-three-one",
+ "caption": "Pirates 3, Chiefs 1 in the Carling final. Which goal hurt the most? 🏴‍☠️✌️ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume explains the 3-1. Slowly.",
+ "source": "Carling Knockout final, 12 December 2026, Pirates 3-1 Chiefs: https://www.ewn.co.za/2026/12/12/orlando-pirates-retain-carling-knockout-cup-after-3-1-soweto-derby-victory-over-kaizer-chiefs and https://www.365scores.com/en-us/football/match/league-cup-415/kaizer-chiefs-orlando-pirates-5450-5451-415",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "pir",
+   "board": {
+    "home": "pir",
+    "hs": 3,
+    "away": "chf",
+    "as": 1,
+    "label": "CARLING KNOCKOUT FINAL"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Three, ONE! Say it with me!",
+     "say": "Three, one! Say it with me!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "We scored FIRST in my dream!",
+     "mood": "point"
+    },
+    {
+     "who": "pir",
+     "text": "And in real life, Malume?",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "In real life I was in the toilet.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "For all THREE goals?!",
+     "mood": "laugh",
+     "react": {
+      "chf": "sad",
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "TOILET: OCCUPIED",
+   "lines": [
+    {
+     "who": "don",
+     "text": "VAR confirms. He was hiding."
+    }
+   ]
+  }
+ ]
+}

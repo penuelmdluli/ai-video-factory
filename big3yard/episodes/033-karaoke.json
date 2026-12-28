@@ -1,0 +1,71 @@
+{
+ "id": "033-karaoke",
+ "caption": "Which song must play when your team wins? 🎤🎶 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume takes the microphone.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "vuvuzela",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "This one is for my TEAM!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Please. Not the sad one.",
+     "mood": "think"
+    },
+    {
+     "who": "sun",
+     "text": "They are ALL sad ones!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "One day... we will win... one daaay!",
+     "say": "One day, we will win, one day!",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "The machine gave him two points.",
+     "mood": "shock"
+    },
+    {
+     "who": "chf",
+     "text": "TWO POINTS! Away from home!",
+     "mood": "sing",
+     "react": {
+      "sun": "laugh",
+      "pir": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

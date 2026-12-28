@@ -1,0 +1,93 @@
+{
+ "id": "036-the-traffic",
+ "caption": "What excuse do you use when you are late for kick-off? 🚦😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume meets a traffic officer.",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "street",
+   "props": {
+    "pir": "list"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Licence, please. Why so fast?",
+     "mood": "point"
+    },
+    {
+     "who": "chf",
+     "text": "I am chasing the top of the log!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Sir. You are going BACKWARDS.",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "street",
+   "props": {
+    "sun": "cash"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Officer, I can pay his fine!",
+     "mood": "brag"
+    },
+    {
+     "who": "pir",
+     "text": "Your fine is EIGHT leagues, sir.",
+     "mood": "smug",
+     "react": {
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I like this officer!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "street",
+   "stamp": "FINE: PAID",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Who parked this donkey here?"
+    },
+    {
+     "who": "don",
+     "text": "Oh. It is me."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "029-beach-day",
+ "caption": "Durban beach in January: who brings the food and who brings the excuses? 🏖️😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume goes to the beach. In a helmet.",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "villa",
+   "props": {
+    "sun": "drink"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Who swims in a HELMET?!",
+     "mood": "laugh",
+     "react": {
+      "chf": "angry",
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "This helmet does not come off!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "villa",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "What if a shark comes?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "It will see my badge and feel sorry.",
+     "mood": "sad",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I bought the ocean. Everybody OUT!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "villa",
+   "steal": "drink",
+   "lines": [
+    {
+     "who": "all",
+     "text": "VAR! That is OUR cooler box!",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

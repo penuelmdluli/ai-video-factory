@@ -1,0 +1,86 @@
+{
+ "id": "024-the-log",
+ "caption": "Sundowns lead the log, Pirates have a game in hand. Who finishes on top? 📊🔥 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Bra Cash reads the log out loud.",
+ "expires": "2027-01-04",
+ "source": "Log on 27 December 2026 (Sundowns 1st, 32 points from 12; Pirates 3rd, 29 from 11; Chiefs 5th, 19 from 13): https://bet-mzansi.co.za/results/psl-log/ and https://stats.ladumaanalytics.co.za/log",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Read the log! Who is number ONE?",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Three points, Bra Cash. ONLY three!",
+     "mood": "point"
+    },
+    {
+     "who": "pir",
+     "text": "And I still have a game in hand.",
+     "mood": "smug",
+     "react": {
+      "sun": "angry"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Where am I on this list?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Turn the page, Malume.",
+     "mood": "laugh",
+     "react": {
+      "pir": "laugh",
+      "chf": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "street",
+   "stamp": "LOG: CHECKED",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I found him. He is number five."
+    },
+    {
+     "who": "don",
+     "text": "His parking bay is also number five."
+    }
+   ]
+  }
+ ]
+}

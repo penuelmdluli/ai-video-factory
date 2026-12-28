@@ -1,0 +1,82 @@
+{
+ "id": "035-birthday-wish",
+ "caption": "What is your one football wish for this season? 🎂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume makes a wish. Same as always.",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "villa",
+   "moods": {
+    "chf": "smug"
+   },
+   "lines": [
+    {
+     "who": "all",
+     "text": "Make a wish, Malume!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I wish... for the LEAGUE!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "villa",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "You wished for that last year.",
+     "mood": "smug"
+    },
+    {
+     "who": "chf",
+     "text": "And the year before. I am loyal!",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I wished for a day off from winning.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "villa",
+   "props": {
+    "pir": "trophy"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "I stole that day, Bra Cash!",
+     "mood": "laugh",
+     "react": {
+      "sun": "shock",
+      "chf": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

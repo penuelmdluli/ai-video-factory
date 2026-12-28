@@ -1,0 +1,90 @@
+{
+ "id": "025-january-match",
+ "caption": "Sundowns against Pirates in January. What is your score prediction? 🔥 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Two of them stop talking. Big match.",
+ "expires": "2027-01-04",
+ "source": "Next league match of both clubs, January 2027 (sources differ on the day, so none is given): https://southafricafacts.co.za/sa-soccer-fixtures/ and https://betandwin.co.za/betting-strategy-and-tips/betway-premiership-fixtures-2026-27/",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "January. You. Me. No excuses.",
+     "mood": "angry"
+    },
+    {
+     "who": "pir",
+     "text": "I will bring tissues. For YOU!",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "vuvuzela",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I love this match! I cannot lose it!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "chf"
+   ],
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "So who are you supporting, Malume?",
+     "mood": "point"
+    },
+    {
+     "who": "chf",
+     "text": "The referee.",
+     "mood": "smug",
+     "react": {
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "But the referee never wins anything!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Exactly. I feel at home.",
+     "mood": "sad",
+     "react": {
+      "pir": "laugh",
+      "sun": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

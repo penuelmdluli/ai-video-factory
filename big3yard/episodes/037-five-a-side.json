@@ -1,0 +1,82 @@
+{
+ "id": "037-five-a-side",
+ "caption": "Pick one: Bra Cash, Zinzi or Malume in your five-a-side team, and why? ⚽ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume plays five-a-side. For a minute.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Pass it! I am FREE!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "You are free because nobody is worried!",
+     "mood": "laugh"
+    },
+    {
+     "who": "chf",
+     "text": "I am saving my energy!",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I bought the ball. My ball, my penalty!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, SHOOT!",
+     "mood": "shock"
+    },
+    {
+     "who": "chf",
+     "text": "My knee is on leave!",
+     "mood": "cry",
+     "react": {
+      "sun": "laugh",
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "steal": "whistle",
+   "lines": [
+    {
+     "who": "all",
+     "text": "VAR! Bring back the whistle!",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}
