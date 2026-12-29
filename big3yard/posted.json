@@ -56,8 +56,7 @@
   "id": "010-loftus",
   "at": "2026-12-29T17:00:00+00:00",
   "video": "1580878457215554",
-  "next": "011-one-point",
-  "scheduled": true
+  "next": "011-one-point"
  },
  {
   "id": "011-one-point",
@@ -113,6 +112,13 @@
   "at": "2027-01-01T11:00:00+00:00",
   "video": "1202597022512484",
   "next": "016-stokvel",
+  "scheduled": true
+ },
+ {
+  "id": "016-stokvel",
+  "at": "2027-01-01T17:00:00+00:00",
+  "video": "29739030035716120",
+  "next": "017-haircut",
   "scheduled": true
  }
 ]
