@@ -38,8 +38,7 @@
   "id": "007-gogo-calls",
   "at": "2026-12-28T17:00:00+00:00",
   "video": "2617783918630419",
-  "next": "008-gym-day",
-  "scheduled": true
+  "next": "008-gym-day"
  },
  {
   "id": "008-gym-day",
@@ -95,6 +94,13 @@
   "at": "2026-12-31T11:00:00+00:00",
   "video": "2106979476636959",
   "next": "024-the-log",
+  "scheduled": true
+ },
+ {
+  "id": "024-the-log",
+  "at": "2026-12-31T17:00:00+00:00",
+  "video": "1858303512098871",
+  "next": "025-january-match",
   "scheduled": true
  }
 ]
