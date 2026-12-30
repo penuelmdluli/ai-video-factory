@@ -1,6 +1,6 @@
 # Object shows
 
-Three cartoon shows that share one engine and post by themselves, three reels a day each (South African time):
+Three cartoon shows that share one engine and post by themselves: three reels a day each (South African time):
 
 | Folder | Show | Facebook page | Hours |
 |---|---|---|---|
