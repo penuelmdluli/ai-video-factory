@@ -28,6 +28,7 @@ EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
 AHEAD = dt.timedelta(hours=24)  # the daily backup run at 09:19 alone must reach the next 09:00
 NOTICE = dt.timedelta(minutes=30)  # Facebook wants 10 minutes, and the reel has to be made first
+NO_SWAPS_BEFORE = dt.datetime(2026, 12, 30, 11, tzinfo=dt.timezone.utc)  # Facebook's call limit is shared: other shows had empty slots
 REPEAT_AFTER = dt.timedelta(days=45)
 GRAPH = "https://graph.facebook.com/v24.0"
 PAGE_ID = os.environ.get("FB_PAGE_ID", "112465853843545")
@@ -51,6 +52,8 @@ def free(posted, now):
 
 def too_early(posted, now):
     """Planned reels that come out soon but were handed over long before AHEAD. Ones without "handed" are from before 30 December."""
+    if now < NO_SWAPS_BEFORE:
+        return []
     old = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
     handed = lambda p: dt.datetime.fromisoformat(p["handed"]) if "handed" in p else old
     return [p for p in posted if p.get("planned") and NOTICE <= (at := dt.datetime.fromisoformat(p["at"])) - now <= AHEAD
