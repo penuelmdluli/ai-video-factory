@@ -42,12 +42,12 @@ class Due(unittest.TestCase):
         self.assertEqual(want([]), ["05 19", "06 07"])
         self.assertEqual(want([rec("a", "2027-01-05T17:00:00")]), ["06 07"])
 
-    def test_take_back_leaves_what_is_out(self):
-        posted = [rec("a", "2027-01-05T05:00:00"), rec("b", "2027-01-05T17:00:00")]
+    def test_take_back_leaves_what_is_out_or_soon(self):
+        posted = [rec("a", "2027-01-05T05:00:00"), rec("b", "2027-01-05T17:00:00"), rec("c", "2027-01-07T17:00:00")]
         with tempfile.TemporaryDirectory() as d, mock.patch.object(run.studio, "call") as call:
             state = Path(d) / "posted.json"
             run.take_back("phone", posted, state, at("2027-01-05T10:45:00"))
-            self.assertEqual([p["id"] for p in json.loads(state.read_text())], ["a"])
+            self.assertEqual([p["id"] for p in json.loads(state.read_text())], ["a", "b"])
         call.assert_called_once_with("phone", "takeback", video="1")
 
 

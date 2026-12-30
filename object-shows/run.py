@@ -102,7 +102,7 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("show", nargs="?", help="phone, fridge or family")
     a.add_argument("--now", action="store_true", help="post even if no slot is due")
-    a.add_argument("--take-back", action="store_true", help="first take back every reel that Facebook is still holding")
+    a.add_argument("--take-back", action="store_true", help="first take back the reels that Facebook would hold for too long")
     a.add_argument("--dry-run", action="store_true", help="make the reel, post nothing")
     a.add_argument("--due", action="store_true", help="only list the shows that have a reel to post or to schedule, as JSON")
     a.add_argument("--list", action="store_true", help="only list the shows that are not paused, as JSON")
@@ -134,7 +134,7 @@ def main():
 
 def take_back(show, posted, state, now):
     """Take the reels back that Facebook has held for too long. Their episodes are free again, and are uploaded fresh later."""
-    for p in [p for p in posted if dt.datetime.fromisoformat(p["at"]) - now > dt.timedelta(minutes=20)]:
+    for p in [p for p in posted if dt.datetime.fromisoformat(p["at"]) - now > AHEAD + GAP]:
         try:
             studio.call(show, "takeback", video=p["video"])
         except RuntimeError as e:  # the limit on calls, usually. The reel stays where it is, and the free slots still get theirs.
