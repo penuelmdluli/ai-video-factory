@@ -1,0 +1,114 @@
+{
+ "id": "039-the-snore",
+ "tease": "Gogo says she never snores!",
+ "caption": "Who snores the loudest in your house? 😴📢\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I do NOT snore!",
+     "mood": "angry",
+     "pose": "hips"
+    },
+    {
+     "who": "thandi",
+     "text": "Gogo, the neighbors MOVED!",
+     "mood": "shock",
+     "pose": "pointR"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "I recorded it! LISTEN!",
+     "mood": "happy"
+    },
+    {
+     "who": "gogo",
+     "text": "That is a LION.",
+     "mood": "guilty",
+     "gap": 1.2,
+     "pose": "fold"
+    }
+   ],
+   "props": {
+    "jun": "phone"
+   },
+   "place": "lounge",
+   "ev": [
+    {
+     "type": "title",
+     "text": "GRRRR!",
+     "after": 1,
+     "plus": 0.15,
+     "y": 480,
+     "len": 1.0
+    },
+    {
+     "type": "shake",
+     "after": 1,
+     "plus": 0.15
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "A lion that says, VUSI, WASH THE DISHES?",
+     "mood": "smug"
+    },
+    {
+     "who": "gogo",
+     "text": "A SMART lion!",
+     "mood": "smug",
+     "pose": "up"
+    }
+   ],
+   "props": {
+    "jun": "phone"
+   },
+   "place": "lounge"
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "I washed them! At THREE in the morning!",
+     "mood": "sad",
+     "pose": "head"
+    },
+    {
+     "who": "gogo",
+     "text": "Then I will snore AGAIN tonight.",
+     "mood": "smug",
+     "gap": 0.7,
+     "react": {
+      "vusi": "shock"
+     }
+    }
+   ],
+   "hold": 1.2
+  }
+ ]
+}

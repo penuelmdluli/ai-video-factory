@@ -1,0 +1,114 @@
+{
+ "id": "038-the-last-slice",
+ "tease": "Who gets the last slice of pizza?",
+ "caption": "Who takes the last slice in your house? 🍕👀\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "ONE slice left. YOU take it!",
+     "mood": "guilty",
+     "pose": "heart"
+    },
+    {
+     "who": "thandi",
+     "text": "No, no! YOU take it!",
+     "mood": "guilty",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "I'm FULL. Really.",
+     "mood": "guilty",
+     "pose": "fold"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "So NOBODY wants it?",
+     "mood": "sus"
+    },
+    {
+     "who": "thandi",
+     "text": "NOBODY!",
+     "mood": "smug"
+    }
+   ],
+   "ev": [
+    {
+     "type": "dark",
+     "after": 2,
+     "plus": 0.3
+    }
+   ],
+   "hold": 1.7
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "OUCH! Who BIT me?!",
+     "mood": "shock",
+     "pose": "up"
+    },
+    {
+     "who": "gogo",
+     "text": "You taste like PIZZA!",
+     "mood": "angry",
+     "pose": "mouth"
+    }
+   ],
+   "ev": [
+    {
+     "type": "shake",
+     "on": 0
+    }
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "So who GOT it?!",
+     "mood": "shock",
+     "pose": "head"
+    },
+    {
+     "who": "jun",
+     "text": "I turned off the LIGHT.",
+     "mood": "smug",
+     "gap": 0.7,
+     "react": {
+      "thandi": "shock"
+     }
+    }
+   ],
+   "props": {
+    "jun": "pizza"
+   },
+   "hold": 1.2
+  }
+ ]
+}

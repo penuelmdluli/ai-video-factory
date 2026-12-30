@@ -1,0 +1,107 @@
+{
+ "id": "036-the-tooth",
+ "tease": "Junior sells his tooth!",
+ "caption": "How much did you get for a tooth when you were little? 🦷💰\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "My tooth fell out! I got FIVE dollars!",
+     "mood": "happy",
+     "prop": "money",
+     "pose": "up"
+    },
+    {
+     "who": "vusi",
+     "text": "Five dollars? For ONE tooth?!",
+     "mood": "shock",
+     "pose": "head"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "I have THIRTY teeth!",
+     "mood": "smug",
+     "pose": "mouth"
+    },
+    {
+     "who": "thandi",
+     "text": "No, Uncle! NO!",
+     "mood": "shock",
+     "pose": "hips"
+    },
+    {
+     "who": "vusi",
+     "text": "I'm RICH!",
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "ev": [
+    {
+     "type": "ting",
+     "on": 2
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "But they must fall OUT first!",
+     "mood": "sus",
+     "pose": "shrug"
+    },
+    {
+     "who": "vusi",
+     "text": "Who can help me with THAT?",
+     "mood": "sus",
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I can HELP.",
+     "mood": "smug",
+     "gap": 0.7,
+     "prop": "slipper",
+     "pose": "up",
+     "react": {
+      "vusi": "shock"
+     }
+    },
+    {
+     "who": "vusi",
+     "text": "I love my TEETH!",
+     "mood": "shock",
+     "pose": "mouth"
+    }
+   ],
+   "music": "stop",
+   "hold": 1.0
+  }
+ ]
+}

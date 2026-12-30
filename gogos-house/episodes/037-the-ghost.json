@@ -1,0 +1,108 @@
+{
+ "id": "037-the-ghost",
+ "tease": "There is a ghost in the kitchen!",
+ "caption": "What is the strangest noise you ever heard in your house at night? 👻\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "There's a GHOST in the kitchen!",
+     "mood": "shock",
+     "pose": "mouth"
+    },
+    {
+     "who": "vusi",
+     "text": "You go FIRST. You're SMALL.",
+     "mood": "shock",
+     "pose": "pointL"
+    }
+   ],
+   "place": "lounge",
+   "music": "low"
+  },
+  {
+   "cast": [
+    "jun",
+    "vusi",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "What did it SAY?",
+     "mood": "sus"
+    },
+    {
+     "who": "jun",
+     "text": "It said... YUM, YUM, YUM.",
+     "mood": "shock",
+     "gap": 0.4,
+     "react": {
+      "vusi": "shock"
+     }
+    }
+   ],
+   "place": "lounge",
+   "music": "low"
+  },
+  {
+   "cast": [
+    "vusi",
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "SHOW yourself, ghost!",
+     "mood": "angry",
+     "prop": "broom",
+     "pose": "up"
+    },
+    {
+     "who": "gogo",
+     "text": "I am the GHOST! Go to BED!",
+     "mood": "guilty",
+     "gap": 0.8,
+     "react": {
+      "vusi": "shock",
+      "jun": "shock"
+     }
+    }
+   ],
+   "props": {
+    "gogo": "cake"
+   },
+   "music": "stop"
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "You said the cake was FINISHED!",
+     "mood": "angry",
+     "pose": "pointR"
+    },
+    {
+     "who": "gogo",
+     "text": "NOW it is.",
+     "mood": "smug",
+     "gap": 0.7
+    }
+   ],
+   "props": {
+    "gogo": "plate"
+   },
+   "hold": 1.2
+  }
+ ]
+}

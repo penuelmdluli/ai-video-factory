@@ -1,0 +1,101 @@
+{
+ "id": "034-the-cold",
+ "tease": "Uncle Vusi catches a cold!",
+ "caption": "Who in your family is the most dramatic when they get sick? 🤧\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "I'm DYING! Tell my story!",
+     "mood": "sad",
+     "pose": "heart"
+    },
+    {
+     "who": "thandi",
+     "text": "You sneezed ONE time!",
+     "mood": "angry",
+     "pose": "hips"
+    }
+   ],
+   "place": "lounge",
+   "ev": [
+    {
+     "type": "shake",
+     "on": 0
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Junior... take my SHOES.",
+     "mood": "sad",
+     "pose": "hold",
+     "prop": "slipper"
+    },
+    {
+     "who": "jun",
+     "text": "They have HOLES!",
+     "mood": "shock",
+     "pose": "mouth"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "cast": [
+    "vusi",
+    "dolly"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Dolly... I see a LIGHT!",
+     "mood": "sad",
+     "pose": "up"
+    },
+    {
+     "who": "dolly",
+     "text": "That's the FRIDGE. Close it!",
+     "mood": "angry",
+     "pose": "hips"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "I had this cold. I cooked for TWENTY.",
+     "mood": "calm",
+     "pose": "fold"
+    },
+    {
+     "who": "vusi",
+     "text": "Is any of it LEFT?",
+     "mood": "happy",
+     "gap": 0.7,
+     "react": {
+      "gogo": "angry"
+     }
+    }
+   ],
+   "music": "low",
+   "hold": 1.2
+  }
+ ]
+}

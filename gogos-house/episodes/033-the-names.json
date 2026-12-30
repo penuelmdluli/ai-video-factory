@@ -1,0 +1,109 @@
+{
+ "id": "033-the-names",
+ "tease": "Gogo forgets Junior's name!",
+ "caption": "How many names does your family say before they get to yours? 😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "VUSI! No... THANDI! No...",
+     "mood": "angry",
+     "pose": "pointR"
+    },
+    {
+     "who": "jun",
+     "text": "Gogo, it's ME!",
+     "mood": "shock",
+     "pose": "heart"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "DOLLY! ROSE! SUSAN!",
+     "mood": "angry",
+     "pose": "head"
+    },
+    {
+     "who": "jun",
+     "text": "Susan is the CHICKEN!",
+     "mood": "shock",
+     "pose": "up"
+    }
+   ],
+   "ev": [
+    {
+     "type": "shake",
+     "on": 0
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "thandi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Gogo, what is his NAME?",
+     "mood": "sus",
+     "pose": "pointR"
+    },
+    {
+     "who": "gogo",
+     "text": "YOU! With the FACE!",
+     "mood": "angry",
+     "gap": 0.8,
+     "pose": "pointR",
+     "react": {
+      "jun": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "But you NAMED me, Gogo!",
+     "mood": "sad",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "I named you ROBERT.",
+     "mood": "calm",
+     "gap": 0.7,
+     "react": {
+      "jun": "shock"
+     }
+    }
+   ],
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 1,
+     "plus": 0.1
+    }
+   ],
+   "hold": 1.2
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "035-the-loan",
+ "tease": "Vusi pays Gogo back!",
+ "caption": "Who in your family still owes you money? 💸😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Gogo! Here is your TEN dollars!",
+     "mood": "happy",
+     "prop": "money",
+     "pose": "hold"
+    },
+    {
+     "who": "gogo",
+     "text": "He PAID me! Call the NEWS!",
+     "mood": "shock",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Wait. I just lent him TEN dollars!",
+     "mood": "sus",
+     "pose": "think"
+    },
+    {
+     "who": "gogo",
+     "text": "And where did YOU get it?",
+     "mood": "sus",
+     "pose": "hips"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "From JUNIOR!",
+     "mood": "guilty",
+     "pose": "pointR"
+    },
+    {
+     "who": "jun",
+     "text": "I got it from GOGO'S PURSE!",
+     "mood": "guilty",
+     "gap": 0.5,
+     "pose": "mouth",
+     "react": {
+      "thandi": "shock"
+     }
+    }
+   ],
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 1,
+     "plus": 0.1
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "So I paid MYSELF?!",
+     "mood": "angry",
+     "pose": "head"
+    },
+    {
+     "who": "vusi",
+     "text": "You're WELCOME!",
+     "mood": "happy",
+     "gap": 0.6,
+     "pose": "heart"
+    },
+    {
+     "who": "vusi",
+     "text": "Can I borrow TEN dollars?",
+     "mood": "smug",
+     "gap": 0.6,
+     "react": {
+      "gogo": "angry"
+     }
+    }
+   ],
+   "props": {
+    "gogo": "money"
+   }
+  }
+ ]
+}
