@@ -31,8 +31,8 @@ class Due(unittest.TestCase):
 class Ahead(unittest.TestCase):
     def test_free_slots(self):
         hours = lambda posted, now: [f"{h:%d %H}" for h in run.free(posted, at(now))]
-        self.assertEqual(hours([rec("a", "2027-01-05T06:50:00")], "2027-01-05T08:00:00")[:4], ["05 14", "05 18", "06 09", "06 14"])
-        self.assertEqual(len(hours([], "2027-01-05T08:00:00")), 9)
+        self.assertEqual(hours([rec("a", "2027-01-05T06:50:00")], "2027-01-05T08:00:00")[:4], ["05 14", "05 18", "06 09"])
+        self.assertEqual(hours([], "2027-01-05T07:19:00"), ["05 14", "05 18", "06 09"])  # the daily backup covers a whole day
         self.assertEqual(hours([], "2027-01-05T11:40:00")[0], "05 18")  # 14:00 is too close: the next run posts it late
         taken = [rec("a", "2027-01-05T12:00:00"), rec("b", "2027-01-05T16:00:00")]
         self.assertEqual(hours(taken, "2027-01-05T08:00:00")[0], "06 09")
@@ -46,7 +46,55 @@ class Ahead(unittest.TestCase):
         self.assertTrue(run.due(ahead, at("2027-01-05T15:45:00")))
 
 
+    def test_too_early(self):
+        plan = lambda i, s, **k: {**rec(i, s), "planned": True, **k}
+        posted = [plan("out", "2027-01-05T07:00:00"), plan("old", "2027-01-05T12:00:00"),
+                  plan("long", "2027-01-05T16:00:00", handed="2027-01-03T16:00:00+00:00"),
+                  plan("fresh", "2027-01-06T07:00:00", handed="2027-01-05T07:00:00+00:00"), plan("later", "2027-01-06T12:00:00")]
+        self.assertEqual([p["id"] for p in run.too_early(posted, at("2027-01-05T07:19:00"))], ["old", "long"])
+        self.assertEqual([p["id"] for p in run.too_early(posted, at("2027-01-05T11:45:00"))], ["long"])
+
+
 class Post(unittest.TestCase):
+    def swap(self, published=False, fail=None):
+        soon = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5)).isoformat(timespec="seconds")
+        old = {"id": "001-a", "at": soon, "video": "1", "planned": True, "next": "002-b"}
+        calls = []
+
+        def call(method, url, **kw):
+            calls.append((method, url.rsplit("/", 1)[-1]))
+            if fail and (method, url.rsplit("/", 1)[-1]) == fail:
+                raise RuntimeError("no")
+            return {"published": published, "video_id": "77", "status": {"video_status": "ready"}}
+
+        with tempfile.TemporaryDirectory() as d:
+            state = Path(d) / "posted.json"
+            state.write_text(json.dumps([old, rec("z", "2026-01-01T00:00:00")]))
+            out = Path(d) / "o.mp4"
+            out.write_bytes(b"x")
+            with mock.patch.multiple(run, HERE=Path(d), STATE=state, call=call), mock.patch.object(run.make, "make", lambda *a, **k: {"caption": "c"}):
+                try:
+                    run.hand_over_again(json.loads(state.read_text()), "001-a", mock.Mock(out=str(out)))
+                except RuntimeError:
+                    pass
+            return soon, json.loads(state.read_text()), calls
+
+    def test_swaps_a_waiting_reel_in_its_own_slot(self):
+        soon, state, calls = self.swap()
+        self.assertEqual([(p["id"], p["video"]) for p in state], [("001-a", "77"), ("z", "1")])
+        self.assertEqual((state[0]["at"], state[0]["next"]), (soon, "002-b"))
+        self.assertIn(("DELETE", "1"), calls)
+
+    def test_never_deletes_a_published_reel_or_adds_a_second_one(self):
+        for case in ({"published": True}, {"published": None}, {"fail": ("DELETE", "1")}):
+            _, state, calls = self.swap(**case)
+            self.assertEqual(state[0]["video"], "1")
+            self.assertNotIn("POST", [c[0] for c in calls])
+            self.assertTrue(case.get("fail") or ("DELETE", "1") not in calls)
+
+    def test_frees_the_slot_when_the_new_copy_fails(self):
+        self.assertEqual([p["id"] for p in self.swap(fail=("POST", "video_reels"))[1]], ["z"])
+
     def test_fills_the_coming_days_once(self):
         done, posts, err = self.go(args=())
         sent = [c[2] for c in posts if (c[2] or {}).get("upload_phase") == "finish"]

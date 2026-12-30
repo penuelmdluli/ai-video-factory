@@ -1,6 +1,6 @@
 name: Wild News autopilot
 
-# Every run hands Facebook the reels for the free slots of the next three days (09:00, 14:00 and 18:00 South African time),
+# Every run hands Facebook the reels for the free slots of the next 24 hours (09:00, 14:00 and 18:00 South African time),
 # and Facebook publishes them by itself. GitHub often starts scheduled runs late or drops
 # them, so it is asked every 15 minutes, and also whenever another show's autopilot has run. run.py posts only what is due,
 # so the spare runs post nothing.

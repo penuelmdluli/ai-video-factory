@@ -1,7 +1,7 @@
 # Wild News with Scoop
 
 Makes a cartoon reel and posts it to the Facebook page, three times a day (about 09:00, 14:00 and 18:00 South African time,
-which is 12:30, 17:30 and 21:30 in India, where most followers are). Reels are handed to Facebook up to three days ahead, and Facebook publishes them by itself.
+which is 12:30, 17:30 and 21:30 in India, where most followers are). Reels are handed to Facebook at most 24 hours ahead (older ones hardly got views), and ones handed over earlier are swapped for a fresh copy, and Facebook publishes them by itself.
 It runs on GitHub Actions: `.github/workflows/wildnews.yml`.
 No computer has to be on.
 

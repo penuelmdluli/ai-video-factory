@@ -1,8 +1,11 @@
 """Fill the page's coming slots. Runs from .github/workflows/wildnews.yml.
 
 Slots are 09:00, 14:00 and 18:00 South African time: most followers are in South Asia, 3.5 hours ahead. A run hands Facebook one
-reel for every free slot of the next days, and Facebook publishes them by itself at the right time. So the page keeps going when
-GitHub's timer does not start (on 27 December 2026 it did not start all day). A slot that was missed today is made up at once.
+reel for every free slot of the next 24 hours, and Facebook publishes them by itself at the right time. So one run a day is enough
+to keep the page going when GitHub's timer does not start. A slot that was missed today is made up at once.
+
+Not further ahead: the first reels handed over 48 to 67 hours early got 0 to 10 views, those up to 43 hours early about 220, and
+two other shows saw much the same (December 2026, cause not proven). A reel that was handed over too early is replaced by a fresh copy.
 """
 import argparse
 import datetime as dt
@@ -23,7 +26,7 @@ SAST = dt.timezone(dt.timedelta(hours=2))
 SLOTS = (9, 14, 18)
 EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
-AHEAD = dt.timedelta(days=3)
+AHEAD = dt.timedelta(hours=24)  # the daily backup run at 09:19 alone must reach the next 09:00
 NOTICE = dt.timedelta(minutes=30)  # Facebook wants 10 minutes, and the reel has to be made first
 REPEAT_AFTER = dt.timedelta(days=45)
 GRAPH = "https://graph.facebook.com/v24.0"
@@ -39,11 +42,19 @@ def due(posted, now):
 
 
 def free(posted, now):
-    """The slots of the next days that have no reel yet."""
+    """The slots within AHEAD that have no reel yet."""
     times = [dt.datetime.fromisoformat(p["at"]) for p in posted]
     first = now.astimezone(SAST).replace(minute=0, second=0, microsecond=0)
     hours = [first + dt.timedelta(hours=h) for h in range(1, AHEAD // dt.timedelta(hours=1) + 1)]
     return [h for h in hours if h.hour in SLOTS and h - now >= NOTICE and all(abs(h - t) >= GAP for t in times)]
+
+
+def too_early(posted, now):
+    """Planned reels that come out soon but were handed over long before AHEAD. Ones without "handed" are from before 30 December."""
+    old = dt.datetime.min.replace(tzinfo=dt.timezone.utc)
+    handed = lambda p: dt.datetime.fromisoformat(p["handed"]) if "handed" in p else old
+    return [p for p in posted if p.get("planned") and NOTICE <= (at := dt.datetime.fromisoformat(p["at"])) - now <= AHEAD
+            and at - handed(p) > AHEAD + dt.timedelta(hours=1)]
 
 
 def queue(posted, now):
@@ -182,7 +193,7 @@ def main():
             print("::warning::Could not check the reels handed over in advance: " + (str(e) if isinstance(e, RuntimeError) else type(e).__name__))
         return
     if o.due:
-        print("yes" if due(history(), now) or (free(history(), now) and any(queue(history(), now))) else "no")
+        print("yes" if due(history(), now) or too_early(history(), now) or (free(history(), now) and any(queue(history(), now))) else "no")
         return
     if not o.dry_run:
         page_key = use_page_key()
@@ -194,12 +205,39 @@ def main():
             sys.exit("No episode could be made. Add new files to wildnews/episodes.")
     if o.now or o.dry_run:
         return
+    for p in too_early(history(), now):
+        hand_over_again(history(), p["id"], o)
     for at in free(history(), now):
         if at - dt.datetime.now(dt.timezone.utc) < NOTICE:
             continue  # it came too close while the others were being made; the next run posts it late
         if not one(history(), o, at):
             print(f"::warning::no new episode for {at:%a %d %b %H:%M} and later")
             break
+
+
+def hand_over_again(posted, name, o):
+    """Swap a waiting reel for a fresh copy in the same slot. If anything is unclear, the waiting one stays and comes out."""
+    i = next(i for i, p in enumerate(posted) if p["id"] == name)
+    p, folder = posted[i], HERE / "episodes"
+    at = dt.datetime.fromisoformat(p["at"])
+    try:
+        ep = make.make(folder / f"{name}.json", o.out, after=folder / f"{p['next']}.json" if "next" in p else None)
+        waiting = call("GET", f"{GRAPH}/{p['video']}", params={"fields": "published"}).get("published") is False
+        if not waiting or at - dt.datetime.now(dt.timezone.utc) < NOTICE:
+            print(f"{name} is out already or too close, so it stays")
+            return
+        call("DELETE", f"{GRAPH}/{p['video']}")
+    except Exception as e:
+        print(f"::warning::{name} was not replaced: {e if isinstance(e, RuntimeError) else type(e).__name__}")
+        return
+    # Its slot is free from here, so if the new copy fails, the next run fills the slot.
+    del posted[i]
+    STATE.write_text(json.dumps(posted, indent=1) + "\n")
+    vid = publish(o.out, ep["caption"], at)
+    posted.insert(i, {**p, "video": vid, "handed": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})
+    STATE.write_text(json.dumps(posted, indent=1) + "\n")
+    live = wait_live(vid)
+    print(f"::notice::Handed over again {name}: https://www.facebook.com/reel/{vid} for {at.astimezone(SAST):%a %d %b %H:%M}" + ("" if live else " (still processing)"))
 
 
 def one(posted, o, at=None):
@@ -225,7 +263,7 @@ def one(posted, o, at=None):
         now = dt.datetime.now(dt.timezone.utc)
     else:
         vid = publish(o.out, ep["caption"], at)
-        planned = {"planned": True} if at else {}
+        planned = {"planned": True, "handed": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")} if at else {}
     # Record it before waiting: from here a second attempt would be a double post.
     teased = {"next": after.stem} if after else {}
     posted.append({"id": ep["id"], "at": now.astimezone(dt.timezone.utc).isoformat(timespec="seconds"), "video": vid, **planned, **teased})
