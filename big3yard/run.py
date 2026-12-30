@@ -1,6 +1,6 @@
-"""Keep the page's coming days filled. Runs from .github/workflows/big3yard.yml.
+"""Keep the page's next day filled. Runs from .github/workflows/big3yard.yml.
 
-Slots are 07:00, 13:00 and 19:00 South African time. A run hands Facebook one reel for every free slot of the next days, and
+Slots are 07:00, 13:00 and 19:00 South African time. A run hands Facebook one reel for every free slot of the next 24 hours, and
 Facebook publishes them at the right time, so the page keeps going when GitHub's timer does not start. A slot that was missed
 today is made up at once, and a run with nothing to do posts nothing. posted.json holds both; an "at" in the future is scheduled.
 """
@@ -19,11 +19,14 @@ import make
 
 HERE = Path(__file__).parent
 STATE = HERE / "posted.json"
+ASIDE = HERE / "aside.json"
 SAST = dt.timezone(dt.timedelta(hours=2))
 SLOTS = (7, 13, 19)
 EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
-AHEAD = dt.timedelta(days=3)  # short enough that news still gets in
+# Not longer: of the reels Facebook held in December 2026, all five up to 41 hours got about 250 views and all three from
+# 47 hours got none. Not shorter: one run a day must still reach all three slots.
+AHEAD = dt.timedelta(hours=24)
 NOTICE = dt.timedelta(minutes=30)  # Facebook wants 10 minutes, and the reel has to be made first
 PER_RUN = 7
 REPEAT_AFTER = dt.timedelta(days=45)
@@ -36,7 +39,7 @@ def when_posted(posted):
 
 
 def free(posted, now):
-    """The slots of the next days that have no reel yet."""
+    """The slots within AHEAD that have no reel yet."""
     first = now.astimezone(SAST).replace(minute=0, second=0, microsecond=0)
     hours = [first + dt.timedelta(hours=h) for h in range(1, AHEAD // dt.timedelta(hours=1) + 1)]
     return [h for h in hours if h.hour in SLOTS and h - now >= NOTICE and all(abs(h - t) >= GAP for t in when_posted(posted))]
@@ -171,6 +174,7 @@ def main():
     a.add_argument("--now", action="store_true", help="post even if no slot is due")
     a.add_argument("--dry-run", action="store_true", help="make the reel, post nothing")
     a.add_argument("--due", action="store_true", help="only say whether a reel is due")
+    a.add_argument("--set-aside", action="store_true", help="free the slots of the reels that Facebook still holds")
     a.add_argument("--check-key", action="store_true", help="test the key, post nothing")
     a.add_argument("--out", default="reel.mp4")
     o = a.parse_args()
@@ -178,6 +182,13 @@ def main():
     posted = json.loads(STATE.read_text()) if STATE.exists() else []
     if o.check_key:
         check_key()
+        return
+    if o.set_aside:
+        page_key = use_page_key()
+        if page_key:
+            print(f"::add-mask::{page_key}")
+            os.environ["FB_PAGE_TOKEN"] = page_key
+        set_aside(posted, now)
         return
     if o.due:
         print("yes" if due(posted, now) or (free(posted, now) and any(queue(posted, now))) else "no")
@@ -197,6 +208,29 @@ def main():
     for at in free(posted, now)[:PER_RUN]:
         if at - dt.datetime.now(dt.timezone.utc) >= NOTICE:  # else it came too close while the others were being made
             one(posted, o, at)
+
+
+def set_aside(posted, now):
+    """Move the reels Facebook still holds four weeks away, so that their slots can be filled again. Deletes nothing."""
+    aside = json.loads(ASIDE.read_text()) if ASIDE.exists() else []
+    for n, p in enumerate([p for p in posted if p.get("scheduled") and dt.datetime.fromisoformat(p["at"]) > now + EARLY]):
+        later = int((now + dt.timedelta(days=28, hours=n)).timestamp())
+        try:
+            call("POST", f"{GRAPH}/{p['video']}", data={"scheduled_publish_time": later})
+            got = call("GET", f"{GRAPH}/{p['video']}", params={"fields": "published,scheduled_publish_time"})
+        except RuntimeError as e:
+            print(f"::warning::could not move {p['id']}: {e}")
+            continue
+        when = got.get("scheduled_publish_time")
+        when = int(when) if str(when).isdigit() else dt.datetime.strptime(when, "%Y-%m-%dT%H:%M:%S%z").timestamp() if when else 0
+        if got.get("published") is not False or abs(when - later) > 120:
+            print(f"::warning::{p['id']} did not move, so it keeps its slot: {json.dumps(got)}")
+            continue
+        posted.remove(p)
+        aside.append({"id": p["id"], "video": p["video"], "at": dt.datetime.fromtimestamp(later, dt.timezone.utc).isoformat()})
+        STATE.write_text(json.dumps(posted, indent=1) + "\n")
+        ASIDE.write_text(json.dumps(aside, indent=1) + "\n")
+        print(f"::notice::moved {p['id']} out of its slot")
 
 
 def check_published(posted, now):

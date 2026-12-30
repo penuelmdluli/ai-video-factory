@@ -1,7 +1,7 @@
 # The Big 3 Yard autopilot
 
 Makes a cartoon reel and posts it to the Facebook page, three times a day (07:00, 13:00 and 19:00 South African time).
-Each run hands Facebook the reels for the next 3 days in advance, and Facebook publishes them on time, also when GitHub's timer is silent.
+Each run hands Facebook the reels for the next 24 hours in advance (longer got no views), and Facebook publishes them on time, also when GitHub's timer is silent.
 It runs on GitHub Actions: `.github/workflows/big3yard.yml`. No computer has to be on.
 
 - `episodes/`: one file per episode, posted in name order. Dated ones (`from`, `expires`) go first while they are valid.

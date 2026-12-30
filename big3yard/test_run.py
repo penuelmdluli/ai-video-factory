@@ -99,7 +99,7 @@ class Ahead(unittest.TestCase):
         now = at("2027-01-05T08:00:00")  # 10:00 in South Africa
         up = [rec("a", "2027-01-05T04:50:00")]
         slots = run.free(up, now)
-        self.assertEqual([f"{s:%d %H}" for s in slots], ["05 13", "05 19", "06 07", "06 13", "06 19", "07 07", "07 13", "07 19", "08 07"])
+        self.assertEqual([f"{s:%d %H}" for s in slots], ["05 13", "05 19", "06 07"])
         full = up + [{"id": str(s), "at": s.isoformat(), "video": "1"} for s in slots]
         self.assertEqual(run.free(full, now), [])
         for t in ("08:00", "10:47", "10:59", "11:05", "16:50", "17:30"):  # scheduled reels fill their slots, so nothing is made up
@@ -124,10 +124,10 @@ class Ahead(unittest.TestCase):
                     mock.patch("sys.argv", ["run.py", "--out", str(d / "o.mp4")]):
                 run.main()
             state = json.loads((d / "posted.json").read_text())
-            self.assertEqual(len(sent), run.PER_RUN)
+            self.assertEqual(len(sent), 3)
             self.assertEqual({s["video_state"] for s in sent}, {"SCHEDULED"})
             self.assertEqual([int(at(p["at"][:19]).timestamp()) for p in state], [s["scheduled_publish_time"] for s in sent])
-            self.assertEqual(len({p["id"] for p in state}), run.PER_RUN)
+            self.assertEqual(len({p["id"] for p in state}), 3)
             self.assertEqual([p["next"] for p in state[:-1]], [p["id"] for p in state[1:]])
 
 

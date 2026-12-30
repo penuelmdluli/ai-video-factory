@@ -44,6 +44,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Free the slots of the reels Facebook still holds
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[set aside]')
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_AI_MONEY }}
+        run: pip install -q requests && python run.py --set-aside
       - name: Is a reel due?
         id: plan
         env:
@@ -99,10 +104,10 @@ jobs:
         # Also after a failure: the reel may be up even if a later check failed.
         if: always() && steps.plan.outputs.go == 'yes' && env.MODE != 'test'
         run: |
-          [ -n "$(git status --porcelain posted.json)" ] || exit 0
+          [ -n "$(git status --porcelain posted.json aside.json)" ] || exit 0
           git config user.name "big3yard-autopilot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add posted.json && git commit -qm "Big 3 Yard: posted $(python -c 'import json;print(json.load(open("posted.json"))[-1]["id"])')"
+          git add posted.json; [ -f aside.json ] && git add aside.json; git commit -qm "Big 3 Yard: posted $(python -c 'import json;print(json.load(open("posted.json"))[-1]["id"])')"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
       - uses: actions/upload-artifact@v4
         if: always() && steps.plan.outputs.go == 'yes'
