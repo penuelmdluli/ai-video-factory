@@ -1,0 +1,131 @@
+{
+ "id": "030-dad",
+ "kind": "seahorse",
+ "name": "Sam",
+ "place": "sea",
+ "voice": [
+  "bm_lewis",
+  1.05,
+  1.05
+ ],
+ "tease": "Which dad has 1,000 babies?",
+ "caption": "Seahorse dads carry the babies and give birth to them, up to 1,000 at a time. How many children are in your family? #WildNews #Animals #Cartoon",
+ "source": "https://oceanservice.noaa.gov/facts/seahorse.html",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Here, the DAD gives birth!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "big": "1,000!",
+   "bigAt": 1.6,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Sam, how MANY babies?"
+    },
+    {
+     "who": "animal",
+     "text": "Up to one THOUSAND!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "happy",
+    "look": [
+     0.8,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "What are their NAMES?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "calm"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Bob. Bob. Bob. BOB...",
+     "say": "Bob. Bob. Bob. Bob."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Hey, BOB!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "fx": [
+    [
+     "spring",
+     "end",
+     0
+    ],
+    [
+     "spring",
+     "end",
+     0.25
+    ]
+   ],
+   "hold": 0.7,
+   "lines": [
+    {
+     "who": "animal",
+     "text": "NO! Now they are ALL awake!"
+    }
+   ]
+  }
+ ]
+}

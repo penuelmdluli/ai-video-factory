@@ -1,0 +1,138 @@
+{
+ "id": "031-iron-teeth",
+ "kind": "beaver",
+ "name": "Bella",
+ "place": "river",
+ "voice": [
+  "af_kore",
+  1.06,
+  0.98
+ ],
+ "tease": "Whose teeth have iron in them?",
+ "caption": "Beavers have orange teeth with iron in them, and the teeth never stop growing. What is the hardest thing you ever bit? #WildNews #Animals #Cartoon",
+ "source": "https://nationalzoo.si.edu/animals/news/8-facts-celebrate-international-beaver-day",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This beaver has IRON in her teeth!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Bella, show us your SMILE!"
+    },
+    {
+     "who": "animal",
+     "text": "Orange, and STRONG!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "And they never stop GROWING!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "calm"
+   },
+   "hold": 0.4,
+   "fx": [
+    [
+     "bite",
+     "end",
+     0
+    ],
+    [
+     "bite",
+     "end",
+     0.2
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I have to CHEW all day."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sus"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Has anyone seen my CHAIR?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "bite",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Your chair was very TASTY."
+    }
+   ]
+  }
+ ]
+}

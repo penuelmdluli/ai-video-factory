@@ -1,0 +1,119 @@
+{
+ "id": "032-new-leg",
+ "kind": "axolotl",
+ "name": "Lexi",
+ "place": "river",
+ "voice": [
+  "af_sky",
+  1.1,
+  1.22
+ ],
+ "tease": "Who can grow a new leg?",
+ "caption": "An axolotl can grow back a lost leg, a piece of its heart and even parts of its brain. What would you like to grow back? #WildNews #Animals #Cartoon",
+ "source": "https://www.mbl.edu/news/axolotl-can-regrow-lost-leg-piece-its-heart-parts-its-spinal-cord-and-even-sections-its-brain-no-scarring-space-daily",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "She can grow a NEW LEG!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "big": "TRUE!",
+   "bigAt": 1.9,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Lexi, what ELSE can you grow?"
+    },
+    {
+     "who": "animal",
+     "text": "Even parts of my BRAIN!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Can you grow me a new PHONE?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "No. But YOU need a new BRAIN."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0.8,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "guilty"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Oh! That is not NICE!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Do you have one in BLUE?"
+    }
+   ]
+  }
+ ]
+}

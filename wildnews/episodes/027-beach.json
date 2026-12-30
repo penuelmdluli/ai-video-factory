@@ -1,0 +1,125 @@
+{
+ "id": "027-beach",
+ "kind": "parrotfish",
+ "name": "Polly",
+ "place": "sea",
+ "voice": [
+  "af_heart",
+  1.08,
+  1.12
+ ],
+ "tease": "What is this beach really made of?",
+ "caption": "Parrotfish bite coral and poop out sand. In Hawaii and the Caribbean, up to 70% of the beach sand may come from them. What is your favourite beach? #WildNews #Animals #Cartoon",
+ "source": "https://nhm.ac.uk/discover/parrotfish-and-sand.html",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "sand"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This fish poops SAND!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug",
+    "act": "sand"
+   },
+   "fx": [
+    [
+     "plop",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Polly, WHERE does it go?"
+    },
+    {
+     "who": "animal",
+     "text": "To the BEACH. You're welcome!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "big": "TRUE!",
+   "bigAt": 0.9,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Up to 70% of the sand in HAWAII!",
+     "say": "Up to seventy percent of the sand in Hawaii!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "But I built a sand CASTLE!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "calm"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "That is fine, Leo."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "guilty"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I also ATE some."
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 // Draws any episode file: a shot has a view (desk, two, animal, scoop, leo, end), moods, props and big words.
-const KIND=EP.kind,PLACE=EP.place,SIZE={camel:1.06,kangaroo:1.14,dolphin:1.2,shark:1.16,otter:1.36,rat:1.36,bat:1.2,panda:1.24,flamingo:1.16,elephant:1.22,ostrich:1.12,octopus:1.18,owl:1.3,penguin:1.3,hippo:1.25}[KIND]||1.32;
+const KIND=EP.kind,PLACE=EP.place,SIZE={parrotfish:1.2,seahorse:1.14,polarbear:1.22,skunk:1.24,butterfly:1.2,starfish:1.16,frog:1.4,camel:1.06,kangaroo:1.14,dolphin:1.2,shark:1.16,otter:1.36,rat:1.36,bat:1.2,panda:1.24,flamingo:1.16,elephant:1.22,ostrich:1.12,octopus:1.18,owl:1.3,penguin:1.3,hippo:1.25}[KIND]||1.32;
 const AX=725,AY=1745,SX=225,SY=1745,SS=1.04;
 const lines=i=>TL.ph.filter(p=>p.i==i);
 const PLACES={
@@ -54,7 +54,7 @@ function render(t){T=t;c.setTransform(1,0,0,1,0,0);if(!BGS){BGS=mk(1700,2600,1.1
  c.globalAlpha=1;c.filter='none';c.textAlign='left';let s=TL.sh.find(q=>t<q.b)||TL.sh[TL.sh.length-1],k=t-s.a,tip,cx=540,p=TL.ph.find(q=>t>=q.a-.06&&t<q.b+.22&&q.i==s.i);c.save();
  if(s.view=='desk')tip=deskShot(s,t,k);else if(s.view=='leo')tip=leoShot(s,t,k);else if(s.view=='end')tip=endShot(s,t,k);
  else{let hd=AN[KIND].head,fx=AX+hd[0]*SIZE,fy=AY+hd[1]*SIZE,near=s.view=='animal',z=near?1.3:1.03,X=near?lerp(540,fx,.62):540,Y=near?Math.max(fy+110,1130):1060;z+=.04*k/(s.b-s.a);cam(X,Y,z,()=>{c.drawImage(PL.k,-300,-300,1700,2600);props(s,'back',k);if(KIND=='giraffe'){host(s,t,k);guest(s,t,k)}else{guest(s,t,k);host(s,t,k)}props(s,'front',k)});if(PLACE=='sea')for(let i=0;i<9;i++){let q=(t*.25+h(i))%1;cel(ell(h(i+4)*1080,1900-q*2000,10+h(i)*16,10+h(i)*16),'rgba(200,240,255,.4)',{lw:4,out:'rgba(255,255,255,.7)',d:0})}
-  let who=(p||{}).w,top={giraffe:150,elephant:130,owl:150,cat:200,cow:150,octopus:180,flamingo:90,ostrich:120,cheetah:115,crocodile:135,kangaroo:230,bat:215,crow:150,goat:190,snail:215,dolphin:130,shark:150,rat:150}[KIND]||125;tip=who=='animal'?S2(fx-30,fy-top*SIZE,X,Y,z):S2(SX+20,SY-690*SS,X,Y,z);if(who=='leo')tip=[1010,1500]}
+  let who=(p||{}).w,top={seahorse:185,butterfly:200,frog:170,gecko:150,parrotfish:170,starfish:200,polarbear:140,giraffe:150,elephant:130,owl:150,cat:200,cow:150,octopus:180,flamingo:90,ostrich:120,cheetah:115,crocodile:135,kangaroo:230,bat:215,crow:150,goat:190,snail:215,dolphin:130,shark:150,rat:150}[KIND]||125;tip=who=='animal'?S2(fx-30,fy-top*SIZE,X,Y,z):S2(SX+20,SY-690*SS,X,Y,z);if(who=='leo')tip=[1010,1500]}
  c.restore();c.textAlign='left';if(s.big)title(s.big,540,1770,Math.min(170,1500/s.big.length*1.25),'#ffd21f',pop((k-(s.bigAt||.5))*1.8),-.03);
  say(t,cx,s.view=='end'?690:s.view=='desk'?325:405,tip);
  if(s.view!='end'&&s.view!='desk')G(540,82,.58,0,()=>{cel(P('M-370 -46 h740 v92 h-740z'),'#1f8a4c',{lw:9,d:9});txt('WILD NEWS WITH SCOOP',0,3,64,'#fff')});

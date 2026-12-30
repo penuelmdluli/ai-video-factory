@@ -1,0 +1,129 @@
+{
+ "id": "036-handstand",
+ "kind": "skunk",
+ "name": "Skye",
+ "place": "night",
+ "voice": [
+  "af_alloy",
+  1.15,
+  1.05
+ ],
+ "tease": "Why does a skunk stand on its hands?",
+ "caption": "A spotted skunk stands on its front legs to warn you before it sprays. What is the worst smell you know? #WildNews #Animals #Cartoon",
+ "source": "https://www.theweathernetwork.com/en/news/nature/animals/quirky-warning-sign-used-by-acrobats-of-the-skunk-world-spotted-skunk",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "hand"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This skunk can do a HANDSTAND!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy",
+    "act": "arms"
+   },
+   "animal": {
+    "mood": "angry",
+    "act": "hand"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Bravo, Skye! AGAIN!"
+    },
+    {
+     "who": "animal",
+     "text": "This is not a SHOW."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "angry",
+    "act": "hand"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "It is a WARNING."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Do it again! I was not FILMING!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "angry",
+    "act": "hand"
+   },
+   "hold": 0.6,
+   "fx": [
+    [
+     "splat",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Leo, RUN!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Mmm. My old SOCKS."
+    }
+   ]
+  }
+ ]
+}

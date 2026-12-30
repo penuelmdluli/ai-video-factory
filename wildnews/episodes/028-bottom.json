@@ -1,0 +1,128 @@
+{
+ "id": "028-bottom",
+ "kind": "turtle",
+ "name": "Tina",
+ "place": "river",
+ "voice": [
+  "bf_lily",
+  0.96,
+  0.95
+ ],
+ "tease": "Who can breathe with their bottom?",
+ "caption": "In winter, some turtles stay under water for months and take in oxygen through their bottom. How long can you hold your breath? #WildNews #Animals #Cartoon",
+ "source": "https://www.pbs.org/newshour/science/the-secret-to-turtle-hibernation-butt-breathing",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "bubbles"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This turtle can breathe with her BOTTOM!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug",
+    "act": "bubbles"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Is that really TRUE, Tina?"
+    },
+    {
+     "who": "animal",
+     "text": "Only in WINTER. Under the water."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Easy! I can do that TOO!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "shock"
+   },
+   "music": 0,
+   "hold": 0.6,
+   "fx": [
+    [
+     "splat",
+     "end",
+     0.15
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Leo, please DON'T!",
+     "say": "Leo, please do not!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "guilty"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I think I did it WRONG."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "angry"
+   },
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Now I cannot breathe at ALL."
+    }
+   ]
+  }
+ ]
+}

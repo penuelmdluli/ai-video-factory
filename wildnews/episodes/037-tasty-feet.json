@@ -1,0 +1,126 @@
+{
+ "id": "037-tasty-feet",
+ "kind": "butterfly",
+ "name": "Betty",
+ "place": "farm",
+ "voice": [
+  "af_jessica",
+  1.1,
+  1.25
+ ],
+ "tease": "Who tastes food with their feet?",
+ "caption": "Butterflies taste with their feet. They stand on a leaf to check if it is right for their eggs. What would you never want to taste with your feet? #WildNews #Animals #Cartoon",
+ "source": "https://www.floridamuseum.ufl.edu/exhibits/blog/butterfly-moment-how-do-they-taste/",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "A butterfly TASTES with her FEET!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "props": [
+    [
+     "leaf",
+     725,
+     1770,
+     1.5,
+     "front"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Betty, do you like this LEAF?"
+    },
+    {
+     "who": "animal",
+     "text": "Mmm! Fresh and GREEN!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Now stand on ME! I am SWEET!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "sus"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "splat",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I taste SOCKS and old CHEESE."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "angry",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Leo, when was your last BATH?"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "guilty"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "What YEAR is it?"
+    }
+   ]
+  }
+ ]
+}

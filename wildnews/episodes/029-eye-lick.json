@@ -1,0 +1,130 @@
+{
+ "id": "029-eye-lick",
+ "kind": "gecko",
+ "name": "Gus",
+ "place": "jungle",
+ "voice": [
+  "am_echo",
+  1.12,
+  1.1
+ ],
+ "tease": "Who licks their own eyes?",
+ "caption": "Most geckos have no eyelids, so they cannot blink. They clean their eyes with their tongue. How long can you go without blinking? #WildNews #Animals #Cartoon",
+ "source": "https://kids.rangerrick.org/articles/gecko-surprises/",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "lick"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This gecko LICKS his own EYES!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Why do you do THAT?"
+    },
+    {
+     "who": "animal",
+     "text": "No EYELIDS! I cannot blink."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "smug",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Look at me. First to blink LOSES!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "calm",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "music": 0,
+   "hold": 1.0,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Okay."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock",
+    "act": "red"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "My eyes! They BURN!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "smug"
+   },
+   "animal": {
+    "mood": "happy",
+    "act": "lick"
+   },
+   "music": 0,
+   "hold": 0.7,
+   "fx": [
+    [
+     "splat",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Leo, he can do this all YEAR."
+    },
+    {
+     "who": "animal",
+     "text": "Want me to LICK them?"
+    }
+   ]
+  }
+ ]
+}

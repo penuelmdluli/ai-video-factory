@@ -1,0 +1,130 @@
+{
+ "id": "035-stomach-out",
+ "kind": "starfish",
+ "name": "Stella",
+ "place": "beach",
+ "voice": [
+  "bf_emma",
+  1.1,
+  1.12
+ ],
+ "tease": "Who sends their stomach out to eat?",
+ "caption": "To eat, many sea stars push their stomach out through their mouth, and then pull it back in. What food can you never say no to? #WildNews #Animals #Cartoon",
+ "source": "https://askdruniverse.wsu.edu/2022/12/01/how-do-starfish-eat/",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "tummy"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "She eats with her stomach OUTSIDE!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug",
+    "act": "tummy"
+   },
+   "fx": [
+    [
+     "plop",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Stella, how does that WORK?"
+    },
+    {
+     "who": "animal",
+     "text": "It comes OUT of my mouth."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "happy"
+   },
+   "big": "TRUE!",
+   "bigAt": 1.2,
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I eat. Then I pull it back IN."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sus",
+    "hold": "shrimp",
+    "look": [
+     -0.8,
+     0.6
+    ]
+   },
+   "music": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Who is touching my SHRIMP?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "guilty",
+    "act": "tummy"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "splat",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Sorry. That's my STOMACH."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "angry"
+   },
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Well, it is VERY rude!"
+    }
+   ]
+  }
+ ]
+}

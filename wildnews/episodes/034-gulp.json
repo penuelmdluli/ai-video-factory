@@ -1,0 +1,143 @@
+{
+ "id": "034-gulp",
+ "kind": "frog",
+ "name": "Freddy",
+ "place": "jungle",
+ "voice": [
+  "am_adam",
+  1.05,
+  0.88
+ ],
+ "tease": "Who eats with their eyes?",
+ "caption": "When a frog swallows, its eyes sink into its head and help push the food down. What food could you swallow in one bite? #WildNews #Animals #Cartoon",
+ "source": "https://www.discovermagazine.com/frogs-use-their-eyes-to-push-food-down-while-swallowing-1818",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This frog SWALLOWS with his EYES!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Show us, Freddy!"
+    },
+    {
+     "who": "animal",
+     "text": "Okay! Watch my EYES."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "calm",
+    "act": "gulp"
+   },
+   "music": 0,
+   "hold": 1.0,
+   "fx": [
+    [
+     "plop",
+     "end",
+     0.05
+    ],
+    [
+     "plop",
+     "end",
+     0.6
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "GULP!",
+     "say": "Gulp!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "The eyes push the food DOWN!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sad"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I tried that with my SOUP."
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "sus"
+   },
+   "animal": {
+    "mood": "calm"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "And what HAPPENED?"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "guilty",
+    "act": "sleep"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I cannot see the CAMERA."
+    }
+   ]
+  }
+ ]
+}

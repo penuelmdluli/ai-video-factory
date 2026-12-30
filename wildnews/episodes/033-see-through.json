@@ -1,0 +1,126 @@
+{
+ "id": "033-see-through",
+ "kind": "polarbear",
+ "name": "Pete",
+ "place": "ice",
+ "voice": [
+  "am_onyx",
+  1.0,
+  0.9
+ ],
+ "tease": "Which white animal is not white?",
+ "caption": "A polar bear's hair is not white. It is see-through and hollow, and the skin under it is black. What colour did you think it was? #WildNews #Animals #Cartoon",
+ "source": "https://oceanconservancy.org/blog/2020/02/20/polar-bears-white-fur/",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This white bear is NOT white!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "big": "TRUE!",
+   "bigAt": 2.4,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "So what colour is your HAIR, Pete?"
+    },
+    {
+     "who": "animal",
+     "text": "No colour. It's SEE-THROUGH.",
+     "say": "No color. It is see through."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sus"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "See-through? So we can see..."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "shock",
+    "act": "shy"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "EVERYTHING?"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "shock",
+    "act": "shy"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Nobody LOOK at him!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "sad",
+    "act": "shy"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "I want some PANTS!"
+    }
+   ]
+  }
+ ]
+}

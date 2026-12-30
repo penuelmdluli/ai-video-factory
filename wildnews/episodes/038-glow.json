@@ -1,0 +1,131 @@
+{
+ "id": "038-glow",
+ "kind": "platypus",
+ "name": "Perry",
+ "place": "night",
+ "voice": [
+  "bm_george",
+  1.05,
+  1.0
+ ],
+ "tease": "Which animal can glow at night?",
+ "caption": "Under ultraviolet light, platypus fur glows blue-green. Scientists do not know why yet. What would you do if you could glow? #WildNews #Animals #Cartoon",
+ "source": "https://www.sciencenews.org/article/platypus-glow-blue-green-ultraviolet-light-fluorescent-fur",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "glow"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This platypus can GLOW!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "calm"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Leo, the special LIGHT, please!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "happy",
+    "act": "glow"
+   },
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Look at ME!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "happy",
+    "act": "arms",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "smug",
+    "act": "glow"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Blue and GREEN! It's a party!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "guilty"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Can you sleep at MY house?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "sus"
+   },
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Your house? WHY?"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "sad"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I am scared of the DARK."
+    }
+   ]
+  }
+ ]
+}
