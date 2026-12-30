@@ -161,13 +161,13 @@ def publish(video, caption, at=None):
 def wait_live(vid):
     """Facebook processes a reel after accepting it, and can still refuse it then."""
     status = {}
-    for _ in range(30):
+    for _ in range(8):
         status = call("GET", f"{GRAPH}/{vid}", params={"fields": "status"}).get("status", {})
         if status.get("video_status") == "ready" or status.get("publishing_phase", {}).get("status") == "complete":
             return True
         if status.get("video_status") == "error" or "error" in (status.get("processing_phase", {}).get("status"), status.get("publishing_phase", {}).get("status")):
             raise RuntimeError(f"Facebook refused the reel while processing it: {json.dumps(status)[:400]}")
-        time.sleep(10)
+        time.sleep(40)
     print("Still processing after 5 minutes:", json.dumps(status)[:300])
     return False
 

@@ -85,40 +85,5 @@
   "video": "2638098170024357",
   "next": "023-new-year",
   "scheduled": true
- },
- {
-  "id": "023-new-year",
-  "at": "2026-12-31T11:00:00+00:00",
-  "video": "2106979476636959",
-  "next": "024-the-log",
-  "scheduled": true
- },
- {
-  "id": "024-the-log",
-  "at": "2026-12-31T17:00:00+00:00",
-  "video": "1858303512098871",
-  "next": "025-january-match",
-  "scheduled": true
- },
- {
-  "id": "025-january-match",
-  "at": "2027-01-01T05:00:00+00:00",
-  "video": "1331448199166663",
-  "next": "015-the-group-chat",
-  "scheduled": true
- },
- {
-  "id": "015-the-group-chat",
-  "at": "2027-01-01T11:00:00+00:00",
-  "video": "1202597022512484",
-  "next": "016-stokvel",
-  "scheduled": true
- },
- {
-  "id": "016-stokvel",
-  "at": "2027-01-01T17:00:00+00:00",
-  "video": "29739030035716120",
-  "next": "017-haircut",
-  "scheduled": true
  }
 ]

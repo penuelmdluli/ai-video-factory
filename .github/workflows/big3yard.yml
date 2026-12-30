@@ -102,7 +102,7 @@ jobs:
           esac
       - name: Remember what was posted
         # Also after a failure: the reel may be up even if a later check failed.
-        if: always() && steps.plan.outputs.go == 'yes' && env.MODE != 'test'
+        if: always() && env.MODE != 'test'
         run: |
           [ -n "$(git status --porcelain posted.json aside.json)" ] || exit 0
           git config user.name "big3yard-autopilot"
