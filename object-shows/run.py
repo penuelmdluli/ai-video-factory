@@ -83,13 +83,17 @@ def already_up(show, caption):
 def wait_live(show, vid):
     """Facebook processes a reel after accepting it, and can still refuse it then."""
     status = {}
-    for _ in range(30):
-        status = studio.call(show, "status", video=vid).get("status", {})
+    for _ in range(8):  # few and slow: all our shows share one limit on calls to Facebook
+        time.sleep(40)
+        try:
+            status = studio.call(show, "status", video=vid).get("status", {})
+        except RuntimeError as e:  # the reel is already with Facebook, so the other slots must still get theirs
+            print(f"::warning::{show}: could not ask about {vid}: {e}")
+            return False
         if status.get("video_status") == "ready" or status.get("publishing_phase", {}).get("status") == "complete":
             return True
         if status.get("video_status") == "error" or "error" in (status.get("processing_phase", {}).get("status"), status.get("publishing_phase", {}).get("status")):
             raise RuntimeError(f"Facebook refused the reel while processing it: {json.dumps(status)[:400]}")
-        time.sleep(10)
     print("Still processing after 5 minutes:", json.dumps(status)[:300])
     return False
 
@@ -131,7 +135,11 @@ def main():
 def take_back(show, posted, state, now):
     """Take the reels back that Facebook has held for too long. Their episodes are free again, and are uploaded fresh later."""
     for p in [p for p in posted if dt.datetime.fromisoformat(p["at"]) - now > dt.timedelta(minutes=20)]:
-        studio.call(show, "takeback", video=p["video"])
+        try:
+            studio.call(show, "takeback", video=p["video"])
+        except RuntimeError as e:  # the limit on calls, usually. The reel stays where it is, and the free slots still get theirs.
+            print(f"::warning::{show}: could not take {p['id']} back: {e}")
+            return
         posted.remove(p)
         state.write_text(json.dumps(posted, indent=1) + "\n")
         print(f"::notice::{show}: took {p['id']} back")

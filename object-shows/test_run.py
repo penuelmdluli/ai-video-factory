@@ -74,7 +74,7 @@ class Post(unittest.TestCase):
             (show / "show.json").write_text('{"slots": [7, 13, 19]}')
             for n in ("001-a", "002-b"):
                 (show / "episodes" / f"{n}.json").write_text(json.dumps({"id": n, "caption": n}))
-            with mock.patch.object(run, "SHOWS", Path(d)), mock.patch.object(run.studio, "call", call), mock.patch.object(run.make, "make", make), \
+            with mock.patch.object(run, "SHOWS", Path(d)), mock.patch.object(run.studio, "call", call), mock.patch.object(run.make, "make", make), mock.patch.object(run.time, "sleep"), \
                     mock.patch("sys.argv", ["run.py", "phone", *(how or ["--now"])]):
                 err = None
                 try:

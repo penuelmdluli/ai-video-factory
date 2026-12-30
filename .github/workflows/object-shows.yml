@@ -63,7 +63,7 @@ jobs:
           else shows="[\"$SHOW\"]"; fi
           echo "shows=$shows" | tee -a "$GITHUB_OUTPUT"
       - name: Do the page keys work?
-        if: github.event_name != 'schedule'
+        if: github.event_name != 'schedule' && !contains(github.event.head_commit.message, '[post')
         run: python studio.py check $(python run.py --list | tr -d '[],"')
       - name: How are the newest reels doing?
         if: github.event_name == 'push' && contains(github.event.head_commit.message, '[views]')
