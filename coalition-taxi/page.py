@@ -50,6 +50,13 @@ def check():
     later = attempt("scheduled posts", "GET", f"{fb.GRAPH}/{fb.PAGE_ID}/scheduled_posts", params={"fields": "id,scheduled_publish_time", "limit": 50})
     if later is not None:
         note(f"{len(later.get('data', []))} posts already scheduled")
+    posted = HERE / "posted.json"
+    for p in json.loads(posted.read_text()) if posted.exists() else []:
+        try:
+            got = fb.call("GET", f"{fb.GRAPH}/{p['video']}", params={"fields": "views,published,status"})
+            print(f"{p['id']} {p['at']}: views {got.get('views')} published {got.get('published')} {json.dumps(got.get('status', {}).get('publishing_phase'))}")
+        except RuntimeError as e:
+            print(f"{p['id']} {p['at']}: {e}")
 
 
 def reels():
