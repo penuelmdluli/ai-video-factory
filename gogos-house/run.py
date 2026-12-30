@@ -25,7 +25,7 @@ NEW_DAY = 4  # UTC. GitHub can be hours late, so a run after midnight still make
 EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
 REPEAT_AFTER = dt.timedelta(days=45)
-AHEAD = dt.timedelta(hours=4)  # was 6 days until 30 Dec 2026: reels handed over 2 days or more ahead got 3 to 10 views, direct ones about 230. Being tested.
+AHEAD = dt.timedelta(hours=14)  # Never days: reels Facebook held for 41 hours or more got 0 to 6 views, the others about 230 (tested 30 Dec 2026).
 NOTICE = dt.timedelta(minutes=30)  # Facebook wants 10 minutes, and the reel has to be made first
 GRAPH = "https://graph.facebook.com/v24.0"
 PAGE_ID = os.environ.get("FB_PAGE_ID", "100919755007786")
@@ -145,9 +145,9 @@ def check_key():
 
 
 def already_up(caption):
-    reels = call("GET", f"{GRAPH}/{PAGE_ID}/video_reels", params={"fields": "id,description", "limit": 15}).get("data", [])
+    reels = call("GET", f"{GRAPH}/{PAGE_ID}/video_reels", params={"fields": "id,description,published", "limit": 50}).get("data", [])
     words = lambda s: "".join(s.split()).lower()  # someone posting by hand may change the spacing
-    return next((r["id"] for r in reels if words(r.get("description", "")) == words(caption)), None)
+    return next((r["id"] for r in reels if r.get("published", True) and words(r.get("description", "")) == words(caption)), None)
 
 
 def publish(video, caption, at=None):
