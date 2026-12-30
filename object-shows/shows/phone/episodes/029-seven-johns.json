@@ -1,0 +1,138 @@
+{
+ "id": "029-seven-johns",
+ "set": "chat",
+ "tease": "There are SEVEN Johns",
+ "caption": "John Car. John Tall. John Do Not Answer. What is the strangest name saved in your phone? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "Who is John DO NOT ANSWER?"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "calm"
+    ],
+    [
+     "storage",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "There are SEVEN Johns."
+    },
+    {
+     "who": "storage",
+     "text": "John Car. John Tall. John WHY."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "shock"
+    ],
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll just call John."
+    },
+    {
+     "who": "auto",
+     "text": "WHICH one?"
+    }
+   ],
+   "fx": [
+    [
+     "scratch",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He picked John DO NOT ANSWER."
+    }
+   ],
+   "music": 0.2,
+   "fx": [
+    [
+     "buzz",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "shock"
+    ],
+    [
+     "storage",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "And? What HAPPENED?"
+    },
+    {
+     "who": "storage",
+     "text": "John did not ANSWER."
+    }
+   ],
+   "hold": 0.8,
+   "music": 0,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

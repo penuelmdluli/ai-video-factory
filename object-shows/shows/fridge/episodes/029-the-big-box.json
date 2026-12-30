@@ -1,0 +1,137 @@
+{
+ "id": "029-the-big-box",
+ "set": "shelf",
+ "tease": "What is that giant BOX?",
+ "caption": "One slice of pizza. One very big box. What takes up the most space in your fridge? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "What is that giant BOX?"
+    }
+   ],
+   "light": 0.6,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock",
+     "panic"
+    ],
+    [
+     "milk",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "It's coming in SIDEWAYS!"
+    },
+    {
+     "who": "cake",
+     "text": "Mind my CHERRIES!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "scratch",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "chilli",
+     "angry"
+    ],
+    [
+     "egg",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "How many slices are IN there?"
+    },
+    {
+     "who": "chilli",
+     "text": "ONE."
+    }
+   ],
+   "hold": 0.3,
+   "music": 0.2
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "One slice. And it has a PALACE."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "sad"
+    ],
+    [
+     "chilli",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "This fridge is FULL."
+    },
+    {
+     "who": "chilli",
+     "text": "It's full of BOX."
+    }
+   ],
+   "light": 0.7,
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "030-the-shoe",
+ "set": "home",
+ "tease": "The cable works at ONE angle",
+ "caption": "Left a bit. Up a bit. Now nobody breathe. Do you own a cable like this? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "happy",
+     "jump",
+     {
+      "level": 0.02
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "I'm CHARGING!"
+    }
+   ],
+   "props": [
+    [
+     "plug",
+     300,
+     1500,
+     1.1
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "shock",
+     "",
+     {
+      "level": 0.02
+     }
+    ],
+    [
+     "data",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Wait. No. I'm NOT."
+    },
+    {
+     "who": "data",
+     "text": "Push the cable LEFT."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "happy",
+     "",
+     {
+      "level": 0.02
+     }
+    ],
+    [
+     "data",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Nobody MOVE."
+    },
+    {
+     "who": "data",
+     "text": "He put a SHOE on it."
+    }
+   ],
+   "music": 0.2
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "happy",
+     "shiver",
+     {
+      "level": 0.03
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Two percent! THREE percent!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "sad",
+     "faint",
+     {
+      "level": 0
+     }
+    ],
+    [
+     "data",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Achoo!"
+    },
+    {
+     "who": "data",
+     "text": "There goes the SHOE."
+    }
+   ],
+   "shake": 1,
+   "hold": 0.8,
+   "fx": [
+    [
+     "boom",
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

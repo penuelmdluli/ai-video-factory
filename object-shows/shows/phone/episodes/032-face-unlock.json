@@ -1,0 +1,134 @@
+{
+ "id": "032-face-unlock",
+ "set": "settings",
+ "tease": "The phone does not know him",
+ "caption": "Six in the morning, and even the phone does not know him. Does your phone know your morning face? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "Who are YOU?"
+    }
+   ],
+   "fx": [
+    [
+     "buzz",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "sus"
+    ],
+    [
+     "battery",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "It's ME. Open the phone."
+    },
+    {
+     "who": "update",
+     "text": "Face not FOUND."
+    }
+   ],
+   "fx": [
+    [
+     "buzz",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "calm"
+    ],
+    [
+     "battery",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "He just woke UP."
+    },
+    {
+     "who": "update",
+     "text": "I think it's a POTATO."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "What if I SMILE?"
+    },
+    {
+     "who": "update",
+     "text": "Please STOP doing that."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "happy"
+    ],
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "He washed his face! WELCOME!"
+    },
+    {
+     "who": "battery",
+     "text": "So THAT is what he looks like."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

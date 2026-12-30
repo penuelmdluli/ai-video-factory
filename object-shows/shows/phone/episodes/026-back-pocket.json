@@ -1,0 +1,145 @@
+{
+ "id": "026-back-pocket",
+ "set": "home",
+ "tease": "He is going to SIT DOWN",
+ "caption": "There is one place you never put your phone. Which pocket do you keep yours in? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "We're in the BACK pocket."
+    }
+   ],
+   "dark": 0.35,
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "sus"
+    ],
+    [
+     "data",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Nobody PANIC."
+    },
+    {
+     "who": "data",
+     "text": "He's looking for a CHAIR!"
+    }
+   ],
+   "dark": 0.35
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "shock",
+     "panic"
+    ],
+    [
+     "data",
+     "shock",
+     "panic"
+    ],
+    [
+     "storage",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He's sitting DOWN! HOLD ON!"
+    }
+   ],
+   "shake": 1,
+   "dark": 0.5,
+   "fx": [
+    [
+     "spring",
+     "start",
+     0
+    ],
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "I heard a CRACK."
+    }
+   ],
+   "dark": 0.5,
+   "music": 0,
+   "hold": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "sad"
+    ],
+    [
+     "storage",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Why is my phone BENT?"
+    },
+    {
+     "who": "storage",
+     "text": "Ask your TROUSERS."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

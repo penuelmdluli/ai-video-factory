@@ -1,0 +1,151 @@
+{
+ "id": "030-date-night",
+ "set": "shelf",
+ "tease": "He is COOKING for a date",
+ "caption": "He tried. That is what matters. What is the worst thing you ever cooked? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "cake",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "He has a DATE tonight!"
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ],
+    [
+     "avo",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Tonight, I will COOK."
+    },
+    {
+     "who": "avo",
+     "text": "He has never COOKED."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "panic"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "That is not SALT! It's SUGAR!"
+    },
+    {
+     "who": "egg",
+     "text": "Should we TELL him?"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "He took NINE of my cousins."
+    }
+   ],
+   "music": 0.2,
+   "hold": 0.3,
+   "fx": [
+    [
+     "growl",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "smug",
+     "hips"
+    ],
+    [
+     "chilli",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "So... do you like PIZZA?"
+    },
+    {
+     "who": "cake",
+     "text": "LOVE always wins."
+    }
+   ],
+   "hold": 0.7,
+   "props": [
+    [
+     "heart",
+     540,
+     1050,
+     1.5,
+     "back",
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

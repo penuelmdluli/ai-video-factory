@@ -39,9 +39,16 @@ class Due(unittest.TestCase):
     def test_free_slots(self):
         now = at("2027-01-05T10:45:00")  # 12:45, too close to 13:00
         want = lambda posted: [f"{h:%d %H}" for h in run.free(posted, now, [7, 13, 19])]
-        every = want([])
-        self.assertEqual((every[:3], every[-1], len(every)), (["05 19", "06 07", "06 13"], "10 07", 14))
-        self.assertEqual(want([rec("a", "2027-01-05T17:00:00"), rec("b", "2027-01-06T11:00:00")])[:2], ["06 07", "06 19"])
+        self.assertEqual(want([]), ["05 19", "06 07"])
+        self.assertEqual(want([rec("a", "2027-01-05T17:00:00")]), ["06 07"])
+
+    def test_take_back_leaves_what_is_out(self):
+        posted = [rec("a", "2027-01-05T05:00:00"), rec("b", "2027-01-05T17:00:00")]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(run.studio, "call") as call:
+            state = Path(d) / "posted.json"
+            run.take_back("phone", posted, state, at("2027-01-05T10:45:00"))
+            self.assertEqual([p["id"] for p in json.loads(state.read_text())], ["a"])
+        call.assert_called_once_with("phone", "takeback", video="1")
 
 
 class Post(unittest.TestCase):

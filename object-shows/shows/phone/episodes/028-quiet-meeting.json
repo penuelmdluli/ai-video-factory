@@ -1,0 +1,147 @@
+{
+ "id": "028-quiet-meeting",
+ "set": "home",
+ "tease": "The phone was not on SILENT",
+ "caption": "The quietest room, the loudest phone. When did your phone ring at the worst time? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "This is a very QUIET meeting."
+    }
+   ],
+   "music": 0,
+   "hold": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "shock"
+    ],
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "Somebody is CALLING!"
+    },
+    {
+     "who": "battery",
+     "text": "Are we on SILENT?"
+    }
+   ],
+   "music": 0
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "happy",
+     "jump"
+    ],
+    [
+     "battery",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "LA LA LA! DANCE! DANCE!"
+    },
+    {
+     "who": "battery",
+     "text": "STOP! STOP!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ],
+    [
+     "ting",
+     "start",
+     0.25
+    ],
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "They are ALL looking."
+    }
+   ],
+   "music": 0,
+   "hold": 0.5,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "smug"
+    ],
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "That's not MY phone."
+    },
+    {
+     "who": "alarm",
+     "text": "It says MAMA is calling."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

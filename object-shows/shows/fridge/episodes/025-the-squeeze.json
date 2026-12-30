@@ -1,0 +1,142 @@
+{
+ "id": "025-the-squeeze",
+ "set": "drawer",
+ "tease": "Avo is tired of SQUEEZING",
+ "caption": "Squeeze. Not ready. Squeeze. Not ready. How do you check an avocado? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "angry",
+     "hips"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "Who SQUEEZED me?"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "angry"
+    ],
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "That's the sixth time TODAY."
+    },
+    {
+     "who": "avo",
+     "text": "I have FINGERPRINTS on me!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "milk",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Hmm. Not READY."
+    },
+    {
+     "who": "avo",
+     "text": "HEY! That's my FACE!"
+    }
+   ],
+   "light": 0.7,
+   "fx": [
+    [
+     "plop",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "avo",
+     "sad",
+     "",
+     {
+      "brown": 1
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "I'm not ripe. I'm BRUISED."
+    }
+   ],
+   "music": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sus",
+     "",
+     {
+      "brown": 1
+     }
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "It's SOFT! It's READY!"
+    },
+    {
+     "who": "avo",
+     "text": "I just can't WIN."
+    }
+   ],
+   "light": 0.7,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 name: Object shows autopilot
 
 # Inside My Phone, Fridge Life and The Family IT Guy: three reels a day each, at the South African hours in their show.json.
-# Every run fills the free slots of the next five days, and Facebook publishes the reels by itself. So nothing is late when
+# Every run fills the free slots of the next 20 hours, and Facebook publishes the reels by itself. So nothing is late when
 # GitHub drops scheduled runs, which it does (on 27 December 2026 it dropped the whole day).
 #
 # iVideo Studio keeps the page keys and only answers this file on the main branch. Renaming the file stops the posting.
@@ -9,7 +9,7 @@ on:
   schedule:
     - cron: '23 3-20 * * *'
   # A change is tested here and posts nothing, unless the commit message says [post now] (the next episode of every show),
-  # [post due] (fill the coming days)
+  # [post due] (fill the coming slots; with [take back] it first takes back the reels that Facebook still holds)
   # or [brand] (the pictures and text of the pages).
   push:
     branches: [main]
@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'due = fill the coming days, now = post the next one, test = make a video and post nothing'
+        description: 'due = fill the coming slots, now = post the next one, test = make a video and post nothing'
         type: choice
         options: [due, now, test]
         default: due
@@ -55,9 +55,10 @@ jobs:
         id: plan
         env:
           SHOW: ${{ inputs.show || 'all' }}
+          TAKE_BACK: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[take back]') }}
         run: |
           pip install -q requests
-          if [ "$MODE" = due ]; then shows=$(python run.py --due)
+          if [ "$MODE" = due ] && [ "$TAKE_BACK" != true ]; then shows=$(python run.py --due)
           elif [ "$SHOW" = all ]; then shows=$(python run.py --list)
           else shows="[\"$SHOW\"]"; fi
           echo "shows=$shows" | tee -a "$GITHUB_OUTPUT"
@@ -120,12 +121,13 @@ jobs:
       - name: Make the reel and post it
         env:
           SHOW: ${{ matrix.show }}
+          TAKE_BACK: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[take back]') && '--take-back' || '' }}
         run: |
           export VOICE_MODELS=~/models
           case "$MODE" in
             test) python check.py && python -m unittest && python run.py $SHOW --dry-run ;;
             now) python run.py $SHOW --now ;;
-            *) python run.py $SHOW ;;
+            *) python run.py $SHOW $TAKE_BACK ;;
           esac
       - name: Remember what was posted
         # Also after a failure: the reel may be up even if a later check failed.

@@ -1,0 +1,136 @@
+{
+ "id": "027-forty-minutes",
+ "set": "home",
+ "tease": "Forty minutes in the BATHROOM",
+ "caption": "Two minutes, he said. Do you take your phone to the bathroom? Be honest. #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "Why are we in the BATHROOM?"
+    }
+   ],
+   "fx": [
+    [
+     "plop",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "shock"
+    ],
+    [
+     "data",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "This is my BUSIEST hour."
+    },
+    {
+     "who": "alarm",
+     "text": "It's been FORTY minutes!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "sad"
+    ],
+    [
+     "data",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I can't feel my LEGS."
+    },
+    {
+     "who": "battery",
+     "text": "We finished the INTERNET."
+    }
+   ],
+   "music": 0.4
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "Somebody is KNOCKING."
+    }
+   ],
+   "music": 0,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ],
+    [
+     "knock",
+     "start",
+     0.35
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "happy"
+    ],
+    [
+     "alarm",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Almost DONE!"
+    },
+    {
+     "who": "alarm",
+     "text": "He said that at SEVEN."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

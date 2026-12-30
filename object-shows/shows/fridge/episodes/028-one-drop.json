@@ -1,0 +1,136 @@
+{
+ "id": "028-one-drop",
+ "set": "door",
+ "tease": "There is ONE drop of milk",
+ "caption": "One drop. Back in the fridge. Who does this in your house? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "sad",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "I'm almost EMPTY."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "sus"
+    ],
+    [
+     "milk",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "How much is LEFT?"
+    },
+    {
+     "who": "milk",
+     "text": "One DROP."
+    }
+   ],
+   "hold": 0.2,
+   "fx": [
+    [
+     "plop",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll leave some for the OTHERS."
+    },
+    {
+     "who": "egg",
+     "text": "One drop? For WHO?"
+    }
+   ],
+   "light": 0.7
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "angry"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "He put me BACK! For ONE drop!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "guilty"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Who finished the MILK?"
+    },
+    {
+     "who": "tub",
+     "text": "NOBODY. There is still a drop."
+    }
+   ],
+   "light": 0.7,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

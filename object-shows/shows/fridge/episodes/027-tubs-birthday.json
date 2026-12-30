@@ -1,0 +1,143 @@
+{
+ "id": "027-tubs-birthday",
+ "set": "shelf",
+ "tease": "It is Uncle Tub's BIRTHDAY",
+ "caption": "Nobody knows how many candles. What is the oldest thing in your kitchen? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "Today is Uncle Tub's BIRTHDAY!"
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "sus"
+    ],
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "How old are you NOW?"
+    },
+    {
+     "who": "tub",
+     "text": "I stopped counting at SOUP."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ],
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "Oh! You brought CAKE!"
+    },
+    {
+     "who": "cake",
+     "text": "I'm a GUEST! I'm a GUEST!"
+    }
+   ],
+   "fx": [
+    [
+     "scratch",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "My wish? A LID that fits."
+    }
+   ],
+   "music": 0.3,
+   "props": [
+    [
+     "heart",
+     850,
+     1130,
+     1.2,
+     "back",
+     0.2
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "tub",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "What is THIS?"
+    },
+    {
+     "who": "tub",
+     "text": "He REMEMBERED me!"
+    }
+   ],
+   "light": 0.8,
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

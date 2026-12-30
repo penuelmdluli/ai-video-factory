@@ -1,8 +1,8 @@
 """Fill the coming days of one show. Run: python run.py phone   (see .github/workflows/object-shows.yml)
 
 Each show has three slots a day, South African time, in its show.json. A run hands Facebook one reel for every free slot of the
-next days, and Facebook publishes them by itself at the right time. So the page keeps going when GitHub's timer does not start
-(on 27 December 2026 it did not start all day). A slot that was missed today is made up at once.
+next 20 hours, and Facebook publishes them by itself at the right time. So the page keeps going when GitHub's timer does not
+start for hours, which happens. A slot that was missed today is made up at once.
 """
 import argparse
 import datetime as dt
@@ -20,7 +20,7 @@ SAST = dt.timezone(dt.timedelta(hours=2))
 EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
 REPEAT_AFTER = dt.timedelta(days=45)
-AHEAD = dt.timedelta(days=5)
+AHEAD = dt.timedelta(hours=20)  # reels that Facebook held for about two days got no views (30 December 2026)
 NOTICE = dt.timedelta(minutes=30)  # Facebook wants 10 minutes, and the reel has to be made first
 
 
@@ -42,7 +42,7 @@ def due(posted, now, slots):
 
 
 def free(posted, now, slots):
-    """The slots of the next days that have no reel yet."""
+    """The coming slots that have no reel yet."""
     times = [dt.datetime.fromisoformat(p["at"]) for p in posted]
     first = now.astimezone(SAST).replace(minute=0, second=0, microsecond=0)
     hours = [first + dt.timedelta(hours=h) for h in range(1, AHEAD // dt.timedelta(hours=1) + 1)]
@@ -98,6 +98,7 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("show", nargs="?", help="phone, fridge or family")
     a.add_argument("--now", action="store_true", help="post even if no slot is due")
+    a.add_argument("--take-back", action="store_true", help="first take back every reel that Facebook is still holding")
     a.add_argument("--dry-run", action="store_true", help="make the reel, post nothing")
     a.add_argument("--due", action="store_true", help="only list the shows that have a reel to post or to schedule, as JSON")
     a.add_argument("--list", action="store_true", help="only list the shows that are not paused, as JSON")
@@ -112,6 +113,8 @@ def main():
         print(json.dumps([show for show in active() if o.list or wants(show)]))
         return
     show = o.show
+    if o.take_back:
+        take_back(show, history(show), state(show), now)
     if o.now or o.dry_run or due(history(show), now, slots(show)):
         if not one(show, history(show), state(show), o):
             sys.exit(f"No episode could be made. Add new files to object-shows/shows/{show}/episodes.")
@@ -123,6 +126,15 @@ def main():
         if not one(show, history(show), state(show), o, at):
             print(f"::warning::{show}: no new episode for {at:%a %d %b %H:%M} and later")
             break
+
+
+def take_back(show, posted, state, now):
+    """Take the reels back that Facebook has held for too long. Their episodes are free again, and are uploaded fresh later."""
+    for p in [p for p in posted if dt.datetime.fromisoformat(p["at"]) - now > dt.timedelta(minutes=20)]:
+        studio.call(show, "takeback", video=p["video"])
+        posted.remove(p)
+        state.write_text(json.dumps(posted, indent=1) + "\n")
+        print(f"::notice::{show}: took {p['id']} back")
 
 
 def one(show, posted, state, o, at=None):

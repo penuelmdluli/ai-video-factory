@@ -1,0 +1,142 @@
+{
+ "id": "033-you-have-won",
+ "set": "home",
+ "tease": "He WON a million",
+ "caption": "Nobody gives you a million for your PIN. Has a fake prize ever called you? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "He WON a million!"
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "happy"
+    ],
+    [
+     "update",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "Did he enter a COMPETITION?"
+    },
+    {
+     "who": "data",
+     "text": "No! That's the BEST part!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "storage",
+     "shock",
+     "panic"
+    ],
+    [
+     "data",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "They only want my PIN number."
+    },
+    {
+     "who": "storage",
+     "text": "It's a TRICK! Stop him!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "smug",
+     "",
+     {
+      "level": 0.01
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "I can fix this. GOODBYE."
+    }
+   ],
+   "music": 0,
+   "hold": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "sad",
+     "faint",
+     {
+      "level": 0
+     }
+    ],
+    [
+     "data",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "My phone switched OFF!"
+    },
+    {
+     "who": "data",
+     "text": "Battery, you're a HERO."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "031-little-cousin",
+ "set": "home",
+ "tease": "They gave us to the CHILD",
+ "caption": "Five quiet minutes cost two tractors. What did a child do to your phone? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "They gave us to the CHILD!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "sad"
+    ],
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "His hands are STICKY."
+    },
+    {
+     "who": "battery",
+     "text": "Please let it be JAM."
+    }
+   ],
+   "fx": [
+    [
+     "splat",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "shock"
+    ],
+    [
+     "auto",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "He is buying a TRACTOR!"
+    },
+    {
+     "who": "auto",
+     "text": "With WHOSE money?"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "He put me in his MOUTH!"
+    }
+   ],
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "plop",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "storage",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Look how QUIET he is."
+    },
+    {
+     "who": "storage",
+     "text": "There are TWO tractors now."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

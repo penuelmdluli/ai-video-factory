@@ -1,0 +1,138 @@
+{
+ "id": "032-door-open",
+ "set": "door",
+ "tease": "Somebody left the door OPEN",
+ "caption": "Beep. Beep. Beep. Who leaves the fridge open in your house? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "The door is still OPEN."
+    }
+   ],
+   "light": 0.6,
+   "music": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "milk",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "Somebody SAY something!"
+    },
+    {
+     "who": "milk",
+     "text": "BEEP! BEEP! BEEP!"
+    }
+   ],
+   "light": 0.5,
+   "fx": [
+    [
+     "buzz",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "chilli",
+     "happy",
+     "jump"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "It's SUMMER in here!"
+    },
+    {
+     "who": "egg",
+     "text": "I think I'm HATCHING."
+    }
+   ],
+   "light": 0.4
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "I can see the TELEVISION!"
+    }
+   ],
+   "light": 0.5,
+   "hold": 0.2,
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "sad"
+    ],
+    [
+     "avo",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Who left this OPEN?"
+    },
+    {
+     "who": "egg",
+     "text": "Wait! It's the last EPISODE!"
+    }
+   ],
+   "dark": 0.4,
+   "hold": 0.7,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

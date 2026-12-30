@@ -1,0 +1,130 @@
+{
+ "id": "025-in-the-sink",
+ "set": "home",
+ "tease": "The phone falls in the SINK",
+ "caption": "The rice trick. Everybody knows it, nobody is sure. Has your phone ever gone for a swim? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "We fell in the SINK!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "splat",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic"
+    ],
+    [
+     "storage",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "I can't SWIM!"
+    },
+    {
+     "who": "storage",
+     "text": "I have NINE THOUSAND photos!"
+    }
+   ],
+   "shake": 1
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "update",
+     "sus"
+    ],
+    [
+     "battery",
+     "sad",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Quick! Put it in RICE!"
+    },
+    {
+     "who": "update",
+     "text": "Rice? We're not DINNER."
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "It's warm in here. And CRUNCHY."
+    }
+   ],
+   "music": 0.3,
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "smug"
+    ],
+    [
+     "data",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Mama, who cooked my RICE?"
+    },
+    {
+     "who": "data",
+     "text": "We are being SERVED."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

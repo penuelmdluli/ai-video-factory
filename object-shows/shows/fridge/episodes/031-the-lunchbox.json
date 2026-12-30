@@ -1,0 +1,139 @@
+{
+ "id": "031-the-lunchbox",
+ "set": "shelf",
+ "tease": "They are packing LUNCH",
+ "caption": "Nobody sits next to the boiled egg. What was always in your lunchbox? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "He's packing the LUNCHBOX!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "sad"
+    ],
+    [
+     "avo",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "It's HOT in that box!"
+    },
+    {
+     "who": "avo",
+     "text": "I'll be MUD by ten."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "sus"
+    ],
+    [
+     "tub",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "Take ME! I want to see the WORLD!"
+    },
+    {
+     "who": "boss",
+     "text": "Not THAT one."
+    }
+   ],
+   "light": 0.7
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "Nobody sits next to the EGG."
+    }
+   ],
+   "music": 0.2,
+   "hold": 0.3,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "happy"
+    ],
+    [
+     "avo",
+     "sad",
+     "faint",
+     {
+      "brown": 1
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "He didn't eat his LUNCH!"
+    },
+    {
+     "who": "egg",
+     "text": "I saw the whole SCHOOL."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

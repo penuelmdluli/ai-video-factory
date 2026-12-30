@@ -1,0 +1,136 @@
+{
+ "id": "026-the-eye",
+ "set": "door",
+ "tease": "He did not WASH his hands",
+ "caption": "Everyone makes this mistake once. Have you ever cut a chilli and then touched your eye? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "He didn't WASH his hands."
+    }
+   ],
+   "music": 0.2,
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "chilli",
+     "guilty"
+    ],
+    [
+     "milk",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "What is he going to TOUCH?"
+    },
+    {
+     "who": "chilli",
+     "text": "His EYE."
+    }
+   ],
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "chilli",
+     "shock",
+     "panic"
+    ],
+    [
+     "milk",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "OUCH! My EYE!"
+    },
+    {
+     "who": "chilli",
+     "text": "I'm SORRY!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "boom",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "I'm milk. I'm not a DOCTOR."
+    }
+   ],
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "chilli",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "MILK! I need MILK!"
+    },
+    {
+     "who": "milk",
+     "text": "Here we go AGAIN."
+    }
+   ],
+   "light": 0.8,
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

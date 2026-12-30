@@ -1,0 +1,142 @@
+{
+ "id": "033-straight-line",
+ "set": "shelf",
+ "tease": "He is only LOOKING at the cake",
+ "caption": "He was only making the edge straight. How do you steal cake without being caught? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "cake",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "He's looking at me AGAIN."
+    }
+   ],
+   "light": 0.6,
+   "music": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "smug",
+     "hips"
+    ],
+    [
+     "avo",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'm only LOOKING."
+    },
+    {
+     "who": "cake",
+     "text": "They all say THAT."
+    }
+   ],
+   "light": 0.5
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll just make it STRAIGHT."
+    },
+    {
+     "who": "egg",
+     "text": "It was ALREADY straight!"
+    }
+   ],
+   "light": 0.5,
+   "fx": [
+    [
+     "bite",
+     0,
+     0.2
+    ],
+    [
+     "bite",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "cake",
+     "shock",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "Now the OTHER side is crooked."
+    }
+   ],
+   "fx": [
+    [
+     "bite",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "sad"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Who ate all this CAKE?"
+    },
+    {
+     "who": "tub",
+     "text": "But look how STRAIGHT it is."
+    }
+   ],
+   "light": 0.7,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}
