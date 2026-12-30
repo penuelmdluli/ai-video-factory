@@ -74,8 +74,7 @@
   "id": "013-referee",
   "at": "2026-12-30T17:00:00+00:00",
   "video": "1512526707751868",
-  "next": "024-the-log",
-  "scheduled": true
+  "next": "024-the-log"
  },
  {
   "id": "024-the-log",
@@ -89,6 +88,13 @@
   "at": "2026-12-31T11:00:00+00:00",
   "video": "1499724979000568",
   "next": "025-january-match",
+  "scheduled": true
+ },
+ {
+  "id": "025-january-match",
+  "at": "2026-12-31T17:00:00+00:00",
+  "video": "1657943448797860",
+  "next": "014-diet",
   "scheduled": true
  }
 ]
