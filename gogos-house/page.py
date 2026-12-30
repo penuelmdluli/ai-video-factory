@@ -138,3 +138,4 @@ if __name__ == "__main__":
         sys.exit("::error::This page keeps its own name and pictures. Nothing was changed.")
     open_page(which)
     {"check": check, "backup": backup, "brand": brand, "cover": cover, "stats": stats, "move": move, "post": post}[action](*rest)
+# moves 2026-12-30T12:59
