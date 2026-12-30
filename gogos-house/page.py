@@ -99,11 +99,10 @@ def stats():
             print("has comments")
     feed = attempt("posts", "GET", f"{fb.GRAPH}/{fb.PAGE_ID}/posts", params={"fields": "created_time,application{name},status_type", "limit": 15}) or {}
     note("posts: " + "; ".join(f"{p['created_time'][5:16]} {p.get('application', {}).get('name')}" for p in feed.get("data", [])))
-    vid = "1150381028004042"
-    for metric in ("post_video_view_time_by_country_id", "blue_reels_play_count", "post_impressions_unique", "post_video_avg_time_watched", "fb_reels_total_plays"):
-        got = attempt(metric, "GET", f"{fb.GRAPH}/{vid}/video_insights", params={"metric": metric})
-        if got:
-            note(f"{metric}: " + json.dumps([v.get("values") for v in got.get("data", [])])[:600])
+    for r in [r for r in reels if r.get("published")][:14]:
+        got = fb.call("GET", f"{fb.GRAPH}/{r['id']}", params={"fields": "status,video_insights.metric(fb_reels_total_plays,blue_reels_play_count,post_impressions_unique,post_video_avg_time_watched)"})
+        nums = {m["name"]: m["values"][0]["value"] for m in got.get("video_insights", {}).get("data", []) if m.get("values")}
+        note(f"{r['id']} {nums} {json.dumps(got.get('status', {}).get('publishing_phase'))}")
 
 
 def post(episode):
@@ -124,5 +123,3 @@ if __name__ == "__main__":
         sys.exit("::error::This page keeps its own name and pictures. Nothing was changed.")
     open_page(which)
     {"check": check, "backup": backup, "brand": brand, "cover": cover, "stats": stats, "post": post}[action](*rest)
-
-
