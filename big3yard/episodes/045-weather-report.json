@@ -1,0 +1,78 @@
+{
+ "id": "045-weather-report",
+ "caption": "What is the worst weather you ever watched a match in? 🌧️⚽ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Zinzi reads the weather. It is bad.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Weather! Heavy goals over Naturena!",
+     "say": "Weather! Heavy goals over Natoo-rehna!",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "pir"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "And tomorrow? Any sunshine?",
+     "mood": "think"
+    },
+    {
+     "who": "pir",
+     "text": "A small chance. Three percent.",
+     "mood": "smug",
+     "react": {
+      "chf": "sad"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "vuvuzela",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Three percent! We are BACK!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "props": {
+    "sun": "cash"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "In Pretoria it is raining MONEY!",
+     "mood": "brag"
+    },
+    {
+     "who": "pir",
+     "text": "That is your roof leaking, Bra Cash.",
+     "mood": "laugh",
+     "react": {
+      "sun": "shock",
+      "chf": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

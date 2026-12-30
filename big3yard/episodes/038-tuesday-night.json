@@ -1,0 +1,86 @@
+{
+ "id": "038-tuesday-night",
+ "caption": "Sundowns against Pirates at Loftus on Tuesday. Who wins, and by how much? 🔥 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Tuesday night. Loftus. Nobody sleeps.",
+ "from": "2027-01-03",
+ "expires": "2027-01-04",
+ "source": "Sundowns v Pirates, Loftus, Tuesday 5 January 2027, 19:30: https://www.afrik-foot.com/en-za/psl-table-2026-calendar-year-sundowns-pirates-chiefs and https://southafricafacts.co.za/sa-soccer-fixtures/",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "vuvuzela",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "TUESDAY! I am coming to your house!",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Wipe your feet. Loftus is CLEAN!",
+     "mood": "angry"
+    },
+    {
+     "who": "pir",
+     "text": "I am only there to collect three points.",
+     "mood": "smug",
+     "react": {
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I will sit in the middle. For peace.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Malume, you brought TWO shirts!",
+     "mood": "shock"
+    },
+    {
+     "who": "chf",
+     "text": "One for each half!",
+     "mood": "laugh",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "stadium",
+   "stamp": "SHIRTS: SOLD OUT",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I sold both shirts. At half time."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "049-the-gift",
+ "caption": "What is the worst football gift anyone gave you? 🎁😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Bra Cash gives Malume a gift.",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "chf"
+   ],
+   "place": "villa",
+   "props": {
+    "sun": "cash"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Malume, I bought you a gift!",
+     "mood": "brag"
+    },
+    {
+     "who": "chf",
+     "text": "Is it heavy? Is it GOLD?",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "It is... a calendar.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "villa",
+   "props": {
+    "chf": "list"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "So you can count the YEARS!",
+     "mood": "laugh",
+     "react": {
+      "chf": "angry",
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "sun"
+   ],
+   "place": "villa",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I also got you a gift, my boy.",
+     "mood": "smug"
+    },
+    {
+     "who": "sun",
+     "text": "A MIRROR?!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "So somebody can clap for you!",
+     "mood": "laugh"
+    }
+   ]
+  }
+ ]
+}

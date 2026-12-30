@@ -1,0 +1,89 @@
+{
+ "id": "044-restaurant",
+ "caption": "Match day food: kota, pap and wors, or something fancy? 🍔 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Bra Cash takes them to a fancy place.",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "villa",
+   "props": {
+    "sun": "cash"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Order anything! Bra Cash is paying!",
+     "mood": "brag"
+    },
+    {
+     "who": "chf",
+     "text": "One gravy. And three spoons.",
+     "mood": "smug",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "The menu has no prices...",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "villa",
+   "props": {
+    "pir": "list"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "If you ask, you cannot afford it!",
+     "mood": "smug"
+    },
+    {
+     "who": "pir",
+     "text": "The waiter is asking YOU, Bra Cash.",
+     "mood": "point",
+     "react": {
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "My card is... on loan. To another club.",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "villa",
+   "stamp": "BILL: UNPAID",
+   "lines": [
+    {
+     "who": "don",
+     "text": "They are washing dishes. Until March."
+    }
+   ]
+  }
+ ]
+}

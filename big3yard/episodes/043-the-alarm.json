@@ -1,0 +1,77 @@
+{
+ "id": "043-the-alarm",
+ "caption": "Early kick-off or night match: which one do you enjoy more? ⏰ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Who switched off Malume's alarm?",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Who switched off my alarm?!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "It has been ringing since 2015!",
+     "say": "It has been ringing since twenty fifteen!",
+     "mood": "laugh"
+    },
+    {
+     "who": "chf",
+     "text": "I pressed snooze. One time!",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I pay a man to wake up for me.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "He woke up a Pirates fan!",
+     "mood": "laugh",
+     "react": {
+      "sun": "shock",
+      "chf": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "SNOOZE: FOREVER",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Shhh. The donkey is sleeping."
+    }
+   ]
+  }
+ ]
+}

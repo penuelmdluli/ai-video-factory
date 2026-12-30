@@ -1,0 +1,73 @@
+{
+ "id": "048-fortune-teller",
+ "caption": "Predict it: which of the big three wins a trophy first in 2027? 🔮 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "VAR looks into the future.",
+ "shots": [
+  {
+   "scene": "var",
+   "place": "braai",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I see the future. Ask."
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "braai",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Will I win EVERYTHING?",
+     "mood": "brag"
+    },
+    {
+     "who": "pir",
+     "text": "Will he ever stop talking?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "braai",
+   "lines": [
+    {
+     "who": "don",
+     "text": "No. And no."
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "And me? Tell me the truth!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "braai",
+   "stamp": "FUTURE: LATE",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I see gold. I see black."
+    },
+    {
+     "who": "don",
+     "text": "It is a taxi. You missed it."
+    }
+   ]
+  }
+ ]
+}

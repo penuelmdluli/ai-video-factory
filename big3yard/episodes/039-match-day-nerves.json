@@ -1,0 +1,75 @@
+{
+ "id": "039-match-day-nerves",
+ "caption": "It is match day: Sundowns v Pirates tonight. Who will be man of the match? ⚡ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Match day. Zinzi cannot eat.",
+ "from": "2027-01-05",
+ "expires": "2027-01-05",
+ "source": "Sundowns v Pirates, Loftus, Tuesday 5 January 2027, 19:30: https://www.afrik-foot.com/en-za/psl-table-2026-calendar-year-sundowns-pirates-chiefs and https://southafricafacts.co.za/sa-soccer-fixtures/",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "I am NOT nervous!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Zinzi, you put salt in your tea.",
+     "mood": "laugh"
+    },
+    {
+     "who": "pir",
+     "text": "And you are wearing two left shoes!",
+     "mood": "point",
+     "react": {
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "No match for me. I slept like a BABY!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, babies cry all night.",
+     "mood": "smug"
+    },
+    {
+     "who": "chf",
+     "text": "Exactly.",
+     "mood": "cry",
+     "react": {
+      "sun": "laugh",
+      "pir": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}

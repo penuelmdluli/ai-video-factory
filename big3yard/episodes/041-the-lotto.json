@@ -1,0 +1,85 @@
+{
+ "id": "041-the-lotto",
+ "caption": "You win the lotto. Which player do you buy for your club? 💸⚽ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume wins the lotto. Almost.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I WON! I won the lotto!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "props": {
+    "chf": "list"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "How much? HOW MUCH?!",
+     "mood": "shock"
+    },
+    {
+     "who": "chf",
+     "text": "Three numbers. That is forty rand!",
+     "mood": "brag",
+     "react": {
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Buy a striker with it!",
+     "mood": "laugh"
+    },
+    {
+     "who": "chf",
+     "text": "I did. He wants forty five.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I will lend you the five. At interest!",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "steal": "cash",
+   "lines": [
+    {
+     "who": "all",
+     "text": "VAR! That is our STRIKER money!",
+     "mood": "shock"
+    }
+   ]
+  }
+ ]
+}

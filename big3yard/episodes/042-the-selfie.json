@@ -1,0 +1,86 @@
+{
+ "id": "042-the-selfie",
+ "caption": "Who takes the longest to pose for a photo in your group? 🤳😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "One selfie. Three problems.",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "villa",
+   "props": {
+    "pir": "phone"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Everybody say: CHAMPIONS!",
+     "mood": "sing"
+    },
+    {
+     "who": "chf",
+     "text": "I cannot say that word.",
+     "mood": "sad",
+     "react": {
+      "sun": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "villa",
+   "props": {
+    "pir": "phone"
+   },
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Take it from my rich side.",
+     "mood": "brag"
+    },
+    {
+     "who": "pir",
+     "text": "Which side is that?",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Both sides!",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "My horns are cut off! Again!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "villa",
+   "stamp": "ONLY VAR IN FOCUS",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Best photo of my life."
+    }
+   ]
+  }
+ ]
+}

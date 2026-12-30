@@ -1,0 +1,79 @@
+{
+ "id": "047-hide-and-seek",
+ "caption": "Where do you hide when your team loses the derby? 🙈😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume hides after the match.",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Where is Malume?",
+     "mood": "think"
+    },
+    {
+     "who": "sun",
+     "text": "He lost. So he is hiding.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I am a curtain. Curtains cannot talk.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Curtains also do not have HORNS!",
+     "mood": "laugh",
+     "react": {
+      "chf": "shock",
+      "sun": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Then tell people I moved to Cape Town!",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "FOUND",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I found him in one second."
+    },
+    {
+     "who": "don",
+     "text": "The league has not found him since."
+    }
+   ]
+  }
+ ]
+}

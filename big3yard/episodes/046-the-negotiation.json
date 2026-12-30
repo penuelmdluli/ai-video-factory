@@ -1,0 +1,86 @@
+{
+ "id": "046-the-negotiation",
+ "caption": "Which position must your club strengthen first in January? ✍️ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume signs a new striker. Very new.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I have signed a new STRIKER!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "stadium",
+   "props": {
+    "chf": "list"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "How old is he, Malume?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "He has experience. He knew my father.",
+     "mood": "smug",
+     "react": {
+      "pir": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I sign ten players before breakfast!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "And nine of them carry the water!",
+     "mood": "laugh",
+     "react": {
+      "sun": "angry"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "stadium",
+   "stamp": "DEAL: DONE",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I signed too. For the carrots."
+    }
+   ]
+  }
+ ]
+}

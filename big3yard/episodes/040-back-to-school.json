@@ -1,0 +1,87 @@
+{
+ "id": "040-back-to-school",
+ "caption": "What did your teacher say about your football dreams? 🎒😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume goes back to school.",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "props": {
+    "pir": "list"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, what is ten minus ten?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "Our trophy plan!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "prop": "list",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "That was a MATHS question!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Teacher! My answer is eight!",
+     "mood": "point"
+    },
+    {
+     "who": "pir",
+     "text": "The question was your NAME, Bra Cash.",
+     "mood": "smug",
+     "react": {
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I copied from him. Is it wrong?",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "REPORT: SHAME",
+   "lines": [
+    {
+     "who": "don",
+     "text": "All of you repeat the year."
+    }
+   ]
+  }
+ ]
+}
