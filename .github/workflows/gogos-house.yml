@@ -36,6 +36,7 @@ jobs:
           case "$MSG" in *"[backup]"*) python page.py "$page" backup ;; esac
           case "$MSG" in *"[brand]"*) python page.py "$page" brand ;; esac
           case "$MSG" in *"[stats]"*) python page.py "$page" stats ;; esac
+          case "$MSG" in *"[postpone one]"*) python page.py "$page" postpone 029-one-two-three-four ;; *"[postpone all]"*) python page.py "$page" postpone ;; esac
           case "$MSG" in *"[cover]"*) python page.py "$page" cover ;; esac
           ep=$(printf %s "$MSG" | grep -oE '\[post episode-[0-9]+\]' | head -1 | grep -oE 'episode-[0-9]+' || true)
           if [ -n "$ep" ]; then python page.py "$page" post "$ep"; fi

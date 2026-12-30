@@ -105,6 +105,23 @@ def stats():
         note(f"{r['id']} {nums} {json.dumps(got.get('status', {}).get('publishing_phase'))}")
 
 
+def postpone(only=None):
+    """Move the reels in held.json, which Facebook has not published yet, to the end of January. Nothing is deleted."""
+    import datetime as dt
+    for n, p in enumerate(json.loads((HERE / "held.json").read_text())):
+        if only and p["id"] != only:
+            continue
+        url, fields = f"{fb.GRAPH}/{p['video']}", {"fields": "published,scheduled_publish_time,status"}
+        was = attempt(f"{p['id']} before", "GET", url, params=fields)
+        if not was or was.get("published") is not False:
+            note(f"{p['id']}: left alone, published={was and was.get('published')}")
+            continue
+        when = dt.datetime(2027, 1, 24, 6, tzinfo=dt.timezone.utc) + dt.timedelta(hours=n)
+        attempt(f"{p['id']} move", "POST", url, data={"scheduled_publish_time": int(when.timestamp()), "published": "false"})
+        now = attempt(f"{p['id']} after", "GET", url, params=fields) or {}
+        note(f"{p['id']}: was {was.get('scheduled_publish_time')} now {now.get('scheduled_publish_time')} published={now.get('published')}")
+
+
 def post(episode):
     caption = (HERE / episode / "caption.txt").read_text(encoding="utf-8").strip()
     vid = fb.already_up(caption)
@@ -122,4 +139,4 @@ if __name__ == "__main__":
     if action in ("brand", "cover") and not PAGES[which]["brand"]:
         sys.exit("::error::This page keeps its own name and pictures. Nothing was changed.")
     open_page(which)
-    {"check": check, "backup": backup, "brand": brand, "cover": cover, "stats": stats, "post": post}[action](*rest)
+    {"check": check, "backup": backup, "brand": brand, "cover": cover, "stats": stats, "postpone": postpone, "post": post}[action](*rest)
