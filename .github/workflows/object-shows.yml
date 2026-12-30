@@ -66,7 +66,7 @@ jobs:
         run: python studio.py check $(python run.py --list | tr -d '[],"')
       - name: How are the newest reels doing?
         if: github.event_name == 'push' && contains(github.event.head_commit.message, '[views]')
-        run: for show in $(python run.py --list | tr -d '[],"'); do python studio.py latest $show > views.txt; echo "::notice::$(sed 's/^::notice:://' views.txt | head -c 3500 | sed ':a;N;$!ba;s/\n/%0A/g')"; done
+        run: for show in $(python run.py --list | tr -d '[],"'); do python studio.py latest $show > views.txt; echo "::notice::$(sed 's/^::notice:://' views.txt | head -c 12000 | sed ':a;N;$!ba;s/\n/%0A/g')"; done
       - name: Put the shows' pictures and text on the pages
         if: github.event_name == 'push' && contains(github.event.head_commit.message, '[brand]')
         run: |

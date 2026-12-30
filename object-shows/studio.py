@@ -41,6 +41,8 @@ if __name__ == "__main__":
                 talk = {r["id"]: r["comments"]["summary"]["total_count"] for r in call(page, "comments").get("data", []) if "comments" in r}
                 for r in call(page, "latest").get("data", []):
                     print(f"::notice::{page} {r['created_time'][:16]} {r.get('views', '?')} views, {talk.get(r['id'], '?')} comments {r['id']}: {' '.join(r.get('description', '').split())[:60]}")
+                    if not r.get("views"):
+                        print(f"::notice::{page} {r['id']} status: " + str(call(page, "status", video=r["id"]).get("status")))
                 continue
             me = call(page, "check")
             print(f"::notice::{page}: the key works for {me['name']} ({me['followers_count']} followers)")
