@@ -2,7 +2,7 @@
 
 Most followers are in the US, so the slots are 12:00, 18:00 and 23:00 UTC: 7am, 1pm and 6pm in New York,
 14:00, 20:00 and 01:00 in South Africa. A run hands Facebook one reel for every free slot of the
-next days, and Facebook publishes them by itself, because GitHub's timer can stay silent for a whole day. posted.json lists them
+next hours (AHEAD), and Facebook publishes them by itself, because GitHub's timer can stay silent for a whole day. posted.json lists them
 all, future ones too, so no episode goes out twice. A slot that was missed is made up at once.
 """
 import argparse
@@ -25,7 +25,7 @@ NEW_DAY = 4  # UTC. GitHub can be hours late, so a run after midnight still make
 EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
 REPEAT_AFTER = dt.timedelta(days=45)
-AHEAD = dt.timedelta(days=6)
+AHEAD = dt.timedelta(hours=4)  # was 6 days until 30 Dec 2026: reels handed over 2 days or more ahead got 3 to 10 views, direct ones about 230. Being tested.
 NOTICE = dt.timedelta(minutes=30)  # Facebook wants 10 minutes, and the reel has to be made first
 GRAPH = "https://graph.facebook.com/v24.0"
 PAGE_ID = os.environ.get("FB_PAGE_ID", "100919755007786")

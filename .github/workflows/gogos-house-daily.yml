@@ -3,7 +3,7 @@ name: Gogo's House, three reels a day
 # Posts at about 12:00, 18:00 and 23:00 UTC (7am, 1pm and 6pm in New York). GitHub often starts scheduled runs hours late or
 # drops them, so there are many chances. Don't start this after another show's run: two shows that wait for
 # each other start each other for ever. A run also hands Facebook the reels of the
-# next 6 days, so the page keeps going when this timer stays silent.
+# next hours (AHEAD in run.py), so the page keeps going when this timer stays silent.
 on:
   schedule:
     - cron: '43,58 11,17,22 * * *'
