@@ -12,15 +12,18 @@ at = lambda s: dt.datetime.fromisoformat(s + "+00:00")
 
 
 class Slots(unittest.TestCase):
-    def slots(self, now, posted=(), n=4):
+    def slots(self, now, posted=()):
         found = autopilot.free_slots([{"at": p + "+00:00"} for p in posted], at(now))
-        return [f"{next(found):%d %H}" for _ in range(n)]
+        return [f"{s:%d %H}" for s in found]
 
     def test_next_slots_in_south_african_time(self):
-        self.assertEqual(self.slots("2026-12-27T11:55:00", ["2026-12-27T11:50:00"]), ["27 19", "28 07", "28 13", "28 19"])
+        self.assertEqual(self.slots("2026-12-27T11:55:00", ["2026-12-27T11:50:00"]), ["27 19"])
+
+    def test_evening_run_covers_the_morning(self):
+        self.assertEqual(self.slots("2026-12-27T16:20:00"), ["27 19", "28 07"])
 
     def test_taken_and_too_close_are_passed_over(self):
-        self.assertEqual(self.slots("2026-12-27T16:45:00", ["2026-12-28T05:00:00"]), ["28 13", "28 19", "29 07", "29 13"])
+        self.assertEqual(self.slots("2026-12-27T16:45:00", ["2026-12-28T05:00:00"]), [])
 
 
 class Autopilot(unittest.TestCase):
@@ -39,6 +42,7 @@ class Autopilot(unittest.TestCase):
 
             with mock.patch.multiple(autopilot, HERE=here, STATE=here / "posted.json", build=build,
                                      schedule=mock.Mock(return_value="55"), accepted=lambda v: "ok"), \
+                 mock.patch.object(autopilot, "AHEAD", dt.timedelta(hours=48)), \
                  mock.patch.object(autopilot.page, "open_page"), \
                  mock.patch.multiple(autopilot.fb, due=lambda *a: due, already_up=lambda c: up,
                                      publish=mock.Mock(return_value="99"), wait_live=mock.Mock(side_effect=wait, return_value=True)):
@@ -70,6 +74,15 @@ class Autopilot(unittest.TestCase):
 
     def test_recorded_even_if_processing_fails(self):
         self.assertEqual(self.go([("003-a", {})], wait=RuntimeError("no")), (["about 003-a"], [], ["003-a"]))
+
+    def test_take_back_leaves_published_reels_alone(self):
+        later = (NOW + dt.timedelta(hours=5)).isoformat()
+        posted = [{"id": "1", "at": NOW.isoformat(), "video": "a"}, {"id": "2", "at": later, "video": "b"}, {"id": "3", "at": later, "video": "c"}]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(autopilot, "STATE", Path(d) / "p.json"), \
+             mock.patch.object(autopilot.fb, "call", side_effect=lambda m, url, **k: {"published": url.endswith("b")}) as call:
+            autopilot.take_back(posted, NOW)
+        self.assertEqual([p["id"] for p in posted], ["1", "2"])
+        self.assertEqual([c.args[1][-1] for c in call.call_args_list if c.args[0] == "DELETE"], ["c"])
 
 
 if __name__ == "__main__":

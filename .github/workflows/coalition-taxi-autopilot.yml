@@ -2,11 +2,11 @@ name: The Coalition Taxi autopilot
 
 # Hands approved episodes to Facebook, which publishes them at 07:00, 13:00 and 19:00 South African time. Approved means:
 # the script is in coalition-taxi/episodes. With nothing approved, nothing is posted. A push with [post due] in the
-# message does it at once, and [post now] also posts the next episode immediately. GitHub's own timer often starts hours late or
-# not at all, so it is only a backup.
+# message does it at once, and [post now] also posts the next episode immediately. GitHub starts only a few of
+# the timed runs, so each run also covers the next 14 hours. [take back] first takes back the reels Facebook still holds.
 on:
-  schedule:  # only a backup
-    - cron: '12 3-19 * * *'
+  schedule:
+    - cron: '12,42 * * * *'
   # Any other push here is a test: it checks the scripts and makes sample.json, and posts nothing.
   push:
     branches: [main]
@@ -36,6 +36,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Take back the reels that Facebook still holds
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[take back]')
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN_MOTIVATION }}
+        run: pip install -q requests && python autopilot.py --take-back
       - name: Is an episode due?
         id: plan
         run: |
@@ -84,7 +89,7 @@ jobs:
           if [ "$MODE" = now ]; then python autopilot.py --now; else python autopilot.py; fi
       - name: Remember what was posted
         # Also after a failure: the reel may be up even if a later check failed.
-        if: always() && steps.plan.outputs.go == 'yes' && env.MODE != 'test'
+        if: always() && env.MODE != 'test'
         run: |
           [ -n "$(git status --porcelain posted.json)" ] || exit 0
           git config user.name "coalition-taxi-autopilot"
