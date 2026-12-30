@@ -62,28 +62,33 @@
   "id": "011-one-point",
   "at": "2026-12-30T05:00:00+00:00",
   "video": "2428414541278533",
-  "next": "012-shotgun",
-  "scheduled": true
+  "next": "012-shotgun"
  },
  {
   "id": "012-shotgun",
   "at": "2026-12-30T11:00:00+00:00",
   "video": "30046355555048011",
-  "next": "013-referee",
-  "scheduled": true
+  "next": "013-referee"
  },
  {
   "id": "013-referee",
   "at": "2026-12-30T17:00:00+00:00",
-  "video": "1048405997632026",
-  "next": "014-diet",
+  "video": "1512526707751868",
+  "next": "024-the-log",
   "scheduled": true
  },
  {
-  "id": "014-diet",
+  "id": "024-the-log",
   "at": "2026-12-31T05:00:00+00:00",
-  "video": "2638098170024357",
+  "video": "1188346243610042",
   "next": "023-new-year",
+  "scheduled": true
+ },
+ {
+  "id": "023-new-year",
+  "at": "2026-12-31T11:00:00+00:00",
+  "video": "1499724979000568",
+  "next": "025-january-match",
   "scheduled": true
  }
 ]
