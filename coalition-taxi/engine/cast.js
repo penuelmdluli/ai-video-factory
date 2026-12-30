@@ -78,7 +78,7 @@ function inCab(w,x,t,md,look,L,R){G(x,1245,.85,0,()=>chest(w));let n=says(w,t),o
 const screenP=P('M150 880 Q540 846 930 880 L980 1262 Q540 1298 100 1262Z');
 function brickStack(x){for(let r=0;r<4;r++)for(let i=0;i<2;i++)cel(P(`M${x-74+i*74+(r%2?8:-4)} ${1672-r*36} h70 v34 h-70z`),['#c4593b','#b34a30','#d06a48'][(r+i)%3],{lw:6,d:6})}
 function chicken(x,y,t){G(x,y,.8,0,()=>{ln('M-10 0 V26 M12 0 V26',7,'#f0a020');cel(P('M-60 -50 Q-50 0 0 4 Q50 0 48 -50 Q44 -96 62 -104 Q40 -134 16 -104 Q6 -60 -20 -58 Q-50 -90 -60 -50Z'),'#fff',{d:9});G(36,-108,1,sin(t*8)*.12,()=>{cel(P('M-14 -16 q0 -22 12 -12 q8 -18 14 0 q14 -6 8 14z'),'#e02b2b',{lw:5,d:0});cel(P('M22 -2 L48 8 L22 16Z'),'#ffb400',{lw:5,d:0});c.fillStyle=OUT;c.fill(ell(8,0,6,7))})})}
-let CREW=null,HIDE='',BOARD='JOBURG';const FACE={};
+let CREW=null,HIDE='',BOARD='JOBURG',HEN=false;const FACE={};
 function wheelAt(t){let a=sin(t*5.2)*.5+sin(t*8.3)*.18;return a}
 function rim(a,R=104){return[540+cos(a)*R,1200+sin(a)*R*.86]}
 function cab(t,mode){let a=mode!='shock'&&mode!='stare'&&mode!='blame'?wheelAt(t):0,md={anc:'angry',act:'angry',eff:'angry'},lk={anc:[.8,.1],act:[0,.1],eff:[-.8,.1]},x=[285,540,795];
@@ -92,9 +92,9 @@ function cab(t,mode){let a=mode!='shock'&&mode!='stare'&&mode!='blame'?wheelAt(t
   let h1=mode=='blame'?{anc:[null,[430,1070,'point',0]],act:[null,[668,1070,'point',0]],eff:[[652,1130,'point',PI],null]}:{anc:[[...rim(PI+.25+a)],[...rim(PI-.5+a)]],act:[[...rim(-PI/2-.5+a)],[...rim(-PI/2+.5+a)]],eff:[[...rim(.5+a)],[...rim(-.25+a)]]};
   const drawW=()=>{let p=ell(540,1200,104,90);ln(p,40);ln(p,22,'#23232b');for(const q of[0,2.1,4.2]){let e=rim(q+a+PI/2,96);let s=new Path2D();s.moveTo(540,1200);s.lineTo(...e);ln(s,30);ln(s,14,'#3a3a46')}cel(ell(540,1200,32,29),'#ffd24a',{lw:7,d:6})};
   let j=mode=='fight'||mode=='auto'?sin(t*5.2)*10:0;
-  inCab('act',540+j,t,md.act,lk.act,null,null);drawW();
+  HEN?G(535+j,1165,2.4,0,()=>chicken(0,0,t)):inCab('act',540+j,t,md.act,lk.act,null,null);drawW();
   if(HIDE!='anc')inCab('anc',285+j,t,md.anc,lk.anc,...h1.anc);if(HIDE!='eff')inCab('eff',795+j,t,md.eff,lk.eff,...h1.eff);
-  for(const[s,q]of[[-1,h1.act[0]],[1,h1.act[1]]])if(q){let r=limb([540+j+s*84,1118],[q[0],q[1]],s*12,32,SKN.act,{t:.5,col:kit.act,trim:'#fff'});hand(q[0],q[1],q[3]??r,q[2]||'fist',SKN.act,s,.68)}
+  for(const[s,q]of[[-1,h1.act[0]],[1,h1.act[1]]])if(q&&!HEN){let r=limb([540+j+s*84,1118],[q[0],q[1]],s*12,32,SKN.act,{t:.5,col:kit.act,trim:'#fff'});hand(q[0],q[1],q[3]??r,q[2]||'fist',SKN.act,s,.68)}
   c.fillStyle='rgba(255,255,255,.13)';c.fill(P('M230 840 L360 840 L230 1310 L90 1310Z'));c.fill(P('M400 840 L440 840 L310 1310 L270 1310Z'))})}
 function taxi(t,mode){let j=(mode=='fight'||mode=='auto')?sin(t*23)*2.5:0;c.save();c.translate(0,j);
  c.fillStyle='rgba(30,10,20,.4)';c.fill(ell(540,1708,520,46));

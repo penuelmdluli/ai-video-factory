@@ -9,7 +9,7 @@ PARTIES = {"anc", "act", "eff", "da", "ffp", "mk", "pa", "ifp"}
 MOODS = {"calm", "brag", "point", "angry", "shock", "laugh", "sad", "smug", "think"}
 PROPS = {"bucket", "phone", "candle", "cash", "list", "mic", "shovel", "scissors", "megaphone", "plate", "umbrella", "key", "calculator", "wallet", "cone"}
 PLACES = {"street", "home", "hall", "spaza", "rank"}
-ICONS = {"seat", "water", "pipe", "pothole", "money", "cash", "bulb", "vote", "taxi", "chairs", "clock"}
+ICONS = {"seat", "water", "pipe", "pothole", "money", "cash", "bulb", "vote", "taxi", "chairs", "clock", "truck", "list"}
 
 
 def problems(ep, name):
