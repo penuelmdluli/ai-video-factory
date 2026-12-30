@@ -135,6 +135,18 @@ class Post(unittest.TestCase):
         self.assertIn("refused", str(err))
 
 
+class Limit(unittest.TestCase):
+    def test_waits_out_the_call_limit(self):
+        full, other = RuntimeError("no (400): Application request limit reached [code 4]"), RuntimeError("no [code 100]")
+        with mock.patch.object(run.time, "sleep") as nap, mock.patch.object(run, "WAITS", [1, 1]):
+            with mock.patch.object(run, "call_once", side_effect=[full, full, {"id": 1}]):
+                self.assertEqual(run.call("GET", "x"), {"id": 1})
+            self.assertEqual(nap.call_count, 2)
+            for err in (full, other):  # the patience is used up, or it is another problem
+                with mock.patch.object(run, "call_once", side_effect=err), self.assertRaises(RuntimeError):
+                    run.call("GET", "x")
+
+
 class Bank(unittest.TestCase):
     def test_dates_and_repeats(self):
         with tempfile.TemporaryDirectory() as d:

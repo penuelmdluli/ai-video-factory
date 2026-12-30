@@ -52,7 +52,7 @@ jobs:
         run: |
           pip install -q requests
           [ -n "$FB_PAGE_TOKEN" ] && HAS_KEY=true || HAS_KEY=false
-          if $HAS_KEY; then python run.py --check-key; else echo "::warning::The secret FB_PAGE_TOKEN_TECH_NEWS is missing, so nothing can be posted."; fi
+          if $HAS_KEY; then [ "$MODE" != test ] || python run.py --check-key; else echo "::warning::The secret FB_PAGE_TOKEN_TECH_NEWS is missing, so nothing can be posted."; fi
           if [ "$MODE" = test ]; then go=yes
           elif ! $HAS_KEY; then go=no
           elif [ "$MODE" = now ]; then go=yes

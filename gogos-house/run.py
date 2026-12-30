@@ -74,8 +74,26 @@ def after_this(path, posted, now):
     return rest[0] if rest else None
 
 
-def call(method, url, **kw):
-    """One Facebook call. The key travels in a header, and never reaches the log."""
+LIMIT = (4, 17, 32, 613)  # Facebook's codes for "too many calls". All the shows share one app and its limit.
+WAITS = [300] * 6  # seconds between tries, half an hour in one run; after that the next run tries again
+
+
+def call(method, url, patient=True, **kw):
+    """One Facebook call, tried again when Facebook refuses it for its call limit."""
+    while True:
+        try:
+            return call_once(method, url, **kw)
+        except RuntimeError as e:
+            if not (patient and WAITS and any(f"[code {c}]" in str(e) for c in LIMIT)):
+                raise
+            print("::notice::Facebook's call limit is reached. Trying again in 5 minutes.")
+            time.sleep(WAITS.pop())
+            if hasattr(kw.get("data"), "seek"):
+                kw["data"].seek(0)
+
+
+def call_once(method, url, **kw):
+    """The key travels in a header, and never reaches the log."""
     headers = {"Authorization": f"OAuth {os.environ['FB_PAGE_TOKEN'].strip()}", **kw.pop("headers", {})}
     r = requests.request(method, url, headers=headers, timeout=300, **kw)
     try:
@@ -112,6 +130,7 @@ def days_left():
 
 def check_key():
     """Read-only. The result shows on the run's page, without the key."""
+    WAITS.clear()  # only a check: it does not wait for the call limit
     try:
         use_page_key()
         left = days_left()
@@ -168,7 +187,7 @@ def lost(posted, now):
         missing = []
         for p in gone:
             try:
-                call("GET", f"{GRAPH}/{p['video']}", params={"fields": "status"})
+                call("GET", f"{GRAPH}/{p['video']}", patient=False, params={"fields": "status"})
             except RuntimeError as e:
                 if "does not exist" in str(e):
                     missing.append(p)
