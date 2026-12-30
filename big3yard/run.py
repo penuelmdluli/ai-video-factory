@@ -86,7 +86,7 @@ def after_this(path, posted, now):
     return (rest[0] if rest else None), when
 
 
-def call(method, url, **kw):
+def call(method, url, tries=6, **kw):
     """One Facebook call. The key travels in a header, and never reaches the log."""
     headers = {"Authorization": f"OAuth {os.environ['FB_PAGE_TOKEN'].strip()}", **kw.pop("headers", {})}
     r = requests.request(method, url, headers=headers, timeout=300, **kw)
@@ -96,6 +96,9 @@ def call(method, url, **kw):
         body = {}
     if not r.ok or "error" in body:
         err = body.get("error", {})
+        if err.get("code") == 4 and tries and isinstance(kw.get("data", {}), dict):
+            time.sleep(120)  # all the shows share one app, and its hourly limit is used up; a file being sent can't be sent again
+            return call(method, url, tries=tries - 1, **kw)
         raise RuntimeError(f"Facebook said no ({r.status_code}): {err.get('message', 'no reason given')} [code {err.get('code')}]")
     return body
 
