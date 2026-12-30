@@ -17,6 +17,9 @@ def main():
     if page_key:
         print(f"::add-mask::{page_key}")
         run.os.environ["FB_PAGE_TOKEN"] = page_key
+    stats = run.call("GET", f"{run.GRAPH}/{run.PAGE_ID}/video_reels", params={"fields": "id,views,created_time,description", "limit": 25}).get("data", [])
+    for r in stats:
+        print("VIEWS", r["id"], r.get("created_time", "")[:16], r.get("views"), " ".join((r.get("description") or "").split())[:50])
     found, total = [], 0
     for reel in [p for p in json.loads(run.STATE.read_text()) if run.dt.datetime.fromisoformat(p["at"]) <= run.dt.datetime.now(run.dt.timezone.utc)][-12:]:
         got = run.call("GET", f"{run.GRAPH}/{reel['video']}/comments",
