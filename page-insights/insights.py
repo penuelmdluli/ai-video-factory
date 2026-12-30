@@ -68,9 +68,9 @@ def reel_numbers(r):
     r["ins"] = {x["name"]: x["values"][0]["value"] for x in d}
 
 
-SHOWS = ("1108507522260821", "1686751229585710", "1523929296345546", "1470837131389245")  # the cartoon reels
+SHOWS = ("1686751229585710", "1523929296345546", "1470837131389245", "1029724096352195", "1558055136192248", "1404807048284777", "4686485975005669")  # the cartoon reels
 out["comments"] = {r: pages(f"comments {r}", f"{r}/comments", 50, 200, fields="id,message,created_time,like_count,permalink_url,from{name}") for r in SHOWS}
-out["show_reels"] = {r: {**get(f"reel {r}", r, fields="description,created_time,views,length,likes.summary(true)"), "ins": get(f"ins {r}", f"{r}/video_insights").get("data")} for r in SHOWS}
+out["show_reels"] = {r: {**get(f"reel {r}", r, fields="description,created_time,views,length,published,status,privacy,is_crossposting_eligible,permalink_url"), "ins": get(f"ins {r}", f"{r}/video_insights").get("data")} for r in SHOWS}
 
 with ThreadPoolExecutor(8) as pool:
     list(pool.map(post_numbers, out["posts"][:150]))
