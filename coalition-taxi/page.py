@@ -51,7 +51,7 @@ def check():
     if later is not None:
         note(f"{len(later.get('data', []))} posts already scheduled")
     posted = HERE / "posted.json"
-    for p in json.loads(posted.read_text()) if posted.exists() else []:
+    for p in json.loads(posted.read_text())[-6:] if posted.exists() else []:  # few calls: all shows share one limit
         try:
             got = fb.call("GET", f"{fb.GRAPH}/{p['video']}", params={"fields": "views,published,status"})
             print(f"{p['id']} {p['at']}: views {got.get('views')} published {got.get('published')} {json.dumps(got.get('status', {}).get('publishing_phase'))}")
