@@ -131,9 +131,10 @@
  {
   "id": "019-seat-belt",
   "at": "2027-01-01T16:00:00+00:00",
-  "video": "4770186649878092",
+  "video": "1503417858435261",
   "planned": true,
-  "next": "020-fingerprints"
+  "next": "020-fingerprints",
+  "handed": "2026-12-31T18:44:56+00:00"
  },
  {
   "id": "020-fingerprints",
