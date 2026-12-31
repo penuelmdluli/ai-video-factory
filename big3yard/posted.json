@@ -92,8 +92,7 @@
   "id": "025-january-match",
   "at": "2026-12-31T17:00:00+00:00",
   "video": "1657943448797860",
-  "next": "014-diet",
-  "scheduled": true
+  "next": "014-diet"
  },
  {
   "id": "014-diet",
@@ -107,6 +106,13 @@
   "at": "2027-01-01T11:00:00+00:00",
   "video": "2213086495985882",
   "next": "016-stokvel",
+  "scheduled": true
+ },
+ {
+  "id": "016-stokvel",
+  "at": "2027-01-01T17:00:00+00:00",
+  "video": "2277277629835606",
+  "next": "017-haircut",
   "scheduled": true
  }
 ]
