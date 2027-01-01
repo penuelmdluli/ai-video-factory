@@ -99,6 +99,11 @@ function card(s,t,k,d){burst(t,'#7a3fb0','#8a4fc4',540,900);title(s.text.toUpper
 // The closing shot: Junior names the next episode
 function next(s,t,k,d){burst(t,'#0e9f98','#17b3ab',540,900);title("GOGO'S HOUSE",540,190,170,'#ffd21f',pop(k*1.5+.1),-.03);G(300,1700,1,0,()=>{shadow(0,10,190);gogo(0,0,1.18,t,{face:face('gogo',t,'smug',[.5,.5]),L:{p:[-150,-250]},R:{p:[170,-480],b:46,r:-1.3,item(){spoon(170,-542,1,.12)}}})});G(790,1700,1,0,()=>{shadow(0,10,190);vusi(0,0,1.16,t,{face:face('vusi',t,'happy',[-.5,.5]),K:{sauce:1},L:{p:[-150,-250]},R:{p:[160,-480],b:46,r:-1.3,item(){drum(160,-536,.9,.1,1)}}})});
  jun(540,2130,1.15,t,{face:face('jun',t,'happy',[0,-.1]),L:{p:[-190,-470+sin(t*12)*14],k:'open',r:-1.9,b:-30},R:{p:[190,-470-sin(t*12)*14],k:'open',r:-1.2,b:30}});say(t,540,560,()=>[540,860])}
+// The headline of the first seconds: a question that only the end of the story answers. It is there from the first frame, which is also the cover.
+function hook(t){if(!TL.hook||t>3.2)return;let w=TL.hook.toUpperCase().split(' '),rows=[w.join(' ')],n=w.length;if(rows[0].length>15){let best=1e9;for(let i=1;i<n;i++){let a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),m=Math.max(a.length,b.length);if(m<best){best=m;rows=[a,b]}}}
+ c.font='118px Bangers';let wide=Math.max(...rows.map(r=>c.measureText(r).width)),fs=Math.min(118,118*900/wide),hw=wide*fs/118/2+44,hh=rows.length*fs*.56+22,z=t>3?(3.2-t)/.2:1;
+ G(540,1400,z*(1+.03*sin(t*9)*(t<1)),-.035,()=>{cel(rr(-hw,-hh,hw*2,hh*2,22),'#e02b2b',{lw:12,d:14});rows.forEach((r,i)=>txt(r,0,(i-(rows.length-1)/2)*fs*1.1+6,fs,'#fff',null,'Bangers'))})}
 function render(t){T=t;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.filter='none';c.textAlign='left';let s=TL.sh.find(q=>t<q.b)||TL.sh[TL.sh.length-1],k=t-s.a;c.save();({card,next}[s.scene]||shotScene)(s,t,k,s.b-s.a);c.restore();
  c.textAlign='left';if(!s.scene)G(540,82,.58,0,()=>{cel(P('M-270 -46 h540 v92 h-540z'),'#ffd21f',{lw:9,d:9});txt("GOGO'S HOUSE",0,3,68,'#17171c')});
+ hook(t);
  if(k<.09&&s.a>0){c.fillStyle=`rgba(255,255,255,${.6*(1-k/.09)})`;c.fillRect(0,0,W,H)}}

@@ -1,0 +1,124 @@
+{
+ "id": "042-five-am",
+ "tease": "Gogo wakes everybody up!",
+ "hook": "It's 5 in the morning",
+ "caption": "What time did your family wake you up on a holiday? ⏰😩\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "WAKE UP! The day is FINISHED!",
+     "mood": "angry",
+     "pose": "up"
+    },
+    {
+     "who": "vusi",
+     "text": "The SUN is still asleep!",
+     "mood": "shock",
+     "pose": "head"
+    }
+   ],
+   "place": "lounge",
+   "props": {
+    "gogo": "spoon"
+   },
+   "ev": [
+    {
+     "type": "title",
+     "text": "BANG! BANG!",
+     "on": 0,
+     "plus": 0.05,
+     "sfx": "clang",
+     "y": 760,
+     "len": 0.9
+    },
+    {
+     "type": "shake",
+     "on": 0
+    }
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Gogo, it's a HOLIDAY!",
+     "mood": "sad",
+     "pose": "heart"
+    },
+    {
+     "who": "gogo",
+     "text": "Then you can clean SLOWLY!",
+     "mood": "smug",
+     "pose": "hips"
+    }
+   ],
+   "place": "lounge"
+  },
+  {
+   "scene": "card",
+   "text": "5 minutes later",
+   "hold": 1.0,
+   "ev": [
+    {
+     "type": "tick",
+     "sfx": "ting"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "vusi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "We're all up! Where is GOGO?",
+     "mood": "sus",
+     "pose": "hips"
+    },
+    {
+     "who": "jun",
+     "text": "She went back to BED.",
+     "mood": "calm",
+     "gap": 0.6,
+     "pose": "shrug",
+     "react": {
+      "thandi": "shock",
+      "vusi": "shock"
+     }
+    },
+    {
+     "who": "vusi",
+     "text": "Give me the SPOON.",
+     "mood": "angry",
+     "gap": 0.6
+    }
+   ],
+   "place": "lounge",
+   "props": {
+    "vusi": "broom",
+    "thandi": "broom"
+   },
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 2,
+     "plus": 0.1
+    }
+   ],
+   "hold": 1.2
+  }
+ ]
+}

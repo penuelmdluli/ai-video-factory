@@ -101,6 +101,6 @@ def build(episode, work):
         shots.append(info)
     if not 8 <= t <= 60:
         raise ValueError(f"episode is {t:.1f} s long; keep it between 8 and 60 s")
-    (work / "timeline.json").write_text(json.dumps(dict(ph=phrases, sh=shots, D=t, id=episode["id"])))
+    (work / "timeline.json").write_text(json.dumps(dict(ph=phrases, sh=shots, D=t, id=episode["id"], hook=episode.get("hook"))))
     sf.write(work / "voice.wav", track[:int((t + 0.01) * SR)], SR)
     return t

@@ -1,0 +1,103 @@
+{
+ "id": "043-the-bag",
+ "tease": "What is in Gogo's bag?",
+ "hook": "What did she take this time?",
+ "caption": "What does your grandma bring home from a restaurant? 👜😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Gogo, your bag is CLANKING!",
+     "mood": "shock",
+     "pose": "pointR"
+    },
+    {
+     "who": "gogo",
+     "text": "That's my KNEES.",
+     "mood": "guilty"
+    }
+   ],
+   "props": {
+    "gogo": "bag"
+   },
+   "ev": [
+    {
+     "type": "shake",
+     "on": 0,
+     "sfx": "clang"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "You took a SPOON from the restaurant?!",
+     "mood": "shock",
+     "pose": "head"
+    },
+    {
+     "who": "gogo",
+     "text": "They GAVE it to me!",
+     "mood": "angry",
+     "prop": "spoon"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "To EAT with!",
+     "mood": "angry",
+     "pose": "up"
+    },
+    {
+     "who": "gogo",
+     "text": "I'm still EATING!",
+     "mood": "smug",
+     "prop": "spoon"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Gogo... the WAITER is at the door.",
+     "mood": "shock",
+     "gap": 0.3,
+     "pose": "pointL"
+    },
+    {
+     "who": "gogo",
+     "text": "Perfect! I forgot my PLATE.",
+     "mood": "smug",
+     "gap": 0.7,
+     "pose": "up",
+     "react": {
+      "vusi": "shock"
+     }
+    }
+   ],
+   "hold": 1.2
+  }
+ ]
+}

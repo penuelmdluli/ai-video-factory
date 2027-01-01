@@ -1,0 +1,101 @@
+{
+ "id": "041-the-thumb",
+ "tease": "Gogo takes 300 photos!",
+ "hook": "She took 300 photos of THIS",
+ "caption": "What is hiding in your grandma's phone photos? 📱👍\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Three HUNDRED photos of your THUMB?!",
+     "mood": "shock"
+    },
+    {
+     "who": "gogo",
+     "text": "It was my BIRTHDAY!",
+     "mood": "happy",
+     "pose": "heart"
+    }
+   ],
+   "props": {
+    "thandi": "phone"
+   }
+  },
+  {
+   "cast": [
+    "thandi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "Where are the PEOPLE?",
+     "mood": "angry",
+     "pose": "shrug"
+    },
+    {
+     "who": "gogo",
+     "text": "BEHIND the thumb.",
+     "mood": "calm",
+     "pose": "fold"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "dolly",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "dolly",
+     "text": "I LOVED number ninety!",
+     "mood": "happy",
+     "pose": "heart"
+    },
+    {
+     "who": "gogo",
+     "text": "That's my GOOD side.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "The thumb has a MILLION fans!",
+     "mood": "shock",
+     "pose": "up"
+    },
+    {
+     "who": "thandi",
+     "text": "I have TWELVE.",
+     "mood": "sad",
+     "gap": 0.7,
+     "pose": "heart"
+    }
+   ],
+   "props": {
+    "jun": "phone"
+   },
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 1,
+     "plus": 0.1
+    }
+   ],
+   "hold": 1.2
+  }
+ ]
+}

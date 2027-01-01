@@ -15,6 +15,7 @@ When every episode has been used, the ones shown longest ago (45 days or more) c
 
 Three to five shots, 15 to 25 seconds, one idea, the biggest laugh last. A line fits a bubble up to 46 characters.
 Capitals in `text` are stressed by the voice; `say` changes only what is spoken. The words said and shown must match.
+`hook` (30 characters) is the red headline of the first 3 seconds, there from the first frame: a question or promise that only the end answers, without giving the last joke away. Start the first shot with something already going wrong.
 `tease` (40 characters) is what Junior promises at the end of the reel before. The caption asks a real question, never for tags, likes, shares, votes or comments.
 Jokes must work for someone who has never been to South Africa.
 

@@ -1,0 +1,118 @@
+{
+ "id": "044-the-fly",
+ "tease": "Gogo fights a FLY!",
+ "hook": "Do NOT move, Uncle Vusi",
+ "caption": "What does your family use to catch a fly? 🪰🩴\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "DON'T MOVE! There's a FLY on you!",
+     "mood": "angry",
+     "pose": "pointR"
+    },
+    {
+     "who": "vusi",
+     "text": "Use a NEWSPAPER! Not the...",
+     "mood": "shock"
+    }
+   ],
+   "hold": 1.6,
+   "ev": [
+    {
+     "type": "slipper",
+     "who": "vusi",
+     "after": 2,
+     "plus": 0.05
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "Did you GET it?",
+     "mood": "sad",
+     "pose": "head"
+    },
+    {
+     "who": "gogo",
+     "text": "No. It's on your OTHER side.",
+     "mood": "calm",
+     "gap": 0.5,
+     "prop": "slipper",
+     "react": {
+      "vusi": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Wait! That's not a FLY!",
+     "mood": "shock",
+     "pose": "pointR"
+    },
+    {
+     "who": "jun",
+     "text": "It's a RAISIN!",
+     "mood": "happy",
+     "gap": 0.4,
+     "react": {
+      "vusi": "shock"
+     }
+    }
+   ],
+   "moods": {
+    "vusi": "sad"
+   }
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "You KNEW?!",
+     "mood": "angry",
+     "pose": "hips"
+    },
+    {
+     "who": "gogo",
+     "text": "You ate my raisin CAKE.",
+     "mood": "smug",
+     "gap": 0.8,
+     "prop": "slipper",
+     "react": {
+      "vusi": "guilty"
+     }
+    }
+   ],
+   "ev": [
+    {
+     "type": "scratch",
+     "after": 1,
+     "plus": 0.1
+    }
+   ],
+   "hold": 1.2
+  }
+ ]
+}

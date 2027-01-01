@@ -1,0 +1,132 @@
+{
+ "id": "040-stuck",
+ "tease": "Uncle Vusi gets his hand STUCK!",
+ "hook": "His hand is STUCK in there",
+ "caption": "Would you let go of the cookie? 🍪😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "vusi",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "vusi",
+     "text": "HELP! My hand is STUCK!",
+     "mood": "shock"
+    },
+    {
+     "who": "thandi",
+     "text": "In the COOKIE jar?!",
+     "mood": "shock",
+     "pose": "head"
+    }
+   ],
+   "props": {
+    "vusi": "tin"
+   },
+   "ev": [
+    {
+     "type": "shake",
+     "on": 0
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "jun"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Uncle, just let GO of the cookie!",
+     "mood": "sus",
+     "pose": "pointL"
+    },
+    {
+     "who": "vusi",
+     "text": "NEVER!",
+     "mood": "angry"
+    }
+   ],
+   "props": {
+    "vusi": "tin"
+   },
+   "ev": [
+    {
+     "type": "shake",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Too bad. Dinner is CHICKEN.",
+     "mood": "smug",
+     "gap": 0.3,
+     "pose": "fold"
+    },
+    {
+     "who": "vusi",
+     "text": "I'm FREE!",
+     "mood": "happy",
+     "gap": 0.35,
+     "prop": "none",
+     "pose": "up"
+    }
+   ],
+   "moods": {
+    "vusi": "sad"
+   },
+   "props": {
+    "vusi": "tin"
+   },
+   "ev": [
+    {
+     "type": "ting",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "cast": [
+    "gogo",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Good. NOW my hand fits.",
+     "mood": "smug",
+     "gap": 0.5,
+     "prop": "tin",
+     "react": {
+      "vusi": "shock"
+     }
+    },
+    {
+     "who": "vusi",
+     "text": "And the CHICKEN?",
+     "mood": "sad"
+    },
+    {
+     "who": "gogo",
+     "text": "What chicken?",
+     "mood": "smug",
+     "gap": 0.5,
+     "react": {
+      "vusi": "shock"
+     }
+    }
+   ],
+   "hold": 1.2
+  }
+ ]
+}

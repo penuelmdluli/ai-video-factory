@@ -1,0 +1,126 @@
+{
+ "id": "046-the-quiet-game",
+ "tease": "Who talks first? Dishes!",
+ "hook": "First one to talk loses",
+ "caption": "How long can your family stay quiet? 🤐😂\n\nGogo means grandma. #GogosHouse #FamilyComedy #Grandma",
+ "shots": [
+  {
+   "cast": [
+    "gogo",
+    "vusi",
+    "thandi"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "First one to TALK washes the DISHES!",
+     "mood": "angry",
+     "pose": "up"
+    },
+    {
+     "who": "gogo",
+     "text": "Starting... NOW!",
+     "mood": "smug",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "cast": [
+    "vusi",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "gogo",
+     "text": "Mmm. Vusi's CHICKEN.",
+     "mood": "smug",
+     "gap": 1.1,
+     "react": {
+      "vusi": "shock"
+     },
+     "to": "cam"
+    },
+    {
+     "who": "vusi",
+     "text": "THAT'S MY CHICKEN!",
+     "mood": "shock",
+     "gap": 0.7,
+     "pose": "up",
+     "say": "That's MY chicken!"
+    }
+   ],
+   "props": {
+    "gogo": "chicken"
+   },
+   "music": "stop",
+   "moods": {
+    "vusi": "sus"
+   },
+   "ev": [
+    {
+     "type": "cricket",
+     "on": 0,
+     "plus": -1.0,
+     "sfx": "cricket"
+    },
+    {
+     "type": "shake",
+     "on": 1
+    }
+   ]
+  },
+  {
+   "cast": [
+    "thandi",
+    "vusi"
+   ],
+   "lines": [
+    {
+     "who": "thandi",
+     "text": "HA! You LOSE!",
+     "mood": "happy",
+     "pose": "pointR"
+    },
+    {
+     "who": "vusi",
+     "text": "So do YOU!",
+     "mood": "angry",
+     "gap": 0.4,
+     "react": {
+      "thandi": "shock"
+     },
+     "pose": "pointL"
+    }
+   ]
+  },
+  {
+   "cast": [
+    "jun",
+    "gogo"
+   ],
+   "lines": [
+    {
+     "who": "jun",
+     "text": "Gogo, YOU talked first!",
+     "mood": "smug",
+     "gap": 0.3,
+     "react": {
+      "gogo": "shock"
+     }
+    },
+    {
+     "who": "gogo",
+     "text": "I was talking to the CHICKEN.",
+     "mood": "guilty",
+     "gap": 0.8,
+     "prop": "bone"
+    }
+   ],
+   "hold": 1.2,
+   "props": {
+    "gogo": "bone"
+   }
+  }
+ ]
+}

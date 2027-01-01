@@ -27,6 +27,7 @@ def problems(ep, name):
     bad(0 < len(cap) <= 600 and "?" in cap and "http" not in cap, "caption needs a question, no links and at most 600 characters")
     bad(not BAIT.search(cap), "caption asks for tags, likes, shares, votes or comments")
     bad(0 < len(ep.get("tease", "")) <= 40, "tease must have 1 to 40 characters")
+    bad(len(ep.get("hook", "")) <= 30, "hook must have at most 30 characters")
     for day in ("from", "expires"):
         if day in ep:
             datetime.date.fromisoformat(ep[day])
