@@ -1,0 +1,87 @@
+{
+ "id": "059-the-job-swap",
+ "caption": "If you could be club chairman for one day, what would you change? 👔 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "VAR goes on leave. Malume steps in.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "whistle",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "VAR is on leave. I am VAR now!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "stadium",
+   "props": {
+    "chf": "whistle"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, was it a goal?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "Who scored it? That is important.",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Pirates!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "sun"
+   ],
+   "place": "stadium",
+   "props": {
+    "chf": "whistle"
+   },
+   "lines": [
+    {
+     "who": "chf",
+     "text": "OFFSIDE! Since Thursday!",
+     "mood": "point"
+    },
+    {
+     "who": "sun",
+     "text": "He has not even seen the picture!",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "stadium",
+   "stamp": "HIRED",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Finally. Somebody worse than me."
+    }
+   ]
+  }
+ ]
+}

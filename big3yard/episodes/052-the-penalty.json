@@ -1,0 +1,80 @@
+{
+ "id": "052-the-penalty",
+ "caption": "Which player from your club would you trust to take a last minute penalty? 🥅 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume takes a penalty at home.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Last minute. Penalty. Give me the BALL!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "chf"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Malume, this is my lounge.",
+     "mood": "shock"
+    },
+    {
+     "who": "chf",
+     "text": "And that TV is the top corner!",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "He missed. He hit the neighbour.",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "My TV is safe! Thank you, Malume!",
+     "mood": "laugh"
+    },
+    {
+     "who": "chf",
+     "text": "It touched my toe. I want a RETAKE!",
+     "mood": "angry",
+     "react": {
+      "pir": "laugh",
+      "sun": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "PENALTY: AGAIN",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Retake allowed. Move the TV closer."
+    }
+   ]
+  }
+ ]
+}

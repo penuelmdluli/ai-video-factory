@@ -1,0 +1,83 @@
+{
+ "id": "053-the-jersey",
+ "caption": "Home kit or away kit: which one does your club wear better? 👕🔥 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Bra Cash irons his jersey. Badly.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "sun",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Who ironed my jersey?!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "I helped! It was full of creases.",
+     "mood": "smug"
+    },
+    {
+     "who": "sun",
+     "text": "There is a HOLE in the shape of an iron!",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Now you have air conditioning.",
+     "mood": "laugh"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "sun"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Mine is twenty years old. No holes!",
+     "mood": "brag"
+    },
+    {
+     "who": "sun",
+     "text": "Malume, that is a curtain.",
+     "mood": "laugh",
+     "react": {
+      "chf": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "CURTAIN: FOUND",
+   "lines": [
+    {
+     "who": "don",
+     "text": "So THAT is where my curtain went."
+    }
+   ]
+  }
+ ]
+}

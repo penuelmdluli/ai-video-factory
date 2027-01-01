@@ -1,0 +1,84 @@
+{
+ "id": "056-the-dentist",
+ "caption": "Which opponent gives you toothache every season? 🦷😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Zinzi goes to the dentist. She bites.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "I am a Pirate. I fear NOTHING!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "The dentist is ready for you.",
+     "mood": "smug"
+    },
+    {
+     "who": "pir",
+     "text": "I left my car on. In Cape Town!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Dentist, give me gold ones. All of them!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "pir"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Mine fell out in the last minute.",
+     "mood": "sad"
+    },
+    {
+     "who": "pir",
+     "text": "Like your points, Malume.",
+     "mood": "laugh",
+     "react": {
+      "chf": "cry"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "street",
+   "stamp": "NO FOUL",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I bit the dentist. Play on."
+    }
+   ]
+  }
+ ]
+}

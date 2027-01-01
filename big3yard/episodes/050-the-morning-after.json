@@ -1,0 +1,84 @@
+{
+ "id": "050-the-morning-after",
+ "caption": "The day after a big match: do you go to work, or hide? 🌅😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Somebody is hiding at breakfast.",
+ "from": "2027-01-06",
+ "expires": "2027-01-06",
+ "source": "Sundowns v Pirates, Loftus, Tuesday 5 January 2027, 19:30: https://www.afrik-foot.com/en-za/psl-table-2026-calendar-year-sundowns-pirates-chiefs and https://southafricafacts.co.za/sa-soccer-fixtures/ and https://kiosknews.app/article/ad45bcac776d3797",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "vuvuzela",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Good morning! Who wants to talk FOOTBALL?",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Not before my coffee, Malume.",
+     "mood": "smug"
+    },
+    {
+     "who": "pir",
+     "text": "Not before MY coffee!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I did not even play. I slept so WELL!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, when do YOU play again?",
+     "mood": "think"
+    },
+    {
+     "who": "chf",
+     "text": "Is that coffee? I love coffee.",
+     "mood": "shock",
+     "react": {
+      "sun": "laugh",
+      "pir": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "VAR: STILL CHECKING",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I watched it five times. I need glasses."
+    }
+   ]
+  }
+ ]
+}

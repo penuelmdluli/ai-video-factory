@@ -1,0 +1,94 @@
+{
+ "id": "058-lights-off",
+ "caption": "What is the worst moment your power ever went off in a match? 🔌😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "The lights go off. At the worst time.",
+ "shots": [
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "all",
+     "text": "He is through! He SHOOTS!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "pir",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Who switched off the power?!",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I have a generator. A big one!",
+     "mood": "brag"
+    },
+    {
+     "who": "pir",
+     "text": "Then switch it ON!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "It needs electricity to start.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "chf",
+    "pir"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I liked it. In the dark, we scored!",
+     "mood": "brag"
+    },
+    {
+     "who": "pir",
+     "text": "Malume, you were watching the microwave.",
+     "mood": "laugh",
+     "react": {
+      "chf": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "MICROWAVE: FT",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Two nil to the popcorn."
+    }
+   ]
+  }
+ ]
+}

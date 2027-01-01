@@ -1,0 +1,83 @@
+{
+ "id": "054-the-gps",
+ "caption": "What is the longest trip you ever made for a football match? 🗺️🚗 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume argues with the GPS.",
+ "shots": [
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "taxi",
+   "props": {
+    "pir": "phone"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "The phone says turn left.",
+     "mood": "calm"
+    },
+    {
+     "who": "chf",
+     "text": "What does a phone know about roads?",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I have a map. It is in my HEAD!",
+     "mood": "point"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "sun",
+    "pir"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Malume, why do I see the sea?",
+     "mood": "shock"
+    },
+    {
+     "who": "pir",
+     "text": "We were going to Soweto!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "They moved Soweto. Typical!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "street",
+   "stamp": "LOST: 568 KM",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I asked for directions. In Durban."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "051-holiday-is-over",
+ "caption": "Chiefs are back on 17 January. What score do you predict against Sekhukhune? ✌️ #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume's holiday is over.",
+ "from": "2027-01-15",
+ "expires": "2027-01-16",
+ "source": "Sekhukhune United v Kaizer Chiefs, Sunday 17 January 2027: https://www.idiskitimes.co.za/betway-premiership/next-chiefs-match-postponed/ and https://www.afrik-foot.com/en-za/psl-table-2026-calendar-year-sundowns-pirates-chiefs",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "prop": "vuvuzela",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "We are BACK! Sunday! Wake the nation!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "street",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Malume, you still have a beach towel on.",
+     "mood": "laugh"
+    },
+    {
+     "who": "chf",
+     "text": "It is my cape!",
+     "mood": "brag"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "prop": "cash",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Rest more, Malume. It suits your log.",
+     "mood": "smug"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "street",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "We did not lose ONE match this holiday!",
+     "mood": "brag"
+    },
+    {
+     "who": "pir",
+     "text": "You did not PLAY one!",
+     "mood": "laugh",
+     "react": {
+      "sun": "laugh",
+      "chf": "shock"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "street",
+   "stamp": "HOLIDAY: UNBEATEN",
+   "lines": [
+    {
+     "who": "don",
+     "text": "Best form of the season."
+    }
+   ]
+  }
+ ]
+}

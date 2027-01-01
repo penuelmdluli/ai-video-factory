@@ -1,0 +1,79 @@
+{
+ "id": "057-the-cake",
+ "caption": "What must be in the fridge before kick-off at your house? 🧊😂 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Who ate Bra Cash's cake?",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "sun",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "Somebody ate my cake. Nobody MOVES!",
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "chf"
+   ],
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "I am on a diet.",
+     "mood": "smug"
+    },
+    {
+     "who": "chf",
+     "text": "And I do not like chocolate with nuts.",
+     "mood": "calm"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "sun",
+   "lines": [
+    {
+     "who": "sun",
+     "text": "I never said it had nuts.",
+     "mood": "think"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "lounge",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "I want my lawyer.",
+     "mood": "shock"
+    },
+    {
+     "who": "pir",
+     "text": "Malume, it is on your BEARD!",
+     "mood": "point",
+     "react": {
+      "sun": "angry"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "lounge",
+   "stamp": "CAKE: FULL TIME",
+   "lines": [
+    {
+     "who": "don",
+     "text": "I checked the footage. I ate the rest."
+    }
+   ]
+  }
+ ]
+}

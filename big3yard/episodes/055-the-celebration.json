@@ -1,0 +1,82 @@
+{
+ "id": "055-the-celebration",
+ "caption": "Which player has the best goal celebration in Mzansi right now? 🕺 #KaizerChiefs #OrlandoPirates #Sundowns",
+ "tease": "Malume practises his celebration.",
+ "shots": [
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "Watch my new goal celebration!",
+     "mood": "sing"
+    }
+   ]
+  },
+  {
+   "scene": "duo",
+   "who": [
+    "pir",
+    "sun"
+   ],
+   "place": "stadium",
+   "props": {
+    "sun": "phone"
+   },
+   "lines": [
+    {
+     "who": "pir",
+     "text": "Is he dancing, or is it a bee?",
+     "mood": "think"
+    },
+    {
+     "who": "sun",
+     "text": "Call somebody. Call ANYBODY.",
+     "mood": "shock"
+    }
+   ]
+  },
+  {
+   "scene": "solo",
+   "who": "chf",
+   "lines": [
+    {
+     "who": "chf",
+     "text": "My back! It stayed down there!",
+     "mood": "cry"
+    }
+   ]
+  },
+  {
+   "scene": "trio",
+   "place": "stadium",
+   "lines": [
+    {
+     "who": "pir",
+     "text": "At least he is ready for a goal.",
+     "mood": "laugh"
+    },
+    {
+     "who": "chf",
+     "text": "No rush. Tell them no rush!",
+     "mood": "sad",
+     "react": {
+      "sun": "laugh"
+     }
+    }
+   ]
+  },
+  {
+   "scene": "var",
+   "place": "stadium",
+   "stamp": "BEE: CONFIRMED",
+   "lines": [
+    {
+     "who": "don",
+     "text": "It was a bee."
+    }
+   ]
+  }
+ ]
+}
