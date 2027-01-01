@@ -98,21 +98,33 @@
   "id": "014-diet",
   "at": "2027-01-01T05:00:00+00:00",
   "video": "1608439287715657",
-  "next": "015-the-group-chat",
-  "scheduled": true
+  "next": "015-the-group-chat"
  },
  {
   "id": "015-the-group-chat",
   "at": "2027-01-01T11:00:00+00:00",
   "video": "2213086495985882",
-  "next": "016-stokvel",
-  "scheduled": true
+  "next": "016-stokvel"
  },
  {
   "id": "016-stokvel",
   "at": "2027-01-01T17:00:00+00:00",
   "video": "2277277629835606",
   "next": "017-haircut",
+  "scheduled": true
+ },
+ {
+  "id": "017-haircut",
+  "at": "2027-01-02T05:00:00+00:00",
+  "video": "1717349433249217",
+  "next": "018-lift-club",
+  "scheduled": true
+ },
+ {
+  "id": "018-lift-club",
+  "at": "2027-01-02T11:00:00+00:00",
+  "video": "1802076050857671",
+  "next": "019-lucky-shirt",
   "scheduled": true
  }
 ]
