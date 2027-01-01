@@ -39,6 +39,9 @@ class Due(unittest.TestCase):
     def test_free_slots(self):
         now = at("2027-01-05T10:45:00")  # 12:45, too close to 13:00
         want = lambda posted: [f"{h:%d %H}" for h in run.free(posted, now, [7, 13, 19])]
+        self.assertEqual(want([]), ["05 19"])  # 07:00 is more than 14 hours away
+        self.assertEqual(want([rec("a", "2027-01-05T17:00:00")]), [])
+        now = at("2027-01-05T15:45:00")
         self.assertEqual(want([]), ["05 19", "06 07"])
         self.assertEqual(want([rec("a", "2027-01-05T17:00:00")]), ["06 07"])
 
@@ -49,6 +52,12 @@ class Due(unittest.TestCase):
             run.take_back("phone", posted, state, at("2027-01-05T10:45:00"))
             self.assertEqual([p["id"] for p in json.loads(state.read_text())], ["a", "b"])
         call.assert_called_once_with("phone", "takeback", video="1")
+
+    def test_a_reel_uploaded_too_early_is_too_long(self):
+        now, reel = at("2027-01-05T09:00:00"), lambda t, made: rec("a", t) | {"made": made + "+00:00"}
+        self.assertTrue(run.too_long(reel("2027-01-05T17:00:00", "2027-01-05T00:30:00"), now))
+        self.assertFalse(run.too_long(reel("2027-01-05T17:00:00", "2027-01-05T04:00:00"), now))
+        self.assertFalse(run.too_long(reel("2027-01-05T09:30:00", "2027-01-04T09:00:00"), now))  # about to go out
 
 
 class Post(unittest.TestCase):

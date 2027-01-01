@@ -20,7 +20,7 @@ SAST = dt.timezone(dt.timedelta(hours=2))
 EARLY = dt.timedelta(minutes=20)
 GAP = dt.timedelta(hours=2)
 REPEAT_AFTER = dt.timedelta(days=45)
-AHEAD = dt.timedelta(hours=20)  # reels that Facebook held for about two days got no views (30 December 2026)
+AHEAD = dt.timedelta(hours=14)  # reels that Facebook held for 16 hours or more mostly got no views (1 January 2027)
 NOTICE = dt.timedelta(minutes=30)  # Facebook wants 10 minutes, and the reel has to be made first
 
 
@@ -132,9 +132,16 @@ def main():
             break
 
 
+def too_long(p, now):
+    """True for a reel that is still waiting and was uploaded too long before its time."""
+    at = dt.datetime.fromisoformat(p["at"])
+    made = dt.datetime.fromisoformat(p["made"]) if "made" in p else now
+    return at - now > NOTICE * 2 and at - made > AHEAD + GAP
+
+
 def take_back(show, posted, state, now):
     """Take the reels back that Facebook has held for too long. Their episodes are free again, and are uploaded fresh later."""
-    for p in [p for p in posted if dt.datetime.fromisoformat(p["at"]) - now > AHEAD + GAP]:
+    for p in [p for p in posted if too_long(p, now)]:
         try:
             studio.call(show, "takeback", video=p["video"])
         except RuntimeError as e:  # the limit on calls, usually. The reel stays where it is, and the free slots still get theirs.
@@ -169,7 +176,8 @@ def one(show, posted, state, o, at=None):
         vid = studio.call(show, "post", file=o.out, caption=ep["caption"], **({"at": int(at.timestamp())} if at else {}))["video_id"]
     # Record it before waiting: from here a second attempt would be a double post.
     teased = {"next": after.stem} if after else {}
-    posted.append({"id": ep["id"], "at": now.astimezone(dt.timezone.utc).isoformat(timespec="seconds"), "video": vid, **teased})
+    posted.append({"id": ep["id"], "at": now.astimezone(dt.timezone.utc).isoformat(timespec="seconds"), "video": vid, **teased,
+                   **({"made": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")} if at else {})})
     state.write_text(json.dumps(posted, indent=1) + "\n")
     live = wait_live(show, vid)
     print(f"::notice::{'Scheduled' if at else 'Posted'} {show} {ep['id']}: https://www.facebook.com/reel/{vid}"
