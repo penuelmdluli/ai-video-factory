@@ -110,8 +110,7 @@
   "id": "016-stokvel",
   "at": "2027-01-01T17:00:00+00:00",
   "video": "2277277629835606",
-  "next": "017-haircut",
-  "scheduled": true
+  "next": "017-haircut"
  },
  {
   "id": "017-haircut",
@@ -125,6 +124,13 @@
   "at": "2027-01-02T11:00:00+00:00",
   "video": "1802076050857671",
   "next": "019-lucky-shirt",
+  "scheduled": true
+ },
+ {
+  "id": "019-lucky-shirt",
+  "at": "2027-01-02T17:00:00+00:00",
+  "video": "2477136662691107",
+  "next": "020-the-interview",
   "scheduled": true
  }
 ]
