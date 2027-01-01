@@ -1,0 +1,122 @@
+{
+ "id": "046-long-tooth",
+ "kind": "narwhal",
+ "name": "Nils",
+ "place": "ice",
+ "voice": [
+  "bm_lewis",
+  1.0,
+  0.92
+ ],
+ "tease": "Is this really a horn?",
+ "caption": "A narwhal's tusk is not a horn. It is a tooth that can grow up to nine feet (2.7 m) long. Are you scared of the dentist? #WildNews #Animals #Cartoon",
+ "source": "https://oceanconservancy.org/blog/2019/03/08/exactly-narwhal-tusk/",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This is NOT a horn. It's a TOOTH!",
+     "say": "This is not a horn. It is a tooth!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "big": "TRUE!",
+   "bigAt": 1.6,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Nils, is that ONE tooth?"
+    },
+    {
+     "who": "animal",
+     "text": "Up to NINE FEET long!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "guilty",
+    "look": [
+     0.8,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "sad"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "What if you get a TOOTHACHE?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "animal": {
+    "mood": "calm"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "My dentist brings a LADDER."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Can I hang my WET SOCKS on it?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "animal": {
+    "mood": "shock"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "In my MOUTH? No!"
+    }
+   ]
+  }
+ ]
+}

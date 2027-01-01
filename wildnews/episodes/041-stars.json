@@ -1,0 +1,137 @@
+{
+ "id": "041-stars",
+ "kind": "beetle",
+ "name": "Duke",
+ "place": "night",
+ "voice": [
+  "am_onyx",
+  1.08,
+  1.05
+ ],
+ "tease": "Which tiny driver follows the stars?",
+ "caption": "Dung beetles use the light of the Milky Way to roll their ball in a straight line at night. How do you find your way in the dark? #WildNews #Animals #Cartoon",
+ "source": "https://www.nationalgeographic.com/animals/article/dung-beetles-milky-way-navigation",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This beetle drives by the STARS!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "smug"
+   },
+   "big": "TRUE!",
+   "bigAt": 2.2,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Duke, how do you find the WAY?"
+    },
+    {
+     "who": "animal",
+     "text": "I follow the MILKY WAY!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "happy",
+    "look": [
+     0.8,
+     0.3
+    ]
+   },
+   "animal": {
+    "mood": "calm"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "And what is in the BALL?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "plop",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "POOP. It is my DINNER."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Oh no. I thought it was CHOCOLATE."
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "angry"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Leo! Did you EAT some?"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "guilty"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Only HALF."
+    }
+   ]
+  }
+ ]
+}

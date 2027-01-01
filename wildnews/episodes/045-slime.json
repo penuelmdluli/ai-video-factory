@@ -1,0 +1,139 @@
+{
+ "id": "045-slime",
+ "kind": "hagfish",
+ "name": "Hank",
+ "place": "sea",
+ "voice": [
+  "am_eric",
+  0.98,
+  0.9
+ ],
+ "tease": "What happens if you scare this fish?",
+ "caption": "When something attacks a hagfish, its slime grows to 10,000 times its size in less than half a second. What scares you the most? #WildNews #Animals #Cartoon",
+ "source": "https://www.kqed.org/science/1981309/how-hagfish-unleash-a-torrent-of-slime",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Do NOT scare this fish!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "guilty"
+   },
+   "animal": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Hank, are you CALM today?"
+    },
+    {
+     "who": "animal",
+     "text": "Very calm. No SLIME today."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "BOO! SURPRISE!",
+     "say": "Boo! Surprise!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "shock",
+    "act": "slime"
+   },
+   "fx": [
+    [
+     "splat",
+     "start",
+     0
+    ],
+    [
+     "splat",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "LEO! Look at this SLIME!",
+     "say": "Leo! Look at this slime!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "angry",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "guilty",
+    "act": "slime"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "It grows 10,000 times BIGGER!",
+     "say": "It grows ten thousand times bigger!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Ooh! Free HAIR GEL!"
+    }
+   ]
+  }
+ ]
+}

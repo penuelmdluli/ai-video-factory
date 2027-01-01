@@ -1,0 +1,147 @@
+{
+ "id": "042-spit",
+ "kind": "hedgehog",
+ "name": "Hattie",
+ "place": "farm",
+ "voice": [
+  "bf_lily",
+  1.08,
+  1.1
+ ],
+ "tease": "Who washes with their own spit?",
+ "caption": "Hedgehogs sometimes chew poisonous plants, make foam in their mouth and lick it onto their spines. Who gives the best hugs in your family? #WildNews #Animals #Cartoon",
+ "source": "https://kids.nationalgeographic.com/animals/mammals/hedgehog/",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "foam"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "A hedgehog covers herself in SPIT!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "happy"
+   },
+   "animal": {
+    "mood": "happy",
+    "act": "foam"
+   },
+   "fx": [
+    [
+     "splat",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Hattie, is this SHAMPOO?"
+    },
+    {
+     "who": "animal",
+     "text": "No. It is my SPIT!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "smug",
+    "act": "foam"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Some add POISON from plants!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Aww! Can I have a HUG?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "happy",
+    "act": "foam"
+   },
+   "hold": 0.4,
+   "fx": [
+    [
+     "spring",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Leo! Look at the SPIKES!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock",
+    "act": "red"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "OUCH! That HURTS!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "People only ask ONCE."
+    }
+   ]
+  }
+ ]
+}

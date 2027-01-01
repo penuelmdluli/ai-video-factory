@@ -1,0 +1,120 @@
+{
+ "id": "044-belly-teeth",
+ "kind": "crab",
+ "name": "Craig",
+ "place": "beach",
+ "voice": [
+  "am_fenrir",
+  1.05,
+  1.0
+ ],
+ "tease": "Who has teeth inside their belly?",
+ "caption": "Ghost crabs have teeth in their stomach. They grind them to make a growl and scare enemies away. What sound does your stomach make? #WildNews #Animals #Cartoon",
+ "source": "https://m.phys.org/news/2019-09-ghost-crabs-gnash-teeth-stomach.html",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "teeth"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This crab has teeth in his STOMACH!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug",
+    "act": "teeth"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "But WHY down there, Craig?"
+    },
+    {
+     "who": "animal",
+     "text": "To GROWL at my enemies."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "angry",
+    "act": "teeth"
+   },
+   "music": 0,
+   "hold": 1.1,
+   "fx": [
+    [
+     "growl",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Listen!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Help! He is ANGRY at me!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock",
+    "act": "panic"
+   },
+   "animal": {
+    "mood": "guilty"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Craig, please be NICE!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "guilty",
+    "act": "teeth"
+   },
+   "music": 0,
+   "hold": 0.9,
+   "fx": [
+    [
+     "growl",
+     "end",
+     0.1
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Sorry. I am just HUNGRY."
+    }
+   ]
+  }
+ ]
+}

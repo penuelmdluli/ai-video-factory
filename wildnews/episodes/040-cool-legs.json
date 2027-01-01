@@ -1,0 +1,139 @@
+{
+ "id": "040-cool-legs",
+ "kind": "stork",
+ "name": "Stan",
+ "place": "river",
+ "voice": [
+  "am_liam",
+  1.0,
+  0.95
+ ],
+ "tease": "Who has the worst way to keep cool?",
+ "caption": "On hot days, storks poop on their own legs. It dries and cools them down. What do you do when it is too hot? #WildNews #Animals #Cartoon",
+ "source": "https://nationalzoo.si.edu/animals/news/how-do-birds-handle-heat",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "poop"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "This stork POOPS on his own LEGS!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "calm",
+    "act": "poop"
+   },
+   "fx": [
+    [
+     "plop",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "But Stan, WHY?"
+    },
+    {
+     "who": "animal",
+     "text": "It is HOT. This keeps me COOL."
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "happy",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "smug",
+    "act": "poop"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "It dries, and the legs cool DOWN!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "smug"
+   },
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I just use a FAN."
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "sus",
+    "act": "poop"
+   },
+   "music": 0,
+   "hold": 0.5,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "A fan? What is a FAN?"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "guilty"
+   },
+   "animal": {
+    "mood": "shock",
+    "act": "poop"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "It blows cold AIR, Stan."
+    },
+    {
+     "who": "animal",
+     "text": "I did this for TEN YEARS!"
+    }
+   ]
+  }
+ ]
+}

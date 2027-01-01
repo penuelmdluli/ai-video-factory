@@ -1,0 +1,149 @@
+{
+ "id": "043-long-tongue",
+ "kind": "woodpecker",
+ "name": "Peter",
+ "place": "jungle",
+ "voice": [
+  "am_puck",
+  1.1,
+  1.1
+ ],
+ "tease": "Whose tongue goes around their head?",
+ "caption": "A woodpecker's tongue is so long that it wraps around the back of its skull. What is the longest thing you own? #WildNews #Animals #Cartoon",
+ "source": "https://abcbirds.org/blog21/woodpecker-tongues/",
+ "shots": [
+  {
+   "view": "desk",
+   "animal": {
+    "act": "tongue"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "His tongue goes AROUND his head!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug",
+    "act": "tongue"
+   },
+   "big": "TRUE!",
+   "bigAt": 2.3,
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Around your HEAD, Peter?"
+    },
+    {
+     "who": "animal",
+     "text": "Yes! INSIDE, around my skull."
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "hold": 0.3,
+   "lines": [
+    {
+     "who": "leo",
+     "text": "MY tongue can touch my CHIN!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Nice. Can you do THIS?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "happy",
+    "act": "peck"
+   },
+   "music": 0,
+   "hold": 0.6,
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ],
+    [
+     "knock",
+     "end",
+     0
+    ],
+    [
+     "knock",
+     "end",
+     0.25
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "KNOCK, KNOCK, KNOCK!",
+     "say": "Knock, knock, knock!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "shock"
+   },
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "My CAMERA!"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "guilty"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "Sorry. It looked like a TREE."
+    }
+   ]
+  }
+ ]
+}

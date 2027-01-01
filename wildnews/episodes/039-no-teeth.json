@@ -1,0 +1,130 @@
+{
+ "id": "039-no-teeth",
+ "kind": "anteater",
+ "name": "Andy",
+ "place": "savanna",
+ "voice": [
+  "bm_fable",
+  1.06,
+  0.95
+ ],
+ "tease": "Who eats all day with no teeth?",
+ "caption": "A giant anteater has no teeth, but its tongue is 2 feet (60 cm) long and can flick 150 times a minute. What could you eat with no teeth? #WildNews #Animals #Cartoon",
+ "source": "https://nationalzoo.si.edu/animals/giant-anteater",
+ "shots": [
+  {
+   "view": "desk",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "An anteater has NO TEETH!"
+    }
+   ]
+  },
+  {
+   "view": "two",
+   "scoop": {
+    "mood": "shock"
+   },
+   "animal": {
+    "mood": "smug",
+    "act": "tongue"
+   },
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "Andy, then HOW do you eat?"
+    },
+    {
+     "who": "animal",
+     "text": "With my TONGUE. It is TWO FEET long!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "happy"
+   },
+   "music": 0,
+   "hold": 0.4,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "I have two feet TOO!"
+    }
+   ]
+  },
+  {
+   "view": "scoop",
+   "scoop": {
+    "mood": "shock",
+    "look": [
+     0,
+     0
+    ]
+   },
+   "animal": {
+    "mood": "happy",
+    "act": "tongue"
+   },
+   "big": "TRUE!",
+   "lines": [
+    {
+     "who": "scoop",
+     "text": "It can flick 150 times a MINUTE!",
+     "say": "It can flick one hundred and fifty times a minute!"
+    }
+   ]
+  },
+  {
+   "view": "leo",
+   "leo": {
+    "mood": "angry"
+   },
+   "music": 0,
+   "hold": 0.3,
+   "fx": [
+    [
+     "splat",
+     "start",
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "who": "leo",
+     "text": "Hey! Who licked my ICE CREAM?"
+    }
+   ]
+  },
+  {
+   "view": "animal",
+   "animal": {
+    "mood": "smug"
+   },
+   "music": 0,
+   "hold": 0.8,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0.05
+    ]
+   ],
+   "lines": [
+    {
+     "who": "animal",
+     "text": "It needs more ANTS."
+    }
+   ]
+  }
+ ]
+}
