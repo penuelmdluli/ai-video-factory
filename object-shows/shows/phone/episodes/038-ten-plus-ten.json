@@ -1,0 +1,131 @@
+{
+ "id": "038-ten-plus-ten",
+ "set": "settings",
+ "tease": "He opened the CALCULATOR",
+ "caption": "Ten plus ten. Just to be sure. What easy sum do you still check on your phone? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "He opened the CALCULATOR."
+    }
+   ],
+   "fx": [
+    [
+     "knock",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "shock"
+    ],
+    [
+     "update",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "Is it something BIG?"
+    },
+    {
+     "who": "update",
+     "text": "Ten... plus TEN."
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "shock"
+    ],
+    [
+     "update",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll do it AGAIN."
+    },
+    {
+     "who": "auto",
+     "text": "He doesn't TRUST us!"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "update",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "update",
+     "text": "Twenty. It's STILL twenty."
+    }
+   ],
+   "music": 0
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "storage",
+     "smug"
+    ],
+    [
+     "update",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I KNEW it!"
+    },
+    {
+     "who": "storage",
+     "text": "Now he's telling EVERYBODY."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

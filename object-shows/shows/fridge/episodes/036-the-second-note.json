@@ -1,0 +1,145 @@
+{
+ "id": "036-the-second-note",
+ "set": "shelf",
+ "tease": "There is a SECOND note",
+ "caption": "A note. Then an answer. Then a war. Have you ever fought about food with a note? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "Somebody wrote a SECOND note."
+    }
+   ],
+   "props": [
+    [
+     "sign",
+     540,
+     1690,
+     0.62,
+     "front",
+     0.3,
+     0,
+     "IT WAS YOU"
+    ]
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0.3
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "happy"
+    ],
+    [
+     "cake",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "What does it SAY?"
+    },
+    {
+     "who": "cake",
+     "text": "It says... I KNOW it was you."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "The brother wrote BACK!"
+    },
+    {
+     "who": "milk",
+     "text": "He says it was... the EGG."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "ME? I don't even own a FORK!"
+    }
+   ],
+   "shake": 1
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "guilty"
+    ],
+    [
+     "tub",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Was it the EGG?"
+    },
+    {
+     "who": "tub",
+     "text": "It's always the QUIET ones."
+    }
+   ],
+   "light": 0.7,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

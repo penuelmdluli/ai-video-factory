@@ -1,0 +1,145 @@
+{
+ "id": "040-just-k",
+ "set": "chat",
+ "tease": "She wrote ONE letter",
+ "caption": "One letter. Two broken hearts. What is the worst reply anyone can send you? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "She READ it. Two days ago."
+    }
+   ],
+   "music": 0.3,
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sad"
+    ],
+    [
+     "auto",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Why doesn't she ANSWER?"
+    },
+    {
+     "who": "auto",
+     "text": "He wrote... K.",
+     "say": "He wrote... kay."
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock"
+    ],
+    [
+     "auto",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'm very good at MESSAGES."
+    },
+    {
+     "who": "data",
+     "text": "Take the KEYBOARD away."
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "auto",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "She's typing! She's TYPING!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "smug"
+    ],
+    [
+     "auto",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "She wrote... K.",
+     "say": "She wrote... kay."
+    },
+    {
+     "who": "data",
+     "text": "They are PERFECT together."
+    }
+   ],
+   "hold": 0.7,
+   "props": [
+    [
+     "heart",
+     540,
+     1050,
+     1.5,
+     "back",
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "038-forty-sauces",
+ "set": "door",
+ "tease": "Forty little SAUCES",
+ "caption": "For later, he said. How many little sauces are in your fridge door? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "There are FORTY little sauces here."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "sus"
+    ],
+    [
+     "chilli",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "Where are they all FROM?"
+    },
+    {
+     "who": "chilli",
+     "text": "Ten YEARS of takeaways."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "sus"
+    ],
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll keep this one for LATER."
+    },
+    {
+     "who": "tub",
+     "text": "That's what he said about ME."
+    }
+   ],
+   "light": 0.7
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "He has never opened ONE."
+    }
+   ],
+   "music": 0.2,
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ],
+    [
+     "chilli",
+     "angry"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Do we have any SAUCE?"
+    },
+    {
+     "who": "chilli",
+     "text": "He's going to BUY one!"
+    }
+   ],
+   "light": 0.7,
+   "shake": 1,
+   "hold": 0.7,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "039-in-the-lift",
+ "set": "home",
+ "tease": "The lift doors are CLOSING",
+ "caption": "Hello? Hello? Can you hear me? Where do you always lose signal? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "The lift doors are CLOSING!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sad",
+     "shiver",
+     {
+      "bars": 1
+     }
+    ],
+    [
+     "battery",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "I'm losing it... I'm LOSING it..."
+    },
+    {
+     "who": "battery",
+     "text": "You do this EVERY time."
+    }
+   ],
+   "dark": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sad",
+     "faint",
+     {
+      "bars": 0
+     }
+    ],
+    [
+     "battery",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Hello? HELLO? Are you THERE?"
+    },
+    {
+     "who": "battery",
+     "text": "He's talking to the DOOR."
+    }
+   ],
+   "dark": 0.3,
+   "music": 0.2
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "Third FLOOR."
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ],
+   "music": 0,
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "happy",
+     "jump"
+    ],
+    [
+     "battery",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "And THAT is my big secret."
+    },
+    {
+     "who": "battery",
+     "text": "The whole LIFT heard it."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

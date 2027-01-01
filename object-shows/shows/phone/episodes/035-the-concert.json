@@ -1,0 +1,139 @@
+{
+ "id": "035-the-concert",
+ "set": "gallery",
+ "tease": "Two hours of CONCERT",
+ "caption": "Two hours of video, and one very loud singer. Do you ever watch your concert videos again? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "He filmed the WHOLE concert."
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "happy"
+    ],
+    [
+     "storage",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "auto",
+     "text": "Is it a good VIDEO?"
+    },
+    {
+     "who": "storage",
+     "text": "It's the back of somebody's HEAD."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "alarm",
+     "shock"
+    ],
+    [
+     "battery",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I LOVE this song!"
+    },
+    {
+     "who": "alarm",
+     "text": "He sings LOUDER than the band."
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "wow",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "storage",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "storage",
+     "text": "I have two hours of HIM singing."
+    }
+   ],
+   "music": 0,
+   "hold": 0.3,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "auto",
+     "smug"
+    ],
+    [
+     "storage",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Let me listen... Oh NO."
+    },
+    {
+     "who": "auto",
+     "text": "I named the video DISASTER."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

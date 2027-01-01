@@ -1,0 +1,134 @@
+{
+ "id": "037-is-it-her",
+ "set": "chat",
+ "tease": "Somebody sent a MESSAGE",
+ "caption": "He ran for it. He really ran. What message do you never want to see? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "shock",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "Somebody sent a MESSAGE!"
+    }
+   ],
+   "fx": [
+    [
+     "ting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "happy"
+    ],
+    [
+     "alarm",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Is it HER?"
+    },
+    {
+     "who": "alarm",
+     "text": "He's running! He's RUNNING!"
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "guilty"
+    ],
+    [
+     "storage",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Please be HER. Please."
+    },
+    {
+     "who": "storage",
+     "text": "It's the BANK."
+    }
+   ],
+   "music": 0,
+   "fx": [
+    [
+     "boom",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "alarm",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "Nobody say ANYTHING."
+    }
+   ],
+   "dark": 0.4,
+   "music": 0,
+   "hold": 0.4
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sus"
+    ],
+    [
+     "battery",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Ooh! Shoes on SALE!"
+    },
+    {
+     "who": "data",
+     "text": "And THAT is why it's the bank."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

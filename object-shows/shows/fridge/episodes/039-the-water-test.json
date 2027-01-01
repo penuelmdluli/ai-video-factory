@@ -1,0 +1,144 @@
+{
+ "id": "039-the-water-test",
+ "set": "door",
+ "tease": "He is going to TEST the egg",
+ "caption": "Sink or swim. Egg chose sink. How do you check if an egg is still good? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock",
+     "shiver"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "He's going to TEST me."
+    }
+   ],
+   "music": 0.2,
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "sus"
+    ],
+    [
+     "egg",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "What kind of TEST?"
+    },
+    {
+     "who": "egg",
+     "text": "WATER. If I float... goodbye."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock",
+     "panic"
+    ],
+    [
+     "egg",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Into the water you GO."
+    },
+    {
+     "who": "avo",
+     "text": "Think HEAVY thoughts!"
+    }
+   ],
+   "shake": 1,
+   "fx": [
+    [
+     "splat",
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "I SANK! I SANK!"
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "guilty"
+    ],
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "It's a GOOD one! Let's EAT it."
+    },
+    {
+     "who": "egg",
+     "text": "Wait. WHAT?"
+    }
+   ],
+   "light": 0.7,
+   "hold": 0.8,
+   "fx": [
+    [
+     "scratch",
+     "end",
+     0
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

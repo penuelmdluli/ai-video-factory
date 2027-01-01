@@ -1,0 +1,147 @@
+{
+ "id": "040-his-mother",
+ "set": "shelf",
+ "tease": "His MOTHER is coming",
+ "caption": "Every mother knows her own tubs. How many of your mama's tubs do you still have? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "His MOTHER is coming."
+    }
+   ],
+   "dark": 0.3,
+   "music": 0,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "cake",
+     "shock"
+    ],
+    [
+     "tub",
+     "guilty"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "Is she SCARY?"
+    },
+    {
+     "who": "tub",
+     "text": "She opens EVERYTHING."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "happy",
+     "hips"
+    ],
+    [
+     "milk",
+     "shock",
+     "sweat"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Everybody look FRESH!"
+    },
+    {
+     "who": "milk",
+     "text": "It's too LATE for me."
+    }
+   ],
+   "light": 0.6
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "She brought a big black BAG."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ],
+   "music": 0.2
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "tub",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "So HERE is my TUB!"
+    },
+    {
+     "who": "tub",
+     "text": "MAMA!"
+    }
+   ],
+   "light": 0.8,
+   "hold": 0.8,
+   "props": [
+    [
+     "heart",
+     540,
+     1050,
+     1.5,
+     "back",
+     0.5
+    ]
+   ],
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

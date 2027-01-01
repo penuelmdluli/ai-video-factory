@@ -1,0 +1,156 @@
+{
+ "id": "036-one-hundred",
+ "set": "home",
+ "tease": "Battery is at ONE HUNDRED",
+ "caption": "It was full this morning. It is still morning. How long does your battery last? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "smug",
+     "hips",
+     {
+      "level": 1
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "I am at ONE HUNDRED percent."
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "start",
+     0.2
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "smug",
+     "",
+     {
+      "level": 1
+     }
+    ],
+    [
+     "data",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Look at me. I'm STRONG."
+    },
+    {
+     "who": "data",
+     "text": "He's taking you off the charger."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "shock",
+     "",
+     {
+      "level": 0.9
+     }
+    ],
+    [
+     "data",
+     "smug"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "I'll just open the CAMERA."
+    },
+    {
+     "who": "battery",
+     "text": "I lost TEN percent!"
+    }
+   ],
+   "fx": [
+    [
+     "scratch",
+     "end",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "battery",
+     "shock",
+     "sweat",
+     {
+      "level": 0.4
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "I only BLINKED!"
+    }
+   ],
+   "shake": 1
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "sad",
+     "faint",
+     {
+      "level": 0
+     }
+    ],
+    [
+     "data",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "It was full this MORNING!"
+    },
+    {
+     "who": "data",
+     "text": "It's STILL morning."
+    }
+   ],
+   "hold": 0.8,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ],
+    [
+     "crickets",
+     "end",
+     0.1
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

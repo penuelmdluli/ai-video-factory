@@ -1,0 +1,131 @@
+{
+ "id": "035-the-hot-pot",
+ "set": "shelf",
+ "tease": "Why is it getting HOT?",
+ "caption": "The food was hot. The fridge was not ready. Do you let your food cool down first? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "milk",
+     "shock",
+     "sweat"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Why is it getting HOT in here?"
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "shock"
+    ],
+    [
+     "milk",
+     "shock",
+     "panic"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "He put in a HOT pot!"
+    },
+    {
+     "who": "milk",
+     "text": "Was he in a HURRY?"
+    }
+   ],
+   "shake": 1
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "chilli",
+     "happy",
+     "jump"
+    ],
+    [
+     "avo",
+     "sad",
+     "sweat"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "It's a HOLIDAY!"
+    },
+    {
+     "who": "avo",
+     "text": "I'm turning into SOUP."
+    }
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "tub",
+     "happy"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "tub",
+     "text": "It feels like a BATH."
+    }
+   ],
+   "music": 0.4,
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "sad"
+    ],
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Why is the milk WARM?"
+    },
+    {
+     "who": "egg",
+     "text": "Ask the big HOT one."
+    }
+   ],
+   "light": 0.7,
+   "hold": 0.7,
+   "fx": [
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}

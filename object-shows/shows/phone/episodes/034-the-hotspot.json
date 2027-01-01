@@ -1,0 +1,141 @@
+{
+ "id": "034-the-hotspot",
+ "set": "home",
+ "tease": "He switched on the HOTSPOT",
+ "caption": "One button, and suddenly you have a big family. Who always asks for your hotspot? #InsideMyPhone #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "He switched on the HOTSPOT."
+    }
+   ],
+   "fx": [
+    [
+     "sting",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "shock",
+     "panic"
+    ],
+    [
+     "battery",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "battery",
+     "text": "Who is CONNECTED?"
+    },
+    {
+     "who": "data",
+     "text": "EVERYBODY!"
+    }
+   ],
+   "shake": 1
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "data",
+     "sad",
+     "sweat",
+     {
+      "bars": 1
+     }
+    ],
+    [
+     "alarm",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "alarm",
+     "text": "His uncle is watching FOOTBALL!"
+    },
+    {
+     "who": "data",
+     "text": "The WHOLE match?"
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "data",
+     "sad",
+     "faint",
+     {
+      "bars": 0
+     }
+    ]
+   ],
+   "lines": [
+    {
+     "who": "data",
+     "text": "Tell them... the password is NO."
+    }
+   ],
+   "music": 0.2,
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "battery",
+     "smug"
+    ],
+    [
+     "alarm",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Where did all my DATA go?"
+    },
+    {
+     "who": "battery",
+     "text": "To your whole FAMILY."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "ting",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

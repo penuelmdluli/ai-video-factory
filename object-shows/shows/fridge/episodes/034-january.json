@@ -1,0 +1,132 @@
+{
+ "id": "034-january",
+ "set": "shelf",
+ "tease": "It is JANUARY",
+ "caption": "New year, new fridge. Until Friday. How is your healthy January going? #FridgeLife #Cartoon #Funny",
+ "from": "2027-01-02",
+ "expires": "2027-01-20",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "cake",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "It's JANUARY."
+    }
+   ],
+   "dark": 0.4,
+   "music": 0,
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "smug",
+     "hips"
+    ],
+    [
+     "cake",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "It's MY month. They want GREEN."
+    },
+    {
+     "who": "cake",
+     "text": "Nobody even LOOKS at me."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "egg",
+     "happy"
+    ],
+    [
+     "tub",
+     "calm"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "No sugar for a WHOLE month!"
+    },
+    {
+     "who": "tub",
+     "text": "I give him until FRIDAY."
+    }
+   ],
+   "light": 0.6
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "cake",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "cake",
+     "text": "What day is it TODAY?"
+    }
+   ],
+   "music": 0.2,
+   "hold": 0.3
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "shock"
+    ],
+    [
+     "cake",
+     "happy",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "avo",
+     "text": "It's FRIDAY!"
+    },
+    {
+     "who": "boss",
+     "text": "Come here, CAKE!"
+    }
+   ],
+   "light": 0.8,
+   "hold": 0.7,
+   "fx": [
+    [
+     "wow",
+     "end",
+     0
+    ]
+   ]
+  }
+ ]
+}

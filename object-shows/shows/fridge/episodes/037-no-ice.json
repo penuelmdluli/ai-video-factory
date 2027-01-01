@@ -1,0 +1,137 @@
+{
+ "id": "037-no-ice",
+ "set": "door",
+ "tease": "The ice tray is EMPTY",
+ "caption": "Everybody uses it. Nobody fills it. Who fills the ice tray in your house? #FridgeLife #Cartoon #Funny",
+ "shots": [
+  {
+   "view": "close",
+   "on": [
+    [
+     "chilli",
+     "shock"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "chilli",
+     "text": "The ice tray is EMPTY!"
+    }
+   ],
+   "fx": [
+    [
+     "boom",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "sus"
+    ],
+    [
+     "chilli",
+     "angry"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "milk",
+     "text": "Who took the LAST one?"
+    },
+    {
+     "who": "chilli",
+     "text": "The same person as ALWAYS."
+    }
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "avo",
+     "sus"
+    ],
+    [
+     "egg",
+     "sus"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Where is the ICE?"
+    },
+    {
+     "who": "avo",
+     "text": "It's still WATER. In the TAP."
+    }
+   ],
+   "light": 0.7
+  },
+  {
+   "view": "close",
+   "on": [
+    [
+     "egg",
+     "shock",
+     "jump"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "egg",
+     "text": "He's filling it! He's FILLING it!"
+    }
+   ],
+   "fx": [
+    [
+     "wow",
+     "start",
+     0
+    ]
+   ]
+  },
+  {
+   "view": "wide",
+   "on": [
+    [
+     "milk",
+     "shock"
+    ],
+    [
+     "chilli",
+     "sad"
+    ]
+   ],
+   "lines": [
+    {
+     "who": "boss",
+     "text": "Oops."
+    },
+    {
+     "who": "milk",
+     "text": "All of it. On the FLOOR."
+    }
+   ],
+   "hold": 0.7,
+   "fx": [
+    [
+     "splat",
+     0,
+     0
+    ],
+    [
+     "crickets",
+     "end",
+     0
+    ]
+   ],
+   "music": 0
+  }
+ ]
+}
