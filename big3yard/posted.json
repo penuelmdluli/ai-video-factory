@@ -116,21 +116,33 @@
   "id": "017-haircut",
   "at": "2027-01-02T05:00:00+00:00",
   "video": "1717349433249217",
-  "next": "018-lift-club",
-  "scheduled": true
+  "next": "018-lift-club"
  },
  {
   "id": "018-lift-club",
   "at": "2027-01-02T11:00:00+00:00",
   "video": "1802076050857671",
-  "next": "019-lucky-shirt",
-  "scheduled": true
+  "next": "019-lucky-shirt"
  },
  {
   "id": "019-lucky-shirt",
   "at": "2027-01-02T17:00:00+00:00",
   "video": "2477136662691107",
   "next": "020-the-interview",
+  "scheduled": true
+ },
+ {
+  "id": "020-the-interview",
+  "at": "2027-01-03T05:00:00+00:00",
+  "video": "1223444746872681",
+  "next": "038-tuesday-night",
+  "scheduled": true
+ },
+ {
+  "id": "038-tuesday-night",
+  "at": "2027-01-03T11:00:00+00:00",
+  "video": "1228115629568002",
+  "next": "021-tickets",
   "scheduled": true
  }
 ]
